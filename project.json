@@ -1,0 +1,22 @@
+{
+  "overview": "StudioPlus è un'app di studio mobile-first per studenti italiani, con 9 materie e 30 argomenti ciascuna. Include riepiloghi con diversi livelli di difficoltà, tracciamento dei progressi e quiz interattivi per Italiano con domande a risposta multipla e vero/falso.",
+  "features": [
+    "9 materie con 30 argomenti ciascuna",
+    "Riepiloghi calibrati per difficoltà (facile, media, difficile)",
+    "Tracciamento progressi per argomento",
+    "Quiz interattivi per Italiano (300 domande)",
+    "Scelta quiz: risposta multipla o vero/falso",
+    "Domande randomizzate ad ogni tentativo",
+    "Risultati con indicatori visivi corretto/sbagliato"
+  ],
+  "category": "education",
+  "tags": [
+    "education",
+    "study",
+    "quiz",
+    "italian",
+    "mobile-first",
+    "students"
+  ],
+  "last_updated": "2026-04-07T19:13:21.793Z"
+}

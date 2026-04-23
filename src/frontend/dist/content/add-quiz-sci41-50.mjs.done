@@ -1,0 +1,205 @@
+import fs from 'node:fs';
+
+const filePath = '/home/ubuntu/workspace/app/src/frontend/public/content/scienze.json';
+const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+
+const newQuestions = {
+  'sci-41': {
+    multipleChoice: [
+      { question: "Qual è la carica elettrica dell'elettrone?", options: ["+1", "0", "-1", "+2"], correctAnswer: 2, explanation: "L'elettrone ha carica negativa pari a -1. Il protone ha carica +1, il neutrone è privo di carica." },
+      { question: "Quale scienziato dimostrò nel 1911 che l'atomo ha un nucleo centrale piccolo e denso?", options: ["J.J. Thomson", "John Dalton", "Ernest Rutherford", "Niels Bohr"], correctAnswer: 2, explanation: "Ernest Rutherford, con l'esperimento della lamina d'oro (1911), dimostrò che la massa è concentrata in un piccolo nucleo e che l'atomo è quasi tutto spazio vuoto." },
+      { question: "Cosa caratterizza un atomo elettricamente neutro?", options: ["Ha più protoni che elettroni", "Ha più neutroni che protoni", "Il numero di protoni è uguale al numero di elettroni", "Non contiene neutroni"], correctAnswer: 2, explanation: "Un atomo è neutro quando il numero di protoni (carica +) è uguale al numero di elettroni (carica -): le cariche si bilanciano." },
+      { question: "Come si chiama la particella del nucleo priva di carica elettrica?", options: ["Elettrone", "Protone", "Neutrone", "Positrone"], correctAnswer: 2, explanation: "Il neutrone è la particella del nucleo priva di carica. Contribuisce alla massa ma non alla carica dell'atomo." },
+      { question: "Cosa si forma quando un atomo acquista uno o più elettroni?", options: ["Un catione (ione positivo)", "Un anione (ione negativo)", "Un isotopo", "Un atomo neutro con più massa"], correctAnswer: 1, explanation: "Quando un atomo acquista elettroni, ha più cariche negative che positive e diventa un anione (ione negativo). Cedendo elettroni si forma un catione (ione positivo)." }
+    ],
+    trueFalse: [
+      { question: "Il numero atomico di un elemento cambia durante una normale reazione chimica.", isTrue: false, explanation: "Le reazioni chimiche ordinarie modificano solo gli elettroni di valenza, non i nuclei. Il numero atomico resta invariato; cambia solo nelle reazioni nucleari." },
+      { question: "Il modello di Rutherford dimostrò che la massa atomica è concentrata in un piccolo nucleo centrale.", isTrue: true, explanation: "L'esperimento della lamina d'oro di Rutherford (1911) dimostrò che quasi tutta la massa è nel nucleo e che il resto dell'atomo è quasi vuoto." },
+      { question: "Un catione ha carica positiva perché ha perso uno o più elettroni.", isTrue: true, explanation: "Perdendo elettroni, l'atomo ha più protoni che elettroni, risultando con carica positiva complessiva: diventa un catione." },
+      { question: "Il carbonio-12 e il carbonio-14 sono isotopi dello stesso elemento.", isTrue: true, explanation: "Entrambi hanno 6 protoni (Z=6, carbonio): C-12 ha 6 neutroni, C-14 ha 8 neutroni. Stesso elemento, diverso numero di neutroni: isotopi." },
+      { question: "Gli elettroni del guscio esterno (di valenza) determinano le proprietà chimiche dell'elemento.", isTrue: true, explanation: "Gli elettroni di valenza sono i responsabili della reattività chimica e dei legami: determinano come l'atomo interagisce con gli altri." }
+    ]
+  },
+  'sci-42': {
+    multipleChoice: [
+      { question: "Cosa rappresentano i periodi nella tavola periodica?", options: ["Le colonne verticali che raggruppano elementi simili", "Le righe orizzontali degli elementi", "I gruppi di metalli e non metalli", "I livelli di energia degli elettroni"], correctAnswer: 1, explanation: "I periodi sono le righe orizzontali della tavola periodica. Gli elementi dello stesso periodo hanno lo stesso numero di livelli energetici occupati dagli elettroni." },
+      { question: "Come si chiama il gruppo degli elementi con il guscio elettronico esterno completamente pieno?", options: ["Metalli alcalini", "Alogeni", "Gas nobili", "Metalli di transizione"], correctAnswer: 2, explanation: "I gas nobili (gruppo 18) hanno il guscio elettronico esterno completamente pieno, rendendoli chimicamente inerti e praticamente non reattivi." },
+      { question: "Qual è la tendenza dell'elettronegatività scorrendo da sinistra a destra lungo un periodo?", options: ["Diminuisce", "Rimane costante", "Aumenta", "Varia in modo casuale"], correctAnswer: 2, explanation: "L'elettronegatività aumenta scorrendo da sinistra a destra lungo un periodo: i non metalli sulla destra attirano gli elettroni con più forza rispetto ai metalli sulla sinistra." },
+      { question: "A quale gruppo appartengono i metalli alcalini?", options: ["Gruppo 1", "Gruppo 2", "Gruppo 17", "Gruppo 18"], correctAnswer: 0, explanation: "I metalli alcalini (litio, sodio, potassio, rubidio, cesio, francio) appartengono al gruppo 1. Hanno un solo elettrone di valenza e sono molto reattivi con acqua." },
+      { question: "Cosa indica il numero di periodo di un elemento nella tavola periodica?", options: ["Il numero di elettroni di valenza", "Il numero atomico diviso per due", "Il numero di livelli energetici occupati", "La massa atomica dell'elemento"], correctAnswer: 2, explanation: "Il numero del periodo indica quanti livelli energetici (gusci) sono occupati dagli elettroni dell'elemento. Es. il sodio (Na) è al periodo 3: ha 3 livelli occupati." }
+    ],
+    trueFalse: [
+      { question: "I metalli alcalini appartengono al gruppo 1 della tavola periodica.", isTrue: true, explanation: "I metalli alcalini (Li, Na, K, Rb, Cs, Fr) appartengono al gruppo 1. Hanno un elettrone di valenza e sono molto reattivi, specialmente con l'acqua." },
+      { question: "Il silicio e il germanio sono semimetalli utilizzati nell'elettronica.", isTrue: true, explanation: "Silicio e germanio sono semimetalli (metalloidi) con proprietà intermedie tra metalli e non metalli. Sono fondamentali come semiconduttori nella produzione di transistor e circuiti integrati." },
+      { question: "Scorrendo dall'alto verso il basso lungo un gruppo, il raggio atomico diminuisce.", isTrue: false, explanation: "È il contrario: scorrendo dall'alto verso il basso lungo un gruppo, il raggio atomico AUMENTA perché si aggiungono nuovi livelli energetici più lontani dal nucleo." },
+      { question: "L'elettronegatività dei gas nobili è la più alta nella tavola periodica.", isTrue: false, explanation: "I gas nobili hanno guscio pieno e praticamente non formano legami, quindi il concetto di elettronegatività non si applica loro. Il fluoro è l'elemento con la più alta elettronegatività." },
+      { question: "Mendeleev lasciò spazi vuoti nella sua tavola periodica per elementi non ancora scoperti.", isTrue: true, explanation: "Mendeleev fu abbastanza audace da lasciare spazi vuoti prevedendo elementi non ancora scoperti (es. gallio, scandio, germanio), la cui successiva scoperta confermò la validità della sua tavola." }
+    ]
+  },
+  'sci-43': {
+    multipleChoice: [
+      { question: "Cosa si intende per 'regola dell'ottetto'?", options: ["Ogni atomo forma 8 legami", "Gli atomi tendono a completare il guscio esterno con 8 elettroni", "Ogni molecola ha 8 atomi", "I legami si formano solo tra 8 elementi"], correctAnswer: 1, explanation: "La regola dell'ottetto afferma che gli atomi tendono a formare legami per raggiungere 8 elettroni nel guscio esterno (come i gas nobili), raggiungendo una configurazione stabile." },
+      { question: "Come si chiama il legame che si forma tra ioni di carica opposta?", options: ["Covalente puro", "Covalente polare", "Ionico", "Metallico"], correctAnswer: 2, explanation: "Il legame ionico si forma per attrazione elettrostatica tra ioni di carica opposta. Si forma tipicamente tra metalli (che cedono elettroni) e non metalli (che li acquistano)." },
+      { question: "Quale tipo di legame spiega perché l'acqua ha un punto di ebollizione insolitamente alto?", options: ["Legame ionico", "Legame covalente puro", "Legame idrogeno", "Forze di Van der Waals"], correctAnswer: 2, explanation: "I legami idrogeno tra le molecole d'acqua sono forze intermolecolari relativamente forti che richiedono più energia per essere spezzati, innalzando il punto di ebollizione rispetto alle molecole simili." },
+      { question: "Quante coppie di elettroni condivide un legame covalente doppio?", options: ["1 coppia (2 elettroni)", "2 coppie (4 elettroni)", "3 coppie (6 elettroni)", "Nessuna coppia"], correctAnswer: 1, explanation: "Un legame covalente doppio è formato dalla condivisione di 2 coppie di elettroni (4 elettroni totali). Un legame triplo condivide 3 coppie (6 elettroni)." },
+      { question: "Cosa determina se un legame covalente è puro o polare?", options: ["Il numero di legami formati", "La differenza di elettronegatività tra gli atomi legati", "La dimensione degli atomi", "Il numero atomico degli elementi"], correctAnswer: 1, explanation: "La polarità del legame dipende dalla differenza di elettronegatività: se gli atomi hanno la stessa elettronegatività il legame è puro (es. H-H); se diversa è polare (es. H-F)." }
+    ],
+    trueFalse: [
+      { question: "Il legame metallico spiega perché i metalli sono buoni conduttori di elettricità.", isTrue: true, explanation: "Nel legame metallico, gli elettroni di valenza formano un mare delocalizzato libero di muoversi, rendendo i metalli eccellenti conduttori di elettricità e calore." },
+      { question: "Il legame covalente polare crea una molecola sempre polare.", isTrue: false, explanation: "Non necessariamente: una molecola può avere legami covalenti polari ma essere non polare se i dipoli si cancellano per simmetria. Es. CO₂ ha legami C=O polari ma è una molecola lineare simmetrica non polare." },
+      { question: "Il legame ionico si forma sempre tra due non metalli.", isTrue: false, explanation: "Il legame ionico si forma tipicamente tra un METALLO e un non metallo. Tra due non metalli si forma generalmente un legame covalente." },
+      { question: "I legami idrogeno sono responsabili della struttura a doppia elica del DNA.", isTrue: true, explanation: "Le due catene del DNA sono tenute insieme da legami idrogeno tra le basi complementari (A-T e G-C). I legami idrogeno sono abbastanza forti da mantenere la struttura ma abbastanza deboli da permettere la separazione delle catene durante la replicazione." },
+      { question: "Nelle forze di Van der Waals, molecole più grandi tendono ad avere interazioni più forti.", isTrue: true, explanation: "Le forze di dispersione di London (un tipo di Van der Waals) aumentano con la dimensione e la polarizzabilità delle molecole: molecole più grandi hanno più elettroni e dipoli istantanei più intensi." }
+    ]
+  },
+  'sci-44': {
+    multipleChoice: [
+      { question: "In una reazione chimica bilanciata, cosa rimane costante?", options: ["Il numero di molecole", "Il numero di atomi di ogni elemento", "Il numero di legami chimici", "Il volume delle sostanze"], correctAnswer: 1, explanation: "In una reazione bilanciata, il numero di atomi di ogni elemento è uguale nei reagenti e nei prodotti, rispettando la legge di conservazione della massa." },
+      { question: "Cosa indica la freccia (→) in un'equazione chimica?", options: ["Un equilibrio chimico reversibile", "La direzione della reazione: da reagenti a prodotti", "Un aumento di temperatura", "La presenza di un catalizzatore"], correctAnswer: 1, explanation: "La freccia indica la direzione della trasformazione chimica: i reagenti (a sinistra) si trasformano in prodotti (a destra). Una doppia freccia (⇌) indica un equilibrio reversibile." },
+      { question: "Cosa si intende per 'energia di attivazione' di una reazione?", options: ["L'energia totale dei prodotti", "L'energia minima necessaria per avviare la reazione", "Il calore rilasciato dalla reazione esotermica", "L'energia dei catalizzatori"], correctAnswer: 1, explanation: "L'energia di attivazione è la quantità minima di energia necessaria affinché i reagenti possano trasformarsi in prodotti. I catalizzatori abbassano questa soglia energetica." },
+      { question: "Come si chiama la reazione in cui un elemento sostituisce un altro all'interno di un composto?", options: ["Reazione di sintesi", "Reazione di decomposizione", "Reazione di sostituzione semplice", "Reazione di doppio scambio"], correctAnswer: 2, explanation: "In una reazione di sostituzione semplice, un elemento più reattivo prende il posto di uno meno reattivo in un composto. Es. Zn + CuSO₄ → ZnSO₄ + Cu." },
+      { question: "Come si può aumentare la velocità di una reazione chimica?", options: ["Diminuendo la temperatura", "Riducendo la concentrazione dei reagenti", "Aggiungendo un catalizzatore", "Aumentando il volume del contenitore"], correctAnswer: 2, explanation: "Un catalizzatore aumenta la velocità abbassando l'energia di attivazione. Anche aumentare la temperatura o la concentrazione dei reagenti accelera la reazione." }
+    ],
+    trueFalse: [
+      { question: "In una reazione chimica, i prodotti hanno sempre le stesse proprietà fisiche dei reagenti.", isTrue: false, explanation: "Le proprietà chimiche e fisiche dei prodotti sono DIVERSE da quelle dei reagenti: durante la reazione si rompono e formano legami, creando nuove sostanze con proprietà proprie." },
+      { question: "Una reazione endotermica assorbe calore dall'ambiente.", isTrue: true, explanation: "Nelle reazioni endotermiche, i prodotti hanno energia maggiore dei reagenti: la reazione assorbe energia dall'ambiente sotto forma di calore. La fotosintesi è un esempio." },
+      { question: "I coefficienti stechiometrici in un'equazione possono essere qualsiasi numero decimale.", isTrue: false, explanation: "I coefficienti stechiometrici sono sempre numeri interi positivi: rappresentano il numero di moli (o molecole) di ogni sostanza che partecipano alla reazione bilanciata." },
+      { question: "Un catalizzatore viene consumato durante la reazione chimica.", isTrue: false, explanation: "Il catalizzatore NON viene consumato: partecipa alla reazione ma si rigenera alla fine, rimanendo disponibile per catalizzare altre reazioni. Questa è una caratteristica fondamentale dei catalizzatori." },
+      { question: "La combustione del metano è un esempio di reazione esotermica.", isTrue: true, explanation: "La combustione del metano (CH₄ + 2O₂ → CO₂ + 2H₂O + energia) è una reazione esotermica che rilascia calore. Per questo il gas naturale è usato come combustibile." }
+    ]
+  },
+  'sci-45': {
+    multipleChoice: [
+      { question: "Quale principio descrive il comportamento della solubilità dei gas nelle soluzioni?", options: ["Legge di Dalton", "Legge di Henry", "Legge di Boyle", "Principio di Le Chatelier"], correctAnswer: 1, explanation: "La legge di Henry afferma che la solubilità di un gas in un liquido è proporzionale alla pressione parziale del gas sulla soluzione. Es. più alta la pressione, più CO₂ rimane nelle bibite." },
+      { question: "Come si chiama la soluzione che contiene più soluto di quanto normalmente si possa sciogliere?", options: ["Diluita", "Satura", "Sovrasatura", "Concentrata"], correctAnswer: 2, explanation: "Una soluzione sovrasatura contiene più soluto del limite di saturazione normale, solitamente ottenuta raffreddando lentamente una soluzione calda satura. È instabile: anche una piccola perturbazione causa precipitazione." },
+      { question: "Cosa si intende per proprietà colligative di una soluzione?", options: ["Proprietà che dipendono dalla massa molare del soluto", "Proprietà che dipendono dal numero di particelle di soluto disciolte", "Proprietà che dipendono dalla temperatura", "Proprietà che dipendono dalla natura chimica del solvente"], correctAnswer: 1, explanation: "Le proprietà colligative dipendono solo dal numero di particelle di soluto disciolte, non dalla loro identità chimica. Includono abbassamento della tensione di vapore, ebullioscopico, crioscopico, pressione osmotica." },
+      { question: "Come si esprime la molalità di una soluzione?", options: ["Moli di soluto per litro di soluzione", "Grammi di soluto per 100 grammi di soluzione", "Moli di soluto per chilogrammo di solvente", "Moli di soluto per mole di solvente"], correctAnswer: 2, explanation: "La molalità (m) si esprime come moli di soluto per chilogrammo di solvente (mol/kg). A differenza della molarità, non dipende dalla temperatura perché la massa non cambia con la temperatura." },
+      { question: "Cosa accade quando si aggiunge sale all'acqua usata per cuocere la pasta?", options: ["Il punto di ebollizione diminuisce", "Il punto di ebollizione rimane invariato", "Il punto di ebollizione aumenta leggermente", "L'acqua non bolle più"], correctAnswer: 2, explanation: "L'aggiunta di sale (soluto) innalza leggermente il punto di ebollizione dell'acqua (innalzamento ebullioscopico). In pratica l'effetto è minimo con le quantità usate in cucina." }
+    ],
+    trueFalse: [
+      { question: "La dialisi sfrutta il principio dell'osmosi per purificare il sangue nei pazienti con insufficienza renale.", isTrue: true, explanation: "La dialisi sfrutta la diffusione di sostanze attraverso membrane semipermeabili. Sostanze di scarto passano dal sangue alla soluzione di dialisi attraverso la membrana, purificando il sangue." },
+      { question: "Una soluzione con alta concentrazione di soluto è sempre una soluzione satura.", isTrue: false, explanation: "Una soluzione può essere concentrata (molti soluto) senza essere satura, se non ha ancora raggiunto il limite massimo di scioglimento. La saturazione dipende dalla solubilità massima a quella temperatura." },
+      { question: "La pressione osmotica è una proprietà colligativa.", isTrue: true, explanation: "Sì, la pressione osmotica è una proprietà colligativa che dipende dal numero di particelle di soluto disciolte. È molto importante in biologia per il funzionamento delle cellule." },
+      { question: "La solubilità dei solidi in acqua aumenta sempre con la temperatura.", isTrue: false, explanation: "La maggior parte dei solidi diventa più solubile con l'aumento di temperatura, ma non tutti: alcune sostanze (es. cerio(III) solfato) mostrano solubilità inversa e diventano meno solubili al calore." },
+      { question: "Il soluto abbassa il punto di congelamento della soluzione rispetto al solvente puro.", isTrue: true, explanation: "L'abbassamento crioscopico è una proprietà colligativa: l'aggiunta di un soluto abbassa il punto di congelamento del solvente. Es. l'antigelo nelle auto o il sale sulle strade ghiacciate." }
+    ]
+  },
+  'sci-46': {
+    multipleChoice: [
+      { question: "Come si calcola il pH di una soluzione?", options: ["pH = [OH⁻] / [H⁺]", "pH = -log[H⁺]", "pH = log[H⁺]", "pH = [H⁺] × [OH⁻]"], correctAnswer: 1, explanation: "Il pH è definito come il logaritmo negativo della concentrazione degli ioni H⁺ in soluzione: pH = -log[H⁺]. A 25°C, il prodotto [H⁺]×[OH⁻] = 10⁻¹⁴." },
+      { question: "Quale indicatore di pH vira dal rosso al blu in una soluzione basica?", options: ["Fenolftaleina", "Tornasole", "Metilarancio", "Bromocresolo verde"], correctAnswer: 1, explanation: "Il tornasole (o carta tornasole) è rosso in soluzione acida e blu in soluzione basica/alcalina. È uno degli indicatori acido-base più comuni e facilmente disponibili." },
+      { question: "Cos'è l'acido acetico (aceto) rispetto alla scala del pH?", options: ["Una base forte con pH >10", "Un acido debole con pH tra 3-5", "Un acido forte con pH <1", "Una soluzione neutra con pH = 7"], correctAnswer: 1, explanation: "L'acido acetico (CH₃COOH) è un acido debole: l'aceto ha pH circa 2,5-3. È debole perché si dissocia solo parzialmente in acqua." },
+      { question: "Cosa sono gli anfotere in chimica acido-base?", options: ["Sostanze che non reagiscono né con acidi né con basi", "Sostanze che possono agire sia da acido che da base", "Acidi molto forti che si dissociano completamente", "Basi deboli che non si dissociano"], correctAnswer: 1, explanation: "Le sostanze anfotere possono agire sia da acido (cedendo H⁺) che da base (accettando H⁺) a seconda del contesto. L'acqua è un tipico anfotero: H₂O⇌H⁺+OH⁻ e H₂O+H⁺⇌H₃O⁺." },
+      { question: "Perché la soda caustica (NaOH) è una base forte?", options: ["Perché ha pH = 7", "Perché si dissocia completamente in acqua liberando OH⁻", "Perché contiene ioni di sodio molto reattivi", "Perché assorbe CO₂ dall'aria"], correctAnswer: 1, explanation: "NaOH è una base forte perché si dissocia completamente in acqua: NaOH → Na⁺ + OH⁻. La dissociazione totale genera un'alta concentrazione di ioni OH⁻, rendendo la soluzione molto basica (pH ~14)." }
+    ],
+    trueFalse: [
+      { question: "Un acido forte ha sempre pH = 0.", isTrue: false, explanation: "Il pH di un acido forte dipende anche dalla sua concentrazione. Una soluzione diluita di HCl ha pH più alto di una concentrata. Solo una soluzione 1M di acido forte ha pH = 0." },
+      { question: "La scala del pH è logaritmica: una soluzione con pH = 3 è 10 volte più acida di una con pH = 4.", isTrue: true, explanation: "La scala del pH è logaritmica in base 10: ogni unità di pH corrisponde a un fattore 10 nella concentrazione di H⁺. pH 3 ha [H⁺] = 10⁻³ M, pH 4 ha [H⁺] = 10⁻⁴ M: 10 volte diversi." },
+      { question: "I sistemi tampone del sangue mantengono il pH corporeo costante intorno a 7,4.", isTrue: true, explanation: "Il sangue umano è mantenuto a pH 7,35-7,45 dai sistemi tampone (principalmente bicarbonato/CO₂ e proteine). Variazioni al di fuori di questo range causano acidosi o alcalosi, condizioni pericolose." },
+      { question: "Il prodotto della reazione di neutralizzazione tra HCl e NaOH è sempre neutro (pH = 7).", isTrue: true, explanation: "HCl + NaOH → NaCl + H₂O. Il cloruro di sodio (sale neutro) in acqua ha pH = 7 perché NaCl è sale di acido forte e base forte, i cui ioni non idrolizzano significativamente." },
+      { question: "Una base debole come NH₃ si dissocia completamente in acqua.", isTrue: false, explanation: "Le basi deboli si dissociano solo PARZIALMENTE in acqua. L'ammoniaca (NH₃ + H₂O ⇌ NH₄⁺ + OH⁻) ha una costante di dissociazione Kb piccola: solo una piccola frazione reagisce con l'acqua." }
+    ]
+  },
+  'sci-47': {
+    multipleChoice: [
+      { question: "Come si chiama il processo opposto all'ossidazione?", options: ["Riduzione", "Idrolisi", "Combustione", "Neutralizzazione"], correctAnswer: 0, explanation: "La riduzione è il processo opposto all'ossidazione: mentre l'ossidazione è la perdita di elettroni (aumento del numero di ossidazione), la riduzione è l'acquisto di elettroni (diminuzione del numero di ossidazione)." },
+      { question: "Qual è il numero di ossidazione dell'ossigeno nella maggior parte dei composti?", options: ["+2", "0", "-1", "-2"], correctAnswer: 3, explanation: "L'ossigeno ha quasi sempre numero di ossidazione -2 nei composti, tranne nei perossidi (es. H₂O₂: -1) e nei superossidi (-½). Questa regola è fondamentale per calcolare i numeri di ossidazione." },
+      { question: "Cosa è l'elettrolisi?", options: ["Una reazione spontanea che produce corrente elettrica", "L'uso di corrente elettrica per forzare reazioni redox non spontanee", "La dissoluzione di metalli in acido", "La combustione di metalli in presenza di ossigeno"], correctAnswer: 1, explanation: "L'elettrolisi usa energia elettrica esterna per forzare reazioni redox non spontanee. Esempi: produzione di alluminio, cloro, idrogeno, cromatura e argentatura galvanica." },
+      { question: "Qual è la differenza tra corrosione galvanica e corrosione chimica?", options: ["Non ci sono differenze: sono lo stesso fenomeno", "La corrosione galvanica coinvolge due metalli a contatto in un elettrolita, quella chimica no", "La corrosione chimica richiede corrente elettrica", "La corrosione galvanica è meno dannosa"], correctAnswer: 1, explanation: "La corrosione galvanica si verifica quando due metalli diversi sono a contatto in presenza di un elettrolita: il metallo meno nobile si ossida più rapidamente. La corrosione chimica avviene senza trasferimento di corrente elettrica." },
+      { question: "Come si protegge l'acciaio dalla ruggine con la protezione catodica?", options: ["Rivestendo l'acciaio con vernice isolante", "Collegando l'acciaio a un metallo più reattivo (zinco) che si ossida al posto dell'acciaio", "Immergendo l'acciaio in una soluzione acida per formare uno strato protettivo", "Aggiungendo cromo all'acciaio"], correctAnswer: 1, explanation: "Nella protezione catodica, un metallo sacrificale più reattivo (anodo sacrificale, tipicamente zinco o magnesio) si ossida preferenzialmente, proteggendo l'acciaio dalla corrosione." }
+    ],
+    trueFalse: [
+      { question: "Nella ruggine (Fe₂O₃), il ferro ha numero di ossidazione +3.", isTrue: true, explanation: "Nell'ossido ferrico (Fe₂O₃), il ferro ha numero di ossidazione +3: ha ceduto 3 elettroni all'ossigeno. Questa è una tipica reazione redox di ossidazione del ferro." },
+      { question: "In una pila elettrochimica, al catodo avviene l'ossidazione.", isTrue: false, explanation: "È l'opposto: in una pila al CATODO avviene la RIDUZIONE (acquisto di elettroni), mentre all'ANODO avviene l'ossidazione (perdita di elettroni). Gli elettroni fluiscono dall'anodo al catodo nel circuito esterno." },
+      { question: "La fotosintesi è una reazione redox biologica in cui l'acqua viene ossidata e la CO₂ viene ridotta.", isTrue: true, explanation: "Nella fotosintesi, l'acqua (H₂O) viene ossidata liberando O₂, mentre la CO₂ viene ridotta a glucosio (CH₂O)n. È una delle reazioni redox più importanti in biologia." },
+      { question: "L'acciaio inossidabile è resistente alla corrosione perché non subisce mai ossidazione.", isTrue: false, explanation: "L'acciaio inossidabile (con cromo) forma uno strato protettivo di ossido di cromo (Cr₂O₃) sulla superficie. Questo strato passivante si riformaautomaticamente se danneggiato, proteggendo il metallo sottostante." },
+      { question: "Il numero di ossidazione dell'idrogeno nei composti è sempre +1.", isTrue: false, explanation: "L'idrogeno ha quasi sempre +1 nei composti (es. HCl, H₂O), ma negli idruri metallici (es. NaH, CaH₂) ha numero di ossidazione -1, perché è più elettronegativo dei metalli." }
+    ]
+  },
+  'sci-48': {
+    multipleChoice: [
+      { question: "Quali sono i quattro elementi principali che costituiscono i composti organici?", options: ["Fe, Cu, Zn, Ni", "C, H, O, N", "Na, K, Ca, Mg", "S, P, Cl, F"], correctAnswer: 1, explanation: "I composti organici sono basati principalmente su carbonio (C), idrogeno (H), ossigeno (O) e azoto (N). Il carbonio è il nucleo fondamentale, ma quasi tutti i composti organici contengono anche H." },
+      { question: "Cosa distingue gli alcoli dagli eteri nella chimica organica?", options: ["Gli alcoli hanno il gruppo -COOH, gli eteri -NH₂", "Gli alcoli hanno il gruppo -OH legato a un carbonio, gli eteri hanno ossigeno tra due carboni (R-O-R)", "Non c'è differenza strutturale tra alcoli ed eteri", "Gli alcoli hanno legami tripli, gli eteri legami doppi"], correctAnswer: 1, explanation: "Gli alcoli hanno il gruppo idrossile (-OH) direttamente legato a un carbonio (R-OH). Gli eteri hanno un atomo di ossigeno tra due gruppi carboniosi (R-O-R'), come nel dietiletere (CH₃CH₂-O-CH₂CH₃)." },
+      { question: "Cos'è la formula di struttura in chimica organica?", options: ["La formula che indica solo il numero di atomi", "La rappresentazione che mostra come gli atomi sono collegati tra loro", "La formula della massa molecolare", "Il nome IUPAC del composto"], correctAnswer: 1, explanation: "La formula di struttura mostra i legami tra gli atomi della molecola organica, inclusi i legami semplici, doppi e tripli e la disposizione della catena carboniosa." },
+      { question: "Come si chiama il gruppo funzionale degli acidi carbossilici?", options: ["-OH", "-NH₂", "-COOH", "-COO-"], correctAnswer: 2, explanation: "Il gruppo carbossilico (-COOH) caratterizza gli acidi carbossilici. Contiene sia un gruppo carbonilico (C=O) che un gruppo idrossile (-OH). Esempi: acido acetico (CH₃COOH), acido formico (HCOOH)." },
+      { question: "Cosa si intende per 'chiralità' in chimica organica?", options: ["La capacità di formare legami multipli", "La proprietà di una molecola di non essere sovrapponibile alla sua immagine speculare", "Il numero di isomeri di una molecola", "La reattività del gruppo funzionale"], correctAnswer: 1, explanation: "Un composto chirale non è sovrapponibile alla sua immagine speculare, come la mano destra e sinistra. Le due forme speculari si chiamano enantiomeri e possono avere proprietà biologiche molto diverse." }
+    ],
+    trueFalse: [
+      { question: "I grassi (trigliceridi) sono composti organici appartenenti alla classe degli esteri.", isTrue: true, explanation: "I trigliceridi sono esteri formati dalla reazione tra glicerolo (tre gruppi -OH) e tre acidi grassi (con gruppo -COOH). Il legame estere (-COO-) caratterizza questa classe di composti." },
+      { question: "Il benzene è un idrocarburo alifatico con struttura a catena lineare.", isTrue: false, explanation: "Il benzene è un idrocarburo AROMATICO con struttura ad anello ciclico a 6 carboni con elettroni delocalizzati. I composti alifatici hanno catene lineari o ramificate senza struttura aromatica." },
+      { question: "Le ammine sono basi in acqua perché il gruppo -NH₂ può accettare un protone.", isTrue: true, explanation: "Le ammine (R-NH₂) sono basi perché l'azoto ha un doppietto elettronico libero che può accettare un protone (H⁺) dall'acqua: R-NH₂ + H₂O ⇌ R-NH₃⁺ + OH⁻." },
+      { question: "Gli isomeri di struttura hanno la stessa formula molecolare ma disposizione diversa degli atomi.", isTrue: true, explanation: "Gli isomeri di struttura (o isomeri costituzionali) hanno la stessa formula molecolare ma diversa connessione degli atomi. Es. n-butano e isobutano (entrambi C₄H₁₀) con struttura lineare e ramificata rispettivamente." },
+      { question: "La chimica organica studia solo i composti estratti da organismi viventi.", isTrue: false, explanation: "Oggi la chimica organica studia tutti i composti del carbonio, siano essi naturali o sintetici. La sintesi di Wöhler (1828) dimostrò che i composti organici possono essere prodotti in laboratorio." }
+    ]
+  },
+  'sci-49': {
+    multipleChoice: [
+      { question: "Qual è la formula generale degli alcani?", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], correctAnswer: 1, explanation: "Gli alcani seguono la formula generale CₙH₂ₙ₊₂, dove n è il numero di atomi di carbonio. Es: metano CH₄ (n=1), etano C₂H₆ (n=2), propano C₃H₈ (n=3)." },
+      { question: "Come si chiama la reazione tipica degli alcani con l'ossigeno?", options: ["Polimerizzazione", "Alogenazione", "Combustione", "Addizione"], correctAnswer: 2, explanation: "Gli alcani reagiscono principalmente attraverso la combustione (con O₂): CₙH₂ₙ₊₂ + O₂ → CO₂ + H₂O + energia. È per questo che sono usati come combustibili (metano, propano, butano)." },
+      { question: "Quali idrocarburi sono fondamentali per la produzione di polimeri plastici?", options: ["Alcani saturi", "Alcheni (con doppio legame C=C)", "Alchini aromatici", "Tutti gli idrocarburi saturi"], correctAnswer: 1, explanation: "Gli alcheni, grazie al doppio legame C=C reattivo, possono polimerizzare per addizione formando polimeri come polietilene (da etilene) e polipropilene (da propilene)." },
+      { question: "Perché gli idrocarburi aromatici si chiamano così?", options: ["Perché sono tutti profumati e inodori", "Perché storicamente molti composti aromatici avevano un odore caratteristico", "Perché contengono atomi di aroma", "Perché si trovano solo nei profumi"], correctAnswer: 1, explanation: "Il termine 'aromatico' deriva dal fatto che molti dei primi composti di questa classe scoperti avevano odori caratteristici. Oggi il termine si riferisce alla struttura con anello benzenico stabilizzato dagli elettroni delocalizzati." },
+      { question: "Qual è la principale applicazione industriale del cracking del petrolio?", options: ["Produzione di acqua distillata", "Conversione di idrocarburi pesanti in frazioni più leggere e utili come benzina", "Sintesi di farmaci", "Purificazione dell'acqua marina"], correctAnswer: 1, explanation: "Il cracking (termico o catalitico) rompe catene carboniose lunghe di idrocarburi pesanti in molecole più corte, aumentando la produzione di benzina e altri prodotti leggeri dalla stessa quantità di petrolio grezzo." }
+    ],
+    trueFalse: [
+      { question: "Il propano e il butano sono alcani usati come gas liquefatti per uso domestico.", isTrue: true, explanation: "Propano (C₃H₈) e butano (C₄H₁₀) sono alcani facilmente liquefabili a pressione moderata, usati come GPL (Gas di Petrolio Liquefatto) per riscaldamento, cucine e industria." },
+      { question: "Gli alchini hanno almeno un legame doppio C=C nella loro struttura.", isTrue: false, explanation: "Gli alchini hanno almeno un legame TRIPLO C≡C, non doppio. I composti con legame doppio C=C sono gli alcheni. Il legame triplo rende gli alchini molto reattivi." },
+      { question: "Il benzene è classificato come idrocarburo insaturo.", isTrue: true, explanation: "Il benzene (C₆H₆) è tecnicamente insaturo perché non segue la formula CₙH₂ₙ₊₂ degli alcani saturi. Tuttavia ha proprietà uniche dovute alla delocalizzazione degli elettroni nell'anello aromatico." },
+      { question: "Gli idrocarburi sono la principale fonte di energia fossile (petrolio, gas naturale, carbone).", isTrue: true, explanation: "I combustibili fossili (petrolio, gas naturale, carbone) sono composti principalmente da idrocarburi. La loro combustione è la principale fonte di energia dell'umanità e la principale causa di emissioni di CO₂." },
+      { question: "I composti aromatici come il benzene sono completamente sicuri per la salute.", isTrue: false, explanation: "Il benzene e molti composti aromatici sono tossici e cancerogeni. Il benzene in particolare è classificato come cancerogeno di classe 1 dall'IARC e può causare leucemia con esposizione prolungata." }
+    ]
+  },
+  'sci-50': {
+    multipleChoice: [
+      { question: "Come si chiama la reazione in cui i monomeri si legano con eliminazione di piccole molecole (es. acqua)?", options: ["Polimerizzazione per addizione", "Polimerizzazione per condensazione", "Depolimerizzazione", "Copolimerizzazione"], correctAnswer: 1, explanation: "La polimerizzazione per condensazione forma il polimero con eliminazione di piccole molecole (acqua, HCl, ecc.). Esempi: nylon (poliammide), poliestere (PET), cellulosa, proteine." },
+      { question: "Cosa sono le microplastiche e come si formano?", options: ["Plastiche biodegradabili di nuova generazione", "Piccoli frammenti < 5 mm derivanti dalla degradazione delle plastiche", "Additivi chimici nelle plastiche", "Plastiche usate in microelettronica"], correctAnswer: 1, explanation: "Le microplastiche sono frammenti di dimensioni inferiori a 5 mm che si formano dalla frammentazione fisica e chimica delle plastiche nell'ambiente. Inquinano oceani, suoli e catena alimentare." },
+      { question: "Qual è la principale proprietà che rende le plastiche così utili ma anche problematiche?", options: ["Sono molto pesanti e rigide", "Sono biodegradabili e si decompongono rapidamente", "Sono leggere, resistenti, economiche ma non biodegradabili", "Sono solubili in acqua"], correctAnswer: 2, explanation: "Le plastiche combinano leggerezza, resistenza, impermeabilità ed economicità. Ma queste stesse caratteristiche le rendono problematiche: la resistenza alla degradazione causa persistenza nell'ambiente per centinaia di anni." },
+      { question: "Cosa sono i polimeri termoplastici?", options: ["Polimeri che bruciano facilmente", "Polimeri che si ammorbidiscono con il calore e possono essere rifusi e riciclati", "Polimeri che si decompongono con il calore", "Polimeri che non cambiano con la temperatura"], correctAnswer: 1, explanation: "I termoplastici (PE, PVC, nylon, PET) si ammorbidiscono al riscaldamento e possono essere rifusi e riformati più volte. Questa proprietà li rende riciclabili meccanicamente." },
+      { question: "Quale polimero naturale costituisce l'esoscheletro degli insetti e la parete cellulare dei funghi?", options: ["Cellulosa", "Amido", "Chitina", "Glicogeno"], correctAnswer: 2, explanation: "La chitina è un polisaccaride strutturale naturale che forma l'esoscheletro di insetti, crostacei e aracnidi, e le pareti cellulari dei funghi. È il secondo biopolimero più abbondante in natura dopo la cellulosa." }
+    ],
+    trueFalse: [
+      { question: "La bachelite è stata la prima plastica sintetica commerciale, sviluppata nel 1907.", isTrue: true, explanation: "La bachelite (polifenolo-formaldeide) fu sviluppata da Leo Baekeland nel 1907 ed è considerata la prima vera plastica sintetica commerciale. È un polimero termoindurente ancora usato oggi in componenti elettrici." },
+      { question: "Tutti i polimeri sintetici possono essere riciclati facilmente.", isTrue: false, explanation: "Solo i polimeri termoplastici possono essere riciclati fondendoli. I termoindurenti (bachelite, resine epossidiche) non possono essere rifusi e riciclati meccanicamente. Inoltre la qualità tende a degradarsi ad ogni ciclo." },
+      { question: "Le bioplastiche sono sempre completamente biodegradabili in condizioni ambientali normali.", isTrue: false, explanation: "Non tutte le bioplastiche si degradano facilmente. Alcune richiedono condizioni specifiche (compostaggio industriale ad alta temperatura) per degradarsi correttamente. 'Bio' nel nome si riferisce spesso all'origine biologica, non alla biodegradabilità." },
+      { question: "Il polietilene (PE) è prodotto per polimerizzazione per addizione dell'etilene.", isTrue: true, explanation: "Il polietilene si ottiene dalla polimerizzazione per addizione del monomero etilene (CH₂=CH₂): i doppi legami si aprono e le molecole si uniscono formando lunghe catene (-CH₂-CH₂-)ₙ senza perdita di atomi." },
+      { question: "L'inquinamento da plastica riguarda solo gli oceani e non i suoli e l'aria.", isTrue: false, explanation: "L'inquinamento da plastica è pervasivo: le microplastiche sono state trovate nei suoli agricoli, nell'aria (nanoplastiche aeree), nelle acque dolci, nel ghiaccio polare, nei pesci, nelle cozze e persino nel sangue umano." }
+    ]
+  }
+};
+
+// Apply patches: add new questions to existing ones
+let modified = 0;
+for (const topic of data.topics) {
+  if (newQuestions[topic.id]) {
+    const patch = newQuestions[topic.id];
+    
+    // Check current counts
+    const currentMC = topic.quiz.multipleChoice.length;
+    const currentTF = topic.quiz.trueFalse.length;
+    const targetMC = 10;
+    const targetTF = 10;
+    
+    // Add MC questions if needed
+    if (currentMC < targetMC) {
+      const needed = targetMC - currentMC;
+      topic.quiz.multipleChoice.push(...patch.multipleChoice.slice(0, needed));
+      console.log(`${topic.id}: Added ${needed} MC questions (${currentMC} -> ${topic.quiz.multipleChoice.length})`);
+    } else {
+      console.log(`${topic.id}: MC already at ${currentMC} (no MC added)`);
+    }
+    
+    // Add TF questions if needed
+    if (currentTF < targetTF) {
+      const needed = targetTF - currentTF;
+      topic.quiz.trueFalse.push(...patch.trueFalse.slice(0, needed));
+      console.log(`${topic.id}: Added ${needed} TF questions (${currentTF} -> ${topic.quiz.trueFalse.length})`);
+    } else {
+      console.log(`${topic.id}: TF already at ${currentTF} (no TF added)`);
+    }
+    
+    modified++;
+  }
+}
+
+console.log(`\nTotal topics modified: ${modified}`);
+fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf8');
+console.log('File written successfully!');

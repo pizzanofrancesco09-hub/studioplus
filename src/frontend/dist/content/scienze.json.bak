@@ -1,0 +1,990 @@
+{
+  "subjectName": "Scienze",
+  "topics": [
+    {
+      "id": "sci-01",
+      "title": "La cellula: struttura e funzioni",
+      "difficulty": "facile",
+      "summary": "La cellula è l'unità fondamentale di tutti gli esseri viventi. Ogni organismo, dal più semplice batterio al più complesso essere umano, è composto da cellule che svolgono le funzioni necessarie alla vita. Esistono due grandi categorie di cellule: le cellule procariotiche e le cellule eucariotiche.\n\nLe cellule procariotiche sono le più semplici: non possiedono un nucleo delimitato da una membrana e il loro materiale genetico si trova libero nel citoplasma. Appartengono a questo gruppo i batteri e gli archei. Le cellule eucariotiche, invece, sono più complesse e caratterizzano tutti gli altri esseri viventi, dai funghi alle piante, dagli animali ai protisti. Il loro elemento distintivo è la presenza di un nucleo ben definito, separato dal citoplasma da una doppia membrana nucleare.\n\nAll'interno della cellula eucariotica troviamo numerosi organuli, ciascuno con una funzione specifica. I mitocondri sono detti la \"centrale energetica\" della cellula perché producono energia sotto forma di ATP attraverso la respirazione cellulare. Il reticolo endoplasmatico è un sistema di membrane che partecipa alla sintesi e al trasporto di proteine e lipidi. L'apparato di Golgi riceve le molecole prodotte dal reticolo endoplasmatico, le modifica e le smista verso le loro destinazioni finali. I lisosomi contengono enzimi digestivi e si occupano di degradare sostanze estranee o componenti cellulari danneggiati.\n\nNelle cellule vegetali si trovano anche i cloroplasti, organuli responsabili della fotosintesi, e i vacuoli centrali, grandi compartimenti che regolano la pressione osmotica e immagazzinano sostanze di riserva. Sia le cellule animali che quelle vegetali sono delimitate da una membrana plasmatica, ma le cellule vegetali presentano anche una parete cellulare rigida composta principalmente da cellulosa, che fornisce sostegno e protezione.\n\nLa membrana plasmatica ha un ruolo cruciale nel controllare gli scambi di sostanze tra l'interno e l'esterno della cellula. Il citoplasma, la sostanza gelatinosa che riempie la cellula, contiene tutti gli organuli e funge da mezzo di trasporto per le molecole. Lo studio della cellula è fondamentale per comprendere i processi biologici di base, come la crescita, la riproduzione e la risposta agli stimoli ambientali.",
+      "quiz": {
+        "multipleChoice": [
+          {
+            "question": "Qual è la caratteristica principale che distingue le cellule eucariotiche da quelle procariotiche?",
+            "options": ["La presenza di mitocondri", "La presenza di un nucleo delimitato da membrana", "La capacità di compiere la fotosintesi", "La presenza di una parete cellulare"],
+            "correctAnswer": 1,
+            "explanation": "Le cellule eucariotiche si distinguono per la presenza di un nucleo ben definito, separato dal citoplasma da una doppia membrana nucleare. Le cellule procariotiche (batteri e archei) invece hanno il materiale genetico libero nel citoplasma."
+          },
+          {
+            "question": "Come vengono chiamati i 'laboratori energetici' della cellula che producono ATP?",
+            "options": ["Ribosomi", "Lisosomi", "Mitocondri", "Vacuoli"],
+            "correctAnswer": 2,
+            "explanation": "I mitocondri sono detti la 'centrale energetica' della cellula perché producono energia sotto forma di ATP attraverso la respirazione cellulare."
+          },
+          {
+            "question": "Quale organulo cellulare è responsabile della modifica e dello smistamento delle proteine verso le loro destinazioni finali?",
+            "options": ["Reticolo endoplasmatico", "Apparato di Golgi", "Lisosoma", "Cloroplasto"],
+            "correctAnswer": 1,
+            "explanation": "L'apparato di Golgi riceve le molecole prodotte dal reticolo endoplasmatico, le modifica e le smista verso le loro destinazioni finali dentro e fuori dalla cellula."
+          },
+          {
+            "question": "Quale struttura è presente nelle cellule vegetali ma assente in quelle animali?",
+            "options": ["Membrana plasmatica", "Mitocondri", "Parete cellulare", "Ribosomi"],
+            "correctAnswer": 2,
+            "explanation": "Le cellule vegetali presentano una parete cellulare rigida composta principalmente da cellulosa, che fornisce sostegno e protezione. Questa struttura è assente nelle cellule animali."
+          },
+          {
+            "question": "Quale organulo cellulare contiene enzimi digestivi e si occupa di degradare sostanze estranee?",
+            "options": ["Vacuolo", "Lisosoma", "Ribosoma", "Nucleo"],
+            "correctAnswer": 1,
+            "explanation": "I lisosomi contengono enzimi digestivi e si occupano di degradare sostanze estranee o componenti cellulari danneggiati, svolgendo una funzione di 'riciclo' della cellula."
+          }
+        ],
+        "trueFalse": [
+          {
+            "question": "I batteri sono esempi di cellule eucariotiche.",
+            "isTrue": false,
+            "explanation": "I batteri sono organismi procarioti: le loro cellule non possiedono un nucleo delimitato da una membrana. Le cellule eucariotiche, invece, caratterizzano organismi come funghi, piante e animali."
+          },
+          {
+            "question": "I cloroplasti sono organuli presenti solo nelle cellule vegetali e sono responsabili della fotosintesi.",
+            "isTrue": true,
+            "explanation": "I cloroplasti sono organuli tipici delle cellule vegetali, responsabili della fotosintesi. Non si trovano nelle cellule animali."
+          },
+          {
+            "question": "Il reticolo endoplasmatico è una struttura che partecipa alla sintesi e al trasporto di proteine e lipidi.",
+            "isTrue": true,
+            "explanation": "Il reticolo endoplasmatico è un sistema di membrane che partecipa alla sintesi e al trasporto di proteine (reticolo ruvido) e lipidi (reticolo liscio)."
+          },
+          {
+            "question": "Tutte le cellule viventi, sia animali che vegetali, sono prive di membrana plasmatica.",
+            "isTrue": false,
+            "explanation": "Tutte le cellule viventi sono delimitate da una membrana plasmatica, che regola gli scambi di sostanze tra l'interno e l'esterno della cellula."
+          },
+          {
+            "question": "L'uomo è composto da cellule eucariotiche.",
+            "isTrue": true,
+            "explanation": "L'uomo, come tutti gli animali, è composto da cellule eucariotiche, ovvero cellule dotate di un nucleo delimitato da membrana e di numerosi organuli specializzati."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sci-02",
+      "title": "La membrana cellulare e il trasporto",
+      "difficulty": "media",
+      "summary": "La membrana cellulare, detta anche membrana plasmatica, è una struttura sottile e flessibile che delimita ogni cellula e regola gli scambi di sostanze con l'ambiente esterno. Il suo modello strutturale di riferimento è il modello a mosaico fluido, proposto da Singer e Nicolson nel 1972, che descrive la membrana come un doppio strato fosfolipidico in cui sono immerse proteine di vario tipo.\n\nI fosfolipidi sono molecole con una testa idrofila (che ama l'acqua) e due code idrofobe (che la fuggono). Questa proprietà fa sì che i fosfolipidi si organizzino spontaneamente in un doppio strato: le teste si rivolgono verso l'acqua all'esterno e all'interno della cellula, mentre le code si affacciano l'una verso l'altra, formando un ambiente idrofobo interno. Le proteine immerse in questo strato svolgono funzioni di trasporto, riconoscimento cellulare, adesione e segnalazione.\n\nIl trasporto delle sostanze attraverso la membrana avviene con due meccanismi principali: il trasporto passivo e il trasporto attivo. Il trasporto passivo non richiede energia e avviene secondo il gradiente di concentrazione, ovvero dal luogo con maggiore concentrazione a quello con minore concentrazione. La diffusione semplice riguarda molecole piccole e apolari come l'ossigeno e l'anidride carbonica. La diffusione facilitata, invece, coinvolge molecole più grandi o cariche che si spostano attraverso proteine canale o proteine carrier specifiche. L'osmosi è un caso particolare di diffusione semplice e riguarda il movimento dell'acqua attraverso una membrana semipermeabile.\n\nIl trasporto attivo, al contrario, richiede energia sotto forma di ATP e consente alla cellula di spostare molecole contro gradiente, cioè da zone a bassa concentrazione verso zone ad alta concentrazione. Un esempio classico è la pompa sodio-potassio, che mantiene il corretto equilibrio ionico all'interno della cellula. Esistono anche meccanismi di trasporto in massa: l'endocitosi permette alla cellula di inglobare sostanze dall'esterno avvolgendole con la membrana, mentre l'esocitosi è il processo inverso, con cui la cellula espelle sostanze verso l'esterno. La corretta regolazione di questi processi è essenziale per la sopravvivenza e il funzionamento della cellula.",
+      "quiz": {
+        "multipleChoice": [
+          {
+            "question": "Qual è il modello strutturale che descrive la membrana cellulare?",
+            "options": ["Modello a doppia elica", "Modello a mosaico fluido", "Modello a strati rigidi", "Modello a matrice proteica"],
+            "correctAnswer": 1,
+            "explanation": "Il modello a mosaico fluido, proposto da Singer e Nicolson nel 1972, descrive la membrana come un doppio strato fosfolipidico in cui sono immerse proteine di vario tipo."
+          },
+          {
+            "question": "Quale tipo di trasporto non richiede energia e segue il gradiente di concentrazione?",
+            "options": ["Trasporto attivo", "Endocitosi", "Esocitosi", "Trasporto passivo"],
+            "correctAnswer": 3,
+            "explanation": "Il trasporto passivo non richiede energia e avviene secondo il gradiente di concentrazione, ovvero dal luogo con maggiore concentrazione a quello con minore concentrazione."
+          },
+          {
+            "question": "Come si chiama il processo attraverso cui la cellula ingoia grandi particelle o altre cellule?",
+            "options": ["Osmosi", "Esocitosi", "Fagocitosi", "Diffusione"],
+            "correctAnswer": 2,
+            "explanation": "La fagocitosi è un meccanismo di endocitosi in cui la cellula ingloba grandi particelle solide o altre cellule avvolgendole con la membrana plasmatica."
+          },
+          {
+            "question": "La pompa sodio-potassio è un esempio di quale tipo di trasporto?",
+            "options": ["Diffusione semplice", "Osmosi", "Trasporto attivo", "Diffusione facilitata"],
+            "correctAnswer": 2,
+            "explanation": "La pompa sodio-potassio è un esempio di trasporto attivo: utilizza energia (ATP) per spostare ioni contro il gradiente di concentrazione, mantenendo il corretto equilibrio ionico nella cellula."
+          },
+          {
+            "question": "Come si orientano le code idrofobe dei fosfolipidi nel doppio strato della membrana?",
+            "options": ["Verso l'esterno della cellula", "Verso l'interno della cellula", "Rivolte verso l'acqua", "Rivolte l'una verso l'altra, all'interno del doppio strato"],
+            "correctAnswer": 3,
+            "explanation": "Nel doppio strato fosfolipidico, le code idrofobe (che fuggono l'acqua) si affacciano l'una verso l'altra, formando l'ambiente interno idrofobo della membrana, mentre le teste idrofile si rivolgono verso l'acqua."
+          }
+        ],
+        "trueFalse": [
+          {
+            "question": "L'osmosi è un caso particolare di diffusione che riguarda il movimento dell'acqua attraverso una membrana semipermeabile.",
+            "isTrue": true,
+            "explanation": "L'osmosi è definita come il movimento dell'acqua attraverso una membrana semipermeabile dal luogo con minore concentrazione di soluti verso quello con maggiore concentrazione."
+          },
+          {
+            "question": "Il trasporto attivo avviene sempre nel senso del gradiente di concentrazione, senza consumo di energia.",
+            "isTrue": false,
+            "explanation": "Il trasporto attivo, al contrario, richiede energia sotto forma di ATP e consente alla cellula di spostare molecole contro gradiente, cioè da zone a bassa a zone ad alta concentrazione."
+          },
+          {
+            "question": "I fosfolipidi hanno una testa idrofila e due code idrofobe.",
+            "isTrue": true,
+            "explanation": "I fosfolipidi sono molecole anfipatiche: la loro testa è idrofila (ama l'acqua) e le due code sono idrofobe (fuggono l'acqua). Questa proprietà è alla base dell'organizzazione del doppio strato."
+          },
+          {
+            "question": "La diffusione facilitata richiede l'uso di energia ATP per trasportare le molecole.",
+            "isTrue": false,
+            "explanation": "La diffusione facilitata è un tipo di trasporto passivo: avviene senza consumo di energia, seguendo il gradiente di concentrazione, ma attraverso proteine canale o carrier specifiche."
+          },
+          {
+            "question": "Le proteine di membrana possono svolgere funzioni di trasporto, riconoscimento cellulare e segnalazione.",
+            "isTrue": true,
+            "explanation": "Le proteine immerse nel doppio strato fosfolipidico svolgono funzioni di trasporto, riconoscimento cellulare, adesione e segnalazione, rendendo la membrana una struttura dinamica e funzionale."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sci-03",
+      "title": "Il nucleo cellulare e il DNA",
+      "difficulty": "media",
+      "summary": "Il nucleo cellulare è il centro di controllo della cellula eucariotica. È delimitato da un involucro nucleare composto da due membrane concentriche, attraversate da numerosi pori nucleari che permettono lo scambio di molecole tra il nucleo e il citoplasma. All'interno del nucleo si trovano il nucleoplasma, uno o più nucleoli e, soprattutto, il materiale genetico.\n\nIl DNA (acido desossiribonucleico) è la molecola che contiene le istruzioni genetiche necessarie per lo sviluppo, il funzionamento e la riproduzione di ogni essere vivente. La struttura del DNA è quella della doppia elica, descritta per la prima volta da Watson e Crick nel 1953. Questa struttura è formata da due catene polinucleotidiche avvolte l'una intorno all'altra. Ogni nucleotide è composto da uno zucchero (il desossiribosio), un gruppo fosfato e una delle quattro basi azotate: adenina (A), timina (T), guanina (G) e citosina (C). Le due catene sono tenute insieme da legami idrogeno tra basi complementari: A si lega sempre con T, e G si lega sempre con C.\n\nNel nucleo delle cellule eucariotiche, il DNA non si trova libero ma è avvolto attorno a proteine chiamate istoni, formando strutture dette nucleosomi. L'insieme di DNA e proteine prende il nome di cromatina, che si condensa ulteriormente a formare i cromosomi visibili durante la divisione cellulare. L'uomo possiede 46 cromosomi, disposti in 23 coppie.\n\nL'informazione contenuta nel DNA viene letta e tradotta in proteine attraverso due processi fondamentali: la trascrizione e la traduzione. Durante la trascrizione, una porzione di DNA viene copiata in una molecola di RNA messaggero (mRNA) grazie all'enzima RNA polimerasi. L'mRNA esce dal nucleo e raggiunge i ribosomi nel citoplasma, dove avviene la traduzione: la sequenza di basi dell'mRNA viene letta a triplette (codoni) e ogni tripletta corrisponde a uno specifico aminoacido. La sequenza di aminoacidi forma così una proteina. Questo flusso di informazioni, dal DNA all'RNA alle proteine, è noto come dogma centrale della biologia molecolare.",
+      "quiz": {
+        "multipleChoice": [
+          {
+            "question": "Chi descrisse per la prima volta la struttura a doppia elica del DNA?",
+            "options": ["Darwin e Mendel", "Watson e Crick", "Pasteur e Koch", "Linneo e Lamarck"],
+            "correctAnswer": 1,
+            "explanation": "La struttura a doppia elica del DNA fu descritta per la prima volta da James Watson e Francis Crick nel 1953, utilizzando anche i dati di cristallografia a raggi X di Rosalind Franklin."
+          },
+          {
+            "question": "Quanti cromosomi possiede la cellula somatica umana?",
+            "options": ["23", "44", "46", "48"],
+            "correctAnswer": 2,
+            "explanation": "L'uomo possiede 46 cromosomi, disposti in 23 coppie di cromosomi omologhi. Questi cromosomi sono presenti nelle cellule somatiche (diploidi), mentre i gameti hanno 23 cromosomi."
+          },
+          {
+            "question": "Come si chiama il complesso di DNA e proteine che costituisce i cromosomi?",
+            "options": ["Nucleosoma", "Cromatina", "Plasmide", "Ribosoma"],
+            "correctAnswer": 1,
+            "explanation": "L'insieme di DNA e proteine (istoni) prende il nome di cromatina. La cromatina si condensa ulteriormente durante la divisione cellulare per formare i cromosomi visibili al microscopio."
+          },
+          {
+            "question": "Quale base azotata del DNA è complementare alla adenina (A)?",
+            "options": ["Guanina (G)", "Citosina (C)", "Uracile (U)", "Timina (T)"],
+            "correctAnswer": 3,
+            "explanation": "Nel DNA, l'adenina (A) si lega sempre con la timina (T) attraverso legami idrogeno. L'altra coppia di basi complementari è guanina (G) - citosina (C)."
+          },
+          {
+            "question": "Quale processo consente di copiare le istruzioni del DNA in una molecola di mRNA?",
+            "options": ["Traduzione", "Replicazione", "Trascrizione", "Traslocazione"],
+            "correctAnswer": 2,
+            "explanation": "La trascrizione è il processo in cui una porzione di DNA viene copiata in una molecola di RNA messaggero (mRNA) grazie all'enzima RNA polimerasi."
+          }
+        ],
+        "trueFalse": [
+          {
+            "question": "Il DNA nelle cellule eucariotiche si trova libero nel citoplasma.",
+            "isTrue": false,
+            "explanation": "Nelle cellule eucariotiche il DNA si trova nel nucleo, avvolto attorno a proteine chiamate istoni e organizzato in cromatina. Nelle cellule procariotiche il DNA è libero nel citoplasma."
+          },
+          {
+            "question": "La struttura del DNA è formata da due catene polinucleotidiche avvolte a formare una doppia elica.",
+            "isTrue": true,
+            "explanation": "Watson e Crick descrissero nel 1953 la struttura del DNA come una doppia elica: due catene polinucleotidiche avvolte l'una intorno all'altra e tenute insieme da legami idrogeno tra basi complementari."
+          },
+          {
+            "question": "Ogni nucleotide del DNA è composto da uno zucchero, un gruppo fosfato e una base azotata.",
+            "isTrue": true,
+            "explanation": "Ogni nucleotide è composto da tre parti: il desossiribosio (lo zucchero), un gruppo fosfato e una delle quattro basi azotate (adenina, timina, guanina o citosina)."
+          },
+          {
+            "question": "I pori nucleari impediscono qualsiasi scambio di molecole tra il nucleo e il citoplasma.",
+            "isTrue": false,
+            "explanation": "I pori nucleari permettono lo scambio di molecole tra il nucleo e il citoplasma. Attraverso di essi, ad esempio, l'mRNA prodotto per trascrizione esce dal nucleo per raggiungere i ribosomi."
+          },
+          {
+            "question": "L'informazione genetica fluisce dal DNA all'RNA e poi alle proteine.",
+            "isTrue": true,
+            "explanation": "Questo flusso di informazioni (DNA → RNA → proteina) è noto come dogma centrale della biologia molecolare e descrive come l'informazione genetica viene espressa nelle cellule."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sci-04",
+      "title": "La mitosi e la divisione cellulare",
+      "difficulty": "media",
+      "summary": "La divisione cellulare è il processo attraverso cui una cellula madre si divide per dare origine a cellule figlie. Questo processo è fondamentale per la crescita degli organismi, per la sostituzione delle cellule danneggiate o morte e per la riproduzione asessuata. Il ciclo cellulare comprende due fasi principali: l'interfase e la fase mitotica.\n\nDurante l'interfase, la cellula cresce e si prepara alla divisione. Questa fase si suddivide in tre sottofasi: G1 (crescita cellulare), S (sintesi del DNA, in cui il materiale genetico viene duplicato) e G2 (ulteriore crescita e preparazione alla mitosi). Al termine dell'interfase, la cellula ha raddoppiato il proprio contenuto di DNA ed è pronta per dividersi.\n\nLa mitosi è la divisione del nucleo ed è caratterizzata da quattro stadi sequenziali. La profase è la prima fase: la cromatina si condensa e diventa visibile sotto forma di cromosomi, l'involucro nucleare inizia a disintegrarsi e si forma il fuso mitotico, una struttura formata da microtubuli che guiderà la separazione dei cromosomi. Nella metafase, i cromosomi si allineano lungo il piano equatoriale della cellula, agganciati alle fibre del fuso tramite strutture dette cinetocori. Nell'anafase, le cromatidi sorelle di ciascun cromosoma vengono separate e trascinate verso i poli opposti della cellula grazie al fuso mitotico. Infine, nella telofase, i cromosomi si despiralizzano, si riformano gli involucri nucleari intorno a ciascun gruppo di cromosomi e il fuso si disintegra.\n\nAl termine della mitosi avviene la citodieresi, ovvero la divisione del citoplasma. Nelle cellule animali questo avviene per strozzatura della membrana plasmatica, mentre nelle cellule vegetali si forma una piastra cellulare che dividerà le due cellule figlie. Il risultato finale della mitosi è la produzione di due cellule figlie geneticamente identiche alla cellula madre, ciascuna con il corretto numero di cromosomi (cellule diploidi con corredo 2n). La mitosi è un processo altamente regolato e qualsiasi errore può portare a gravi conseguenze come lo sviluppo di tumori.",
+      "quiz": {
+        "multipleChoice": [
+          {
+            "question": "In quale fase del ciclo cellulare avviene la duplicazione del DNA?",
+            "options": ["Fase G1", "Fase S", "Fase G2", "Profase"],
+            "correctAnswer": 1,
+            "explanation": "La duplicazione del DNA avviene durante la fase S (sintesi) dell'interfase. Al termine di questa fase, la cellula ha raddoppiato il proprio contenuto di DNA ed è pronta per la divisione."
+          },
+          {
+            "question": "In quale fase della mitosi i cromosomi si allineano lungo il piano equatoriale della cellula?",
+            "options": ["Profase", "Metafase", "Anafase", "Telofase"],
+            "correctAnswer": 1,
+            "explanation": "Nella metafase, i cromosomi si allineano lungo il piano equatoriale della cellula, agganciati alle fibre del fuso tramite strutture dette cinetocori."
+          },
+          {
+            "question": "Qual è il risultato finale della mitosi?",
+            "options": ["Quattro cellule aploidi diverse", "Due cellule diploidi identiche alla madre", "Due cellule aploidi identiche", "Una sola cellula con il doppio dei cromosomi"],
+            "correctAnswer": 1,
+            "explanation": "La mitosi produce due cellule figlie geneticamente identiche alla cellula madre, ciascuna con il corretto numero di cromosomi (cellule diploidi con corredo 2n)."
+          },
+          {
+            "question": "Come si chiama la divisione del citoplasma che avviene al termine della mitosi?",
+            "options": ["Profase", "Cariolisi", "Citodieresi", "Sinapsi"],
+            "correctAnswer": 2,
+            "explanation": "La citodieresi è la divisione del citoplasma. Nelle cellule animali avviene per strozzatura della membrana plasmatica, mentre nelle cellule vegetali si forma una piastra cellulare."
+          },
+          {
+            "question": "Quale struttura proteica guida la separazione dei cromosomi verso i poli opposti durante la mitosi?",
+            "options": ["Membrana nucleare", "Fuso mitotico", "Apparato di Golgi", "Ribosomi"],
+            "correctAnswer": 1,
+            "explanation": "Il fuso mitotico è una struttura formata da microtubuli che guida la separazione dei cromosomi verso i poli opposti della cellula durante l'anafase."
+          }
+        ],
+        "trueFalse": [
+          {
+            "question": "Durante l'anafase della mitosi, le cromatidi sorelle vengono separate e trascinate verso poli opposti.",
+            "isTrue": true,
+            "explanation": "Nell'anafase, le cromatidi sorelle di ciascun cromosoma vengono separate e trascinate verso i poli opposti della cellula grazie al fuso mitotico."
+          },
+          {
+            "question": "La mitosi produce cellule figlie con la metà dei cromosomi rispetto alla cellula madre.",
+            "isTrue": false,
+            "explanation": "La mitosi produce cellule figlie con lo stesso numero di cromosomi della cellula madre (diploidi, 2n). È la meiosi, invece, a produrre cellule con la metà dei cromosomi (aploidi, n)."
+          },
+          {
+            "question": "Durante la profase mitotica, la cromatina si condensa e diventa visibile sotto forma di cromosomi.",
+            "isTrue": true,
+            "explanation": "La profase è la prima fase della mitosi: la cromatina si condensa e diventa visibile sotto forma di cromosomi, mentre l'involucro nucleare inizia a disintegrarsi."
+          },
+          {
+            "question": "Il ciclo cellulare comprende solo la fase mitotica, senza fase di preparazione.",
+            "isTrue": false,
+            "explanation": "Il ciclo cellulare comprende due fasi principali: l'interfase (durante cui la cellula cresce, si prepara e duplica il DNA) e la fase mitotica (la vera divisione cellulare)."
+          },
+          {
+            "question": "La mitosi è fondamentale per la crescita e il rinnovamento dei tessuti negli organismi pluricellulari.",
+            "isTrue": true,
+            "explanation": "La mitosi è fondamentale per la crescita degli organismi, per la sostituzione delle cellule danneggiate o morte e per la riproduzione asessuata."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sci-05",
+      "title": "La meiosi e la riproduzione sessuale",
+      "difficulty": "difficile",
+      "summary": "La meiosi è un tipo speciale di divisione cellulare che produce cellule con la metà del corredo cromosomico della cellula madre. È alla base della riproduzione sessuale e avviene esclusivamente nelle cellule germinali (negli esseri umani, negli ovari e nei testicoli) per produrre gameti: spermatozoi e cellule uovo. Mentre la mitosi produce cellule diploidi (2n), la meiosi produce cellule aploidi (n), con un solo cromosoma per ogni coppia.\n\nLa meiosi consiste in due divisioni successive: meiosi I e meiosi II. Prima di iniziare, la cellula replica il proprio DNA durante l'interfase, esattamente come prima della mitosi.\n\nLa meiosi I è la divisione riduzionale: separa i cromosomi omologhi (le coppie di cromosomi). La sua fase più importante è la profase I, che è molto più lunga e complessa rispetto alla profase mitotica. Durante la profase I avviene il crossing-over: i cromosomi omologhi si affiancano (sinapsi) e si scambiano segmenti di DNA, mescolando le informazioni genetiche provenienti dai due genitori. Questo processo è fondamentale perché aumenta la variabilità genetica della prole. Nella metafase I le coppie di cromosomi omologhi si allineano al centro della cellula e nell'anafase I vengono separati verso i poli opposti. Al termine della meiosi I si hanno due cellule con corredo aploide ma con cromosomi ancora composti da due cromatidi.\n\nLa meiosi II è simile a una normale mitosi: separa le cromatidi sorelle di ciascun cromosoma. Al termine si ottengono quattro cellule aploidi geneticamente diverse tra loro.\n\nLa variabilità genetica prodotta dalla meiosi è uno dei motori dell'evoluzione. Essa deriva da due meccanismi: il crossing-over in profase I e l'assortimento indipendente dei cromosomi omologhi durante la metafase I. La combinazione di gameti da due individui durante la fecondazione aggiunge ulteriore variabilità, producendo individui con caratteristiche uniche. Eventuali errori durante la meiosi possono causare anomalie cromosomiche, come la sindrome di Down (trisomia 21), provocata dalla mancata disgiunzione dei cromosomi.",
+      "quiz": {
+        "multipleChoice": [
+          {
+            "question": "Quante cellule aploidi vengono prodotte al termine della meiosi completa?",
+            "options": ["2", "4", "8", "1"],
+            "correctAnswer": 1,
+            "explanation": "Al termine della meiosi (meiosi I + meiosi II) si ottengono quattro cellule aploidi geneticamente diverse tra loro."
+          },
+          {
+            "question": "In quale fase della meiosi avviene il crossing-over?",
+            "options": ["Anafase I", "Metafase II", "Profase I", "Telofase II"],
+            "correctAnswer": 2,
+            "explanation": "Il crossing-over avviene durante la profase I: i cromosomi omologhi si affiancano (sinapsi) e si scambiano segmenti di DNA, mescolando le informazioni genetiche dei due genitori."
+          },
+          {
+            "question": "Cosa si intende per corredo aploide (n)?",
+            "options": ["Un set completo di coppie di cromosomi", "La metà del numero normale di cromosomi", "Il doppio del numero normale di cromosomi", "Un corredo con tutti cromosomi identici"],
+            "correctAnswer": 1,
+            "explanation": "Un corredo aploide (n) contiene la metà del numero normale di cromosomi. Nell'uomo, i gameti (spermatozoi e cellula uovo) hanno 23 cromosomi (n), mentre le cellule somatiche ne hanno 46 (2n)."
+          },
+          {
+            "question": "Cosa differenzia la meiosi I dalla meiosi II?",
+            "options": ["Solo la meiosi I separa le cromatidi sorelle", "La meiosi I è la divisione riduzionale che separa i cromosomi omologhi", "Solo la meiosi II avviene nel nucleo", "La meiosi II produce cellule diploidi"],
+            "correctAnswer": 1,
+            "explanation": "La meiosi I è la divisione riduzionale: separa i cromosomi omologhi, riducendo il numero di cromosomi a metà. La meiosi II è simile a una mitosi e separa le cromatidi sorelle."
+          },
+          {
+            "question": "Perché la meiosi è importante per la variabilità genetica?",
+            "options": ["Perché produce cellule identiche alla madre", "Perché aumenta il numero di cromosomi", "Per il crossing-over e l'assortimento indipendente dei cromosomi", "Perché copia il DNA con alta precisione"],
+            "correctAnswer": 2,
+            "explanation": "La variabilità genetica prodotta dalla meiosi deriva da due meccanismi: il crossing-over in profase I e l'assortimento indipendente dei cromosomi omologhi durante la metafase I."
+          }
+        ],
+        "trueFalse": [
+          {
+            "question": "La meiosi produce cellule figlie geneticamente identiche alla cellula madre.",
+            "isTrue": false,
+            "explanation": "La meiosi produce cellule aploidi geneticamente DIVERSE tra loro, grazie al crossing-over e all'assortimento indipendente dei cromosomi. È la mitosi a produrre cellule identiche."
+          },
+          {
+            "question": "La meiosi avviene nelle cellule germinali per produrre gameti (spermatozoi e cellule uovo).",
+            "isTrue": true,
+            "explanation": "La meiosi avviene esclusivamente nelle cellule germinali (negli esseri umani, negli ovari e nei testicoli) per produrre gameti: spermatozoi e cellule uovo."
+          },
+          {
+            "question": "Il crossing-over è lo scambio di segmenti di DNA tra cromosomi omologhi durante la profase I.",
+            "isTrue": true,
+            "explanation": "Il crossing-over avviene durante la profase I della meiosi: i cromosomi omologhi si affiancano e si scambiano segmenti di DNA, aumentando la variabilità genetica della prole."
+          },
+          {
+            "question": "La sindrome di Down è causata dalla presenza di tre copie del cromosoma 21.",
+            "isTrue": true,
+            "explanation": "La sindrome di Down (trisomia 21) è causata da errori durante la meiosi che portano alla presenza di tre copie del cromosoma 21 invece delle normali due."
+          },
+          {
+            "question": "La meiosi consiste in una sola divisione cellulare.",
+            "isTrue": false,
+            "explanation": "La meiosi consiste in due divisioni successive: la meiosi I (divisione riduzionale, che separa i cromosomi omologhi) e la meiosi II (simile a una mitosi, che separa le cromatidi sorelle)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sci-06",
+      "title": "La fotosintesi clorofilliana",
+      "difficulty": "media",
+      "summary": "La fotosintesi clorofilliana è il processo biologico attraverso cui le piante, le alghe e alcuni batteri trasformano l'energia luminosa del sole in energia chimica, immagazzinandola sotto forma di glucosio. È uno dei processi più importanti della biosfera perché costituisce la base della catena alimentare e produce l'ossigeno che respiriamo.\n\nL'equazione generale della fotosintesi può essere scritta così: 6CO₂ + 6H₂O + energia luminosa → C₆H₁₂O₆ + 6O₂. In altre parole, la pianta assorbe anidride carbonica dall'aria attraverso i pori fogliari (stomi), acqua dal suolo attraverso le radici, e luce solare, per produrre glucosio e rilasciare ossigeno come prodotto di scarto.\n\nLa fotosintesi avviene nei cloroplasti, organuli tipici delle cellule vegetali che contengono la clorofilla, il pigmento verde responsabile dell'assorbimento della luce. La clorofilla assorbe principalmente la luce rossa e blu, riflettendo quella verde, motivo per cui le piante appaiono verdi.\n\nIl processo si divide in due fasi principali. La prima è la fase luminosa (o fase chiara), che avviene nelle membrane dei tilacoidi, strutture a disco impilate all'interno del cloroplasto. In questa fase, l'energia luminosa viene usata per scindere le molecole d'acqua (fotolisi), liberando ossigeno e producendo molecole energetiche come ATP e NADPH. La seconda fase è il ciclo di Calvin (o fase oscura), che avviene nello stroma del cloroplasto e non richiede direttamente la luce. In questa fase, l'ATP e il NADPH prodotti nella fase luminosa vengono usati per fissare l'anidride carbonica in molecole organiche, costruendo gradualmente il glucosio attraverso una serie di reazioni enzimatiche.\n\nLa fotosintesi è influenzata da diversi fattori: l'intensità luminosa, la concentrazione di CO₂, la temperatura e la disponibilità d'acqua. Una carenza di uno qualsiasi di questi fattori può ridurre il tasso fotosintetico. La fotosintesi è di fondamentale importanza non solo per le piante, ma per tutto l'ecosistema, in quanto è all'origine della produzione di materia organica e del ciclo del carbonio.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-07-QUIZPENDING",
+      "title": "La respirazione cellulare",
+      "difficulty": "media",
+      "summary": "La respirazione cellulare è il processo metabolico attraverso cui le cellule ricavano energia dalle molecole organiche, in particolare dal glucosio, convertendola in ATP (adenosina trifosfato), la principale valuta energetica della cellula. Questo processo avviene in tutte le cellule viventi, sia vegetali che animali, ed è fondamentale per sostenere qualsiasi attività biologica.\n\nLa respirazione aerobica (che utilizza ossigeno) è il tipo più efficiente e si svolge in tre fasi principali. La prima fase è la glicolisi, che avviene nel citoplasma: una molecola di glucosio (6 carboni) viene spezzata in due molecole di piruvato (3 carboni ciascuna), producendo un piccolo guadagno netto di 2 molecole di ATP e 2 molecole di NADH. La glicolisi non richiede ossigeno e può avvenire anche in condizioni anaerobie.\n\nLa seconda fase è il ciclo di Krebs (o ciclo dell'acido citrico), che avviene nella matrice mitocondriale. Il piruvato viene prima convertito in acetil-CoA, poi entra nel ciclo dove viene completamente ossidato a CO₂. Questa fase produce poche molecole di ATP direttamente, ma genera una grande quantità di trasportatori di elettroni ad alta energia (NADH e FADH₂).\n\nLa terza fase è la catena di trasporto degli elettroni (o fosforilazione ossidativa), che avviene sulla membrana interna del mitocondrio. Gli elettroni ad alta energia di NADH e FADH₂ vengono trasferiti lungo una serie di complessi proteici, rilasciando energia che viene usata per pompare protoni (H⁺) nello spazio intermembrana. Il ritorno dei protoni attraverso l'enzima ATP sintasi aziona la produzione di una grande quantità di ATP. Alla fine del processo, gli elettroni vengono accettati dall'ossigeno, che si combina con gli ioni idrogeno per formare acqua. In totale, dalla completa ossidazione di una molecola di glucosio si producono circa 36-38 molecole di ATP.\n\nIn assenza di ossigeno, le cellule possono ricorrere alla fermentazione, un processo anaerobico meno efficiente che produce solo 2 ATP per molecola di glucosio. Esistono due tipi principali: la fermentazione lattica (nei muscoli sotto sforzo intenso) e la fermentazione alcolica (nei lieviti).",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-08-QUIZPENDING",
+      "title": "I tessuti vegetali",
+      "difficulty": "facile",
+      "summary": "Nelle piante, le cellule non lavorano in modo isolato ma sono organizzate in tessuti: gruppi di cellule con struttura simile che svolgono insieme una funzione specifica. Lo studio dei tessuti prende il nome di istologia. I tessuti vegetali si distinguono principalmente in tessuti meristematici (capaci di dividersi) e tessuti definitivi (specializzati e non più in divisione).\n\nI tessuti meristematici sono responsabili della crescita della pianta. Le cellule meristematiche sono piccole, con pareti sottili e nucleo grande, e mantengono la capacità di dividersi per tutta la vita della pianta. I meristemi apicali si trovano alle punte dei fusti e delle radici e permettono la crescita in lunghezza (crescita primaria). I meristemi laterali, come il cambio cribro-vascolare e il cambio subero-fellodermico, permettono la crescita in spessore (crescita secondaria), tipica delle piante legnose.\n\nTra i tessuti definitivi troviamo diversi tipi. I tessuti tegumentali rivestono e proteggono la superficie della pianta: l'epidermide è il rivestimento esterno delle piante erbacee e giovani, mentre il sughero (o periderma) ricopre le parti legnose. L'epidermide può presentare stomi, pori che regolano gli scambi gassosi e la traspirazione, e peli epidermici con varie funzioni.\n\nI tessuti conduttori trasportano acqua, sali minerali e sostanze organiche. Lo xilema trasporta acqua e sali minerali dalle radici verso le foglie (flusso ascendente) ed è composto da trachee e tracheidi, cellule morte con pareti lignificate che formano canali cavi. Il floema trasporta le sostanze organiche prodotte dalla fotosintesi (principalmente saccarosio) dalle foglie a tutte le altre parti della pianta (flusso bidirezionale) ed è composto da tubi cribrosi e cellule compagne.\n\nI tessuti fondamentali occupano la maggior parte del corpo della pianta. Il parenchima è il tessuto più abbondante e svolge funzioni di riserva, fotosintesi e supporto. Il collenchima e lo sclerenchima sono tessuti di sostegno, con pareti più robuste che conferiscono resistenza meccanica alla pianta.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-09-QUIZPENDING",
+      "title": "I tessuti animali",
+      "difficulty": "facile",
+      "summary": "Anche negli animali le cellule sono organizzate in tessuti, ovvero gruppi di cellule simili che cooperano per svolgere una funzione comune. Negli animali si riconoscono quattro tipi fondamentali di tessuti: epiteliale, connettivo, muscolare e nervoso. Dall'associazione di tessuti diversi si formano gli organi, e dall'associazione di organi si formano gli apparati e i sistemi.\n\nIl tessuto epiteliale riveste le superfici del corpo e tappezza le cavità interne degli organi. Le cellule epiteliali sono strettamente unite tra loro e hanno funzioni di protezione, assorbimento e secrezione. In base alla forma delle cellule si distinguono epitelio pavimentoso (cellule piatte), cubico (cellule a forma di cubo) e cilindrico (cellule alte e strette). L'epitelio può essere semplice (un solo strato di cellule) o stratificato (più strati). Le ghiandole sono strutture derivate dall'epitelio che producono e secernono sostanze specifiche.\n\nIl tessuto connettivo è il più abbondante del corpo e ha la funzione principale di connettere, sostenere e nutrire gli altri tessuti. È caratterizzato da cellule sparse in una abbondante matrice extracellulare composta da fibre e sostanza fondamentale. Comprende il tessuto connettivo propriamente detto (tendini, legamenti, derma), il tessuto cartilagineo, il tessuto osseo e il sangue, considerato un tessuto connettivo fluido.\n\nIl tessuto muscolare è responsabile del movimento. Si distinguono tre tipi: il muscolo scheletrico (striato volontario), formato da fibre allungate multinucleate, che permette i movimenti controllati; il muscolo liscio (involontario), presente nelle pareti degli organi interni come stomaco e intestino; il muscolo cardiaco (striato involontario), presente solo nel cuore, con caratteristiche intermedie tra i due tipi precedenti.\n\nIl tessuto nervoso è specializzato nella ricezione degli stimoli e nella trasmissione degli impulsi nervosi. È composto dai neuroni, cellule altamente specializzate con un corpo cellulare, dendriti (prolungamenti riceventi) e un assone (prolungamento trasmittente), e dalle cellule gliali, che svolgono funzioni di supporto e protezione per i neuroni.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-10-QUIZPENDING",
+      "title": "Le proteine: struttura e funzioni",
+      "difficulty": "difficile",
+      "summary": "Le proteine sono le macromolecole biologiche più versatili e abbondanti nelle cellule viventi. Partecipano a quasi tutti i processi biologici: dalla catalisi delle reazioni chimiche alla difesa immunitaria, dal trasporto di molecole alla regolazione genica, dalla struttura cellulare al movimento muscolare. Comprendere la struttura delle proteine è essenziale per capire come svolgono le loro funzioni.\n\nLe proteine sono polimeri composti da unità chiamate aminoacidi, collegati tra loro da legami peptidici. Esistono 20 aminoacidi diversi, ciascuno con una catena laterale (gruppo R) che ne determina le proprietà chimiche. La sequenza specifica di aminoacidi in una proteina è detta struttura primaria ed è codificata dal DNA. Questa sequenza determina tutte le proprietà successive della proteina.\n\nLa struttura delle proteine è organizzata su quattro livelli. La struttura primaria è la sequenza lineare di aminoacidi. La struttura secondaria si forma quando la catena polipeptidica si ripiega localmente a causa di legami idrogeno tra i gruppi ammidici e carbonilici: le due configurazioni più comuni sono l'alfa-elica (una spirale stabilizzata da legami idrogeno interni) e il foglietto beta (due o più segmenti della catena affiancati lateralmente). La struttura terziaria è la conformazione tridimensionale complessiva della proteina, stabilizzata da diverse interazioni tra le catene laterali degli aminoacidi: ponti disolfuro, legami idrogeno, interazioni ioniche e forze idrofobiche. La struttura quaternaria riguarda solo le proteine composte da più catene polipeptidiche (subunità): descrive come queste subunità si assemblano insieme.\n\nLa funzione di una proteina dipende strettamente dalla sua forma tridimensionale. Un cambiamento nella struttura (denaturazione), causato ad esempio da alte temperature o variazioni di pH, comporta la perdita della funzione. Le principali categorie funzionali di proteine includono: enzimi (catalizzatori biologici), proteine strutturali (collagene, cheratina), proteine di trasporto (emoglobina), anticorpi (difesa immunitaria), proteine recettoriali (trasmissione del segnale) e proteine motorie (miosina, actina). La complessità e la varietà delle proteine riflette la ricchezza delle informazioni contenute nel genoma.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-11",
+      "title": "Gli enzimi e il metabolismo",
+      "difficulty": "difficile",
+      "summary": "Gli enzimi sono molecole proteiche che svolgono il ruolo di catalizzatori biologici: accelerano le reazioni chimiche all'interno delle cellule senza venire consumati nel processo. Senza enzimi, la maggior parte delle reazioni metaboliche avverrebbe troppo lentamente per sostenere la vita. Ogni enzima è altamente specifico, ovvero riconosce e agisce su un solo substrato o su un gruppo ristretto di substrati. Questa specificità è determinata dalla forma tridimensionale del sito attivo, la regione dell'enzima in cui avviene il legame con il substrato. Il modello chiave-serratura descrive questa interazione come un'aderenza perfetta tra le due molecole; il modello dell'adattamento indotto, più recente, suggerisce invece che il sito attivo si modifica leggermente per adattarsi al substrato.\n\nIl metabolismo è l'insieme di tutte le reazioni chimiche che avvengono in un organismo vivente. Si divide in due categorie principali: il catabolismo e l'anabolismo. Il catabolismo comprende le reazioni di degradazione di molecole complesse in molecole più semplici, con rilascio di energia (ad esempio la respirazione cellulare). L'anabolismo, al contrario, consiste nella sintesi di molecole complesse a partire da molecole semplici, con consumo di energia (ad esempio la sintesi proteica).\n\nL'energia liberata dal catabolismo viene immagazzinata principalmente sotto forma di ATP (adenosina trifosfato), la molecola energetica universale della cellula. L'ATP viene poi utilizzato per alimentare le reazioni anaboliche e tutte le altre funzioni cellulari che richiedono energia.\n\nL'attività enzimatica è influenzata da vari fattori: la temperatura, il pH, la concentrazione del substrato e la presenza di inibitori o attivatori. Ogni enzima ha una temperatura e un pH ottimali ai quali lavora con massima efficienza. Superata la temperatura ottimale, l'enzima si denatura, perdendo la sua struttura tridimensionale e quindi la sua funzione. Gli inibitori competitivi si legano al sito attivo impedendo l'ingresso del substrato, mentre gli inibitori non competitivi si legano in altri punti dell'enzima modificandone la forma. La regolazione enzimatica è fondamentale per controllare i processi metabolici e mantenere l'omeostasi cellulare.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-12",
+      "title": "I carboidrati e i lipidi",
+      "difficulty": "media",
+      "summary": "I carboidrati e i lipidi sono due delle quattro principali classi di biomolecole, insieme alle proteine e agli acidi nucleici. Entrambi svolgono funzioni energetiche e strutturali essenziali negli organismi viventi.\n\nI carboidrati, detti anche glucidi o zuccheri, sono composti formati da carbonio, idrogeno e ossigeno. Si classificano in monosaccaridi, disaccaridi e polisaccaridi. I monosaccaridi sono le unità base: il glucosio, il fruttosio e il galattosio sono i più comuni. Il glucosio è la principale fonte di energia per le cellule e viene utilizzato nella respirazione cellulare per produrre ATP. I disaccaridi sono formati dall'unione di due monosaccaridi: il saccarosio (glucosio + fruttosio) è lo zucchero da cucina, il lattosio (glucosio + galattosio) è lo zucchero del latte. I polisaccaridi sono catene lunghe di monosaccaridi: l'amido e il glicogeno sono forme di riserva energetica rispettivamente nelle piante e negli animali, mentre la cellulosa è un polisaccaride strutturale che forma la parete cellulare vegetale.\n\nI lipidi sono un gruppo eterogeneo di molecole idrofobiche, ovvero poco solubili in acqua. I principali tipi sono i trigliceridi, i fosfolipidi e gli steroidi. I trigliceridi sono la principale forma di riserva energetica nel corpo degli animali: contengono il doppio dell'energia per grammo rispetto ai carboidrati. I grassi saturi, di origine animale, sono solidi a temperatura ambiente; i grassi insaturi, di origine vegetale, sono liquidi (oli). I fosfolipidi costituiscono il doppio strato lipidico delle membrane cellulari: la loro testa è idrofila e la loro coda è idrofoba, struttura che garantisce la permeabilità selettiva della membrana. Gli steroidi hanno una struttura a quattro anelli: il colesterolo è essenziale per le membrane cellulari, mentre altri steroidi come il testosterone e l'estrogeno sono ormoni che regolano processi fisiologici fondamentali.\n\nIn sintesi, carboidrati e lipidi collaborano nel metabolismo energetico: i carboidrati sono la fonte di energia immediata, mentre i lipidi rappresentano la riserva energetica a lungo termine.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-13",
+      "title": "Gli acidi nucleici: DNA e RNA",
+      "difficulty": "difficile",
+      "summary": "Gli acidi nucleici sono macromolecole biologiche che contengono e trasmettono le informazioni genetiche necessarie per la vita. I due principali tipi sono il DNA (acido desossiribonucleico) e l'RNA (acido ribonucleico), ciascuno con struttura e funzioni distinte.\n\nIl DNA è il portatore dell'informazione genetica. La sua struttura è stata descritta nel 1953 da Watson e Crick come una doppia elica: due catene polinucleotidiche avvolte l'una attorno all'altra. Ogni nucleotide è composto da un gruppo fosfato, uno zucchero (il desossiribosio) e una base azotata. Le basi azotate del DNA sono adenina (A), timina (T), guanina (G) e citosina (C). Le due catene sono tenute insieme da legami a idrogeno tra basi complementari: A si accoppia sempre con T, e G si accoppia sempre con C. Questa complementarietà è fondamentale per la replicazione del DNA e per la trasmissione fedele dell'informazione genetica alle cellule figlie.\n\nL'RNA è strutturalmente simile al DNA, ma presenta alcune differenze cruciali: è a singolo filamento, contiene il ribosio al posto del desossiribosio, e usa l'uracile (U) al posto della timina. Esistono diversi tipi di RNA, ognuno con una funzione specifica. L'mRNA (RNA messaggero) trasporta l'informazione genetica dal DNA ai ribosomi per guidare la sintesi proteica. Il tRNA (RNA di trasporto) porta gli amminoacidi al ribosoma durante la traduzione. Il rRNA (RNA ribosomiale) costituisce la struttura dei ribosomi, le macchine molecolari che sintetizzano le proteine.\n\nLa sequenza di basi nel DNA costituisce il codice genetico: triplette di tre basi, chiamate codoni, codificano per specifici amminoacidi. Il flusso dell'informazione genetica segue la direzione DNA → RNA → proteina, un principio noto come dogma centrale della biologia molecolare.\n\nGli acidi nucleici si trovano principalmente nel nucleo cellulare, ma anche nei mitocondri e nei cloroplasti, organelli che possiedono un proprio DNA. La loro corretta funzione è essenziale per la crescita, lo sviluppo e la riproduzione di tutti gli organismi viventi.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-14",
+      "title": "La sintesi proteica: trascrizione e traduzione",
+      "difficulty": "difficile",
+      "summary": "La sintesi proteica è il processo attraverso cui le cellule producono proteine a partire dall'informazione contenuta nel DNA. Avviene in due fasi principali: la trascrizione e la traduzione.\n\nLa trascrizione avviene nel nucleo della cellula. Durante questa fase, un enzima chiamato RNA polimerasi legge la sequenza di basi di un gene nel DNA e produce una molecola di mRNA complementare. Il processo inizia quando l'RNA polimerasi si lega a una regione del DNA chiamata promotore, poi percorre il filamento stampo sintetizzando l'mRNA in direzione 5' → 3'. Negli eucarioti, l'mRNA prodotto viene modificato prima di uscire dal nucleo: vengono rimossi gli introni (sequenze non codificanti) e conservati gli esoni (sequenze codificanti), attraverso un processo chiamato splicing. Viene inoltre aggiunto un cappuccio in 5' e una coda di poliA in 3' per proteggere l'mRNA dalla degradazione.\n\nLa traduzione avviene nel citoplasma, sui ribosomi. Il ribosoma legge la sequenza di codoni dell'mRNA (triplette di tre nucleotidi) e li traduce in una sequenza di amminoacidi per formare una proteina. Il tRNA svolge un ruolo chiave in questo processo: ogni molecola di tRNA porta uno specifico amminoacido ed è dotata di un anticodone complementare al codone dell'mRNA. Quando anticodone e codone si appaiano, l'amminoacido viene aggiunto alla catena polipeptidica in crescita. Il processo di traduzione si divide in tre fasi: inizio, elongazione e terminazione. L'inizio avviene quando il ribosoma si assembla sull'mRNA al codone di start (AUG, che codifica per la metionina). Durante l'elongazione, gli amminoacidi vengono aggiunti uno alla volta. La terminazione avviene quando il ribosoma incontra un codone di stop (UAA, UAG o UGA), che non codifica per nessun amminoacido e segnala la fine della sintesi.\n\nLa proteina appena sintetizzata viene poi spesso modificata e instradata verso la sua destinazione finale, un processo chiamato processing post-traduzionale. La sintesi proteica è uno dei processi cellulari più complessi e fondamentali, ed è il bersaglio di molti antibiotici che bloccano selettivamente i ribosomi batterici.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-15",
+      "title": "Le mutazioni genetiche",
+      "difficulty": "media",
+      "summary": "Le mutazioni genetiche sono cambiamenti permanenti nella sequenza del DNA di un organismo. Possono interessare un singolo nucleotide, un tratto di DNA o addirittura interi cromosomi. Le mutazioni sono la principale fonte di variabilità genetica nelle popolazioni e sono alla base dell'evoluzione, ma possono anche causare malattie.\n\nLe mutazioni si classificano in base alla loro origine e alla loro entità. In base all'origine, si distinguono mutazioni spontanee, che avvengono per errori durante la replicazione del DNA, e mutazioni indotte, causate da agenti mutageni come le radiazioni ultraviolette, i raggi X, alcune sostanze chimiche o certi virus. In base all'entità, si distinguono mutazioni puntiformi (o geniche), che interessano uno o pochi nucleotidi, e mutazioni cromosomiche, che alterano la struttura o il numero dei cromosomi.\n\nLe mutazioni puntiformi possono essere di diversi tipi: la sostituzione (un nucleotide viene rimpiazzato da un altro), l'inserzione (un nucleotide viene aggiunto) o la delezione (un nucleotide viene rimosso). Le inserzioni e le delezioni causano uno slittamento del quadro di lettura (frameshift), alterando completamente la sequenza degli amminoacidi da quel punto in poi. Le sostituzioni possono essere silenti (non cambiano l'amminoacido, grazie alla degenerazione del codice genetico), missenso (cambiano un amminoacido) o nonsenso (introducono un codone di stop prematuro).\n\nLe mutazioni cromosomiche includono delezioni (perdita di un segmento cromosomico), duplicazioni (ripetizione di un segmento), inversioni (un segmento viene invertito) e traslocazioni (un segmento si sposta su un altro cromosoma). Le aneuploidie sono invece variazioni nel numero di cromosomi: la sindrome di Down, ad esempio, è causata dalla presenza di tre copie del cromosoma 21 (trisomia 21).\n\nNon tutte le mutazioni sono dannose: alcune sono neutrali, altre possono addirittura essere vantaggiose in determinati ambienti, contribuendo all'adattamento e all'evoluzione delle specie. Le cellule possiedono meccanismi di riparazione del DNA che correggono la maggior parte degli errori prima che diventino mutazioni permanenti.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-16",
+      "title": "La genetica mendeliana",
+      "difficulty": "media",
+      "summary": "La genetica mendeliana si basa sulle scoperte del monaco austriaco Gregor Mendel, che nel XIX secolo condusse esperimenti sistematici sulle piante di pisello, gettando le basi della genetica moderna. Attraverso incroci controllati su caratteri come il colore dei semi e la forma dei baccelli, Mendel formulò tre leggi fondamentali che descrivono come i caratteri ereditari vengono trasmessi da una generazione all'altra.\n\nLa prima legge, o legge della segregazione, afferma che ogni individuo possiede due alleli per ogni gene, uno ereditato da ciascun genitore. Durante la formazione dei gameti, i due alleli si separano in modo che ogni gamete ne riceva solo uno. Questo spiega perché i caratteri possono 'saltare' una generazione e ricomparire nella successiva.\n\nLa seconda legge, o legge della dominanza, stabilisce che quando due individui puri per caratteri diversi si incrociano, tutti i figli della prima generazione (F1) sono uguali tra loro e mostrano il carattere dominante. Il carattere recessivo scompare in F1 ma ricompare in F2 nel rapporto 3:1 (dominante:recessivo).\n\nLa terza legge, o legge dell'assortimento indipendente, afferma che i geni per caratteri diversi vengono trasmessi in modo indipendente l'uno dall'altro, producendo nelle generazioni successive tutte le possibili combinazioni dei caratteri in rapporti prevedibili.\n\nLa genetica mendeliana ha introdotto una terminologia precisa ancora in uso: il genotipo indica la costituzione genetica di un individuo (es. AA, Aa, aa), mentre il fenotipo descrive le caratteristiche osservabili. Un individuo omozigote possiede due alleli uguali (AA o aa), mentre un eterozigote ne possiede due diversi (Aa). L'allele dominante si manifesta nel fenotipo anche in singola copia, mentre quello recessivo si esprime solo in doppia copia.\n\nLo strumento del quadrato di Punnett permette di prevedere le proporzioni genotipiche e fenotipiche attese dalla progenie di un incrocio. Le leggi di Mendel rappresentano il fondamento della genetica classica, anche se oggi sappiamo che molti caratteri non seguono queste regole semplici.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-17",
+      "title": "La genetica non mendeliana",
+      "difficulty": "difficile",
+      "summary": "La genetica non mendeliana comprende tutti quei fenomeni ereditari che non seguono le leggi classiche di Mendel. Le ricerche del XX secolo hanno dimostrato che molti caratteri si trasmettono in modo più complesso di quanto Mendel avesse osservato con le piante di pisello.\n\nUno dei fenomeni più importanti è la dominanza incompleta, in cui l'eterozigote mostra un fenotipo intermedio tra i due omozigoti. Un esempio classico è il fiore di bocca di leone: il fiore rosso (RR) incrociato con quello bianco (rr) produce fiori rosa (Rr) in F1, non rossi come ci si aspetterebbe con la dominanza completa. La codominanza è simile, ma in questo caso entrambi i caratteri si esprimono pienamente nell'eterozigote: il gruppo sanguigno AB nell'uomo ne è un esempio.\n\nI caratteri poligenici sono determinati dall'interazione di più geni. L'altezza umana, il colore della pelle e l'intelligenza sono esempi di caratteri poligenici che mostrano una distribuzione continua nella popolazione, con molti valori intermedi. L'epistasi si verifica quando un gene influenza o maschera l'espressione di un altro gene non allelico.\n\nL'eredità legata al sesso riguarda i geni localizzati sui cromosomi sessuali, principalmente il cromosoma X. I maschi (XY) hanno un solo allele per questi geni, quindi le malattie recessive legate all'X (come l'emofilia e il daltonismo) si manifestano più frequentemente nei maschi che nelle femmine. Le femmine (XX) possono essere portatrici sane se hanno un solo allele recessivo.\n\nL'eredità citoplasmatica riguarda i geni presenti nei mitocondri e nei cloroplasti: questi organelli hanno un proprio DNA e si trasmettono quasi esclusivamente per via materna, poiché i mitocondri dell'ovulo contribuiscono alla cellula uovo fecondato mentre quelli dello spermatozoo vengono generalmente eliminati. L'imprinting genomico è un fenomeno per cui certi geni vengono espressi o silenziati a seconda che provengano dal padre o dalla madre. Questi meccanismi dimostrano che l'ereditarietà è molto più complessa e sfumata di quanto le leggi di Mendel lascino intuire.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-18",
+      "title": "L'evoluzione: teoria darwiniana",
+      "difficulty": "media",
+      "summary": "La teoria dell'evoluzione formulata da Charles Darwin nel 1859 nell'opera 'L'origine delle specie' rappresenta uno dei pilastri fondamentali della biologia moderna. Darwin propose che le specie non sono immutabili, ma cambiano nel tempo attraverso un processo graduale chiamato evoluzione per selezione naturale.\n\nPrima di Darwin, la visione prevalente era quella del fissismo, secondo cui le specie erano state create così come le vediamo e non cambiavano nel tempo. Jean-Baptiste Lamarck aveva già proposto l'idea dell'evoluzione, ma attribuiva il cambiamento all'uso e al non uso degli organi e alla trasmissione dei caratteri acquisiti durante la vita, un meccanismo oggi dimostrato errato.\n\nDarwin basò la sua teoria su tre osservazioni fondamentali e sulle deduzioni che ne derivano. Prima osservazione: gli individui di una specie mostrano variazioni nei loro caratteri. Seconda osservazione: molte di queste variazioni sono ereditabili, ovvero vengono trasmesse ai discendenti. Terza osservazione: le popolazioni tendono a riprodursi in eccesso rispetto alle risorse disponibili, portando a una lotta per la sopravvivenza. Da queste osservazioni Darwin dedusse che gli individui con caratteristiche più adatte all'ambiente hanno maggiori probabilità di sopravvivere e riprodursi, trasmettendo le loro caratteristiche alla generazione successiva. Nel tempo, questo porta all'accumulo di cambiamenti e alla formazione di nuove specie.\n\nDarwin racccolse prove della sua teoria durante il viaggio sul Beagle (1831-1836), in particolare osservando la diversità dei fringuelli nelle Isole Galápagos: ogni isola aveva fringuelli con becchi diversi, adatti alle risorse alimentari locali. Questa osservazione suggeriva che tutti discendevano da un antenato comune e si erano diversificati nel tempo adattandosi a nicchie ecologiche differenti.\n\nLa teoria di Darwin non sapeva ancora spiegare il meccanismo della variazione e dell'ereditarietà, poiché la genetica era ancora sconosciuta. Solo nel XX secolo, con la sintesi moderna (o neodarwinismo), le leggi di Mendel e la genetica molecolare vennero integrate con la teoria evolutiva, fornendo una spiegazione completa del meccanismo evolutivo.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-19",
+      "title": "La selezione naturale e l'adattamento",
+      "difficulty": "media",
+      "summary": "La selezione naturale è il meccanismo principale attraverso cui avviene l'evoluzione biologica. Descritta da Darwin, essa agisce sulla variabilità genetica presente nelle popolazioni, favorendo la sopravvivenza e la riproduzione degli individui con caratteristiche più vantaggiose nell'ambiente in cui vivono.\n\nPerché la selezione naturale operi, devono essere soddisfatte tre condizioni: variabilità (gli individui di una popolazione devono differire tra loro in almeno alcuni caratteri), ereditarietà (le variazioni devono potersi trasmettere ai discendenti) e differenze nel successo riproduttivo (alcuni individui devono riprodursi più di altri in base alle loro caratteristiche). Gli individui più adatti non sono necessariamente i più forti o i più veloci, ma quelli che meglio si adattano alle condizioni ambientali specifiche del momento.\n\nEsistono diversi tipi di selezione naturale. La selezione direzionale favorisce gli individui con valori estremi di un carattere in una direzione, spostando la media della popolazione. Un esempio classico è l'evoluzione della resistenza agli antibiotici nei batteri: i batteri che per caso hanno una mutazione che li rende resistenti sopravvivono e si riproducono, mentre gli altri muoiono. La selezione stabilizzante favorisce i valori intermedi di un carattere e riduce la variabilità nella popolazione; ad esempio, i neonati con peso intermedio alla nascita hanno maggiori probabilità di sopravvivenza. La selezione divergente o disruptiva favorisce gli individui agli estremi, portando alla biforcazione della popolazione.\n\nL'adattamento è il risultato della selezione naturale nel lungo periodo: un carattere che aumenta la sopravvivenza o il successo riproduttivo di un organismo nel suo ambiente. Gli adattamenti possono essere morfologici (forma del becco, colore del mantello), fisiologici (produzione di enzimi specifici, resistenza al caldo o al freddo) o comportamentali (strategie di caccia, comportamenti di corteggiamento). Il mimetismo, la capacità di alcuni animali di imitare l'aspetto di specie pericolose o di confondersi con l'ambiente, è un esempio di adattamento morfologico particolarmente elaborato.\n\nLa coevoluzione si verifica quando due specie esercitano pressioni selettive reciproche l'una sull'altra, portando ad adattamenti complementari, come avviene tra i fiori e i loro impollinatori.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-20",
+      "title": "La classificazione degli esseri viventi",
+      "difficulty": "facile",
+      "summary": "La classificazione degli esseri viventi, o tassonomia, è la scienza che si occupa di identificare, denominare e raggruppare gli organismi in categorie sistematiche in base alle loro caratteristiche comuni e alle loro relazioni evolutive. Questa disciplina è fondamentale per fare ordine nell'enorme diversità del mondo vivente, che conta milioni di specie.\n\nIl sistema di classificazione moderno si basa sul lavoro del naturalista svedese Carlo Linneo, che nel XVIII secolo introdusse la nomenclatura binomiale: ogni organismo è identificato da un nome latino composto da due parti, il nome del genere (con la prima lettera maiuscola) e l'epiteto specifico (tutto in minuscolo). Ad esempio, l'essere umano si chiama Homo sapiens, il cane Canis lupus familiaris. Questo sistema è ancora universalmente usato in tutto il mondo scientifico.\n\nLa classificazione è organizzata in una gerarchia di categorie, chiamate taxa (singolare: taxon), ordinate dal generale al particolare. Le categorie principali, dalla più ampia alla più ristretta, sono: dominio, regno, phylum (o divisione per le piante), classe, ordine, famiglia, genere e specie. La specie è l'unità di base della classificazione: è definita come un gruppo di individui che possono incrociarsi tra loro producendo prole fertile.\n\nOriginariamente si distinguevano solo due regni: animali e piante. Con l'avanzare delle conoscenze biologiche, il sistema è stato progressivamente ampliato. Oggi la classificazione più diffusa prevede tre domini: Bacteria (batteri), Archaea (archea, microrganismi procarioti) ed Eukarya (eucarioti, organismi con cellule dotate di nucleo). Il dominio Eukarya comprende quattro regni: Protisti (organismi unicellulari eucarioti), Fungi (funghi), Plantae (piante) e Animalia (animali).\n\nLa tassonomia moderna si avvale anche dell'analisi molecolare del DNA per stabilire le relazioni evolutive tra gli organismi. La filogenesi studia le relazioni di parentela tra le specie e permette di costruire alberi evolutivi (alberi filogenetici) che mostrano la storia evolutiva dei diversi gruppi di viventi.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-21",
+      "title": "I batteri e i virus",
+      "difficulty": "media",
+      "summary": "I batteri e i virus sono i microrganismi più diffusi sulla Terra, ma presentano caratteristiche molto diverse tra loro.\n\nI batteri sono organismi procarioti, ovvero cellule prive di nucleo ben definito. Il loro materiale genetico (DNA) è libero nel citoplasma. Sono organismi unicellulari e possono avere forme diverse: sferici (cocchi), bastoncellari (bacilli) o a spirale (spirilli). Si riproducono principalmente per scissione binaria, un processo molto rapido che consente alla popolazione batterica di raddoppiare in tempi brevi. I batteri vivono praticamente ovunque: nel suolo, nell'acqua, nell'aria e anche all'interno degli organismi viventi. Molti batteri sono utili o addirittura indispensabili per la vita: quelli presenti nell'intestino umano aiutano la digestione e producono alcune vitamine, altri sono fondamentali nei cicli biogeochimici come la fissazione dell'azoto. Alcuni batteri, tuttavia, sono patogeni e causano malattie come la tubercolosi, la salmonellosi e lo streptococco. Le malattie batteriche possono essere trattate con gli antibiotici, farmaci che agiscono sulle strutture tipiche delle cellule batteriche.\n\nI virus, al contrario, non sono considerati organismi viventi in senso stretto: sono entità acellulari, prive di citoplasma e di qualsiasi struttura cellulare. Un virus è composto essenzialmente da acido nucleico (DNA o RNA) avvolto da un involucro proteico chiamato capside. I virus non sono in grado di riprodursi autonomamente: per moltiplicarsi devono infettare una cellula ospite e utilizzarne i meccanismi cellulari. Una volta all'interno della cellula, il virus impone alla cellula di produrre copie di sé stesso, fino a che la cellula non viene distrutta e i nuovi virus vengono rilasciati. I virus causano numerose malattie, tra cui l'influenza, il raffreddore, la varicella, l'AIDS e il COVID-19. A differenza delle infezioni batteriche, quelle virali non rispondono agli antibiotici: si utilizzano farmaci antivirali o, in molti casi, la prevenzione tramite vaccini.\n\nLa differenza fondamentale tra batteri e virus riguarda quindi la struttura e la capacità riproduttiva: i batteri sono veri organismi cellulari capaci di vita autonoma, mentre i virus sono parassiti obbligati delle cellule viventi.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-22",
+      "title": "I funghi",
+      "difficulty": "facile",
+      "summary": "I funghi costituiscono un regno a sé stante nel sistema di classificazione degli esseri viventi. Per lungo tempo furono considerati piante, ma in realtà presentano caratteristiche così particolari da meritare una classificazione separata.\n\nI funghi sono organismi eucarioti, ovvero dotati di un nucleo vero. A differenza delle piante, non sono capaci di fotosintesi: non possiedono clorofilla né altri pigmenti fotosintetici. Si nutrono per assorbimento, cioè secernono nell'ambiente sostanze digestive (enzimi) che scompongono la materia organica e poi assorbono le molecole nutrienti attraverso le loro strutture. Questa modalità di nutrizione li rende importanti decompositori negli ecosistemi: degradano la materia organica morta, restituendo al suolo sostanze nutritive utili alle piante.\n\nIl corpo dei funghi filamentosi è formato da strutture sottili chiamate ife, che si ramificano formando una rete intrecciata detta micelio. Il micelio si sviluppa soprattutto nel substrato (suolo, legno, cibo), mentre la parte che vediamo in superficie — il cappello con il gambo — è il corpo fruttifero, la struttura riproduttiva del fungo. I funghi unicellulari, come i lieviti, non formano ife: si presentano come singole cellule che si riproducono per gemmazione.\n\nI funghi si riproducono principalmente attraverso le spore, particelle microscopiche molto resistenti che vengono disperse nell'ambiente dal vento, dall'acqua o dagli animali. Quando le spore trovano condizioni favorevoli di umidità e temperatura, germinano dando origine a un nuovo micelio.\n\nI funghi hanno grande importanza per l'uomo. Molte specie sono commestibili e apprezzate in cucina, come i porcini, i champignon e i tartufi. I lieviti sono utilizzati da millenni nella produzione di pane, birra e vino. In campo medico, dal fungo Penicillium fu isolata la penicillina, il primo antibiotico della storia. Tuttavia, esistono anche funghi velenosi e patogeni che possono causare malattie sia alle piante sia agli animali, incluso l'uomo. Alcune micosi (infezioni fungine) possono colpire la pelle, le unghie o, nei casi più gravi, organi interni.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-23",
+      "title": "Le piante: struttura e riproduzione",
+      "difficulty": "media",
+      "summary": "Le piante sono organismi eucarioti pluricellulari capaci di compiere la fotosintesi clorofilliana. Sono fondamentali per la vita sulla Terra: producono ossigeno, costituiscono la base delle catene alimentari e contribuiscono alla regolazione del clima.\n\nLe piante superiori (dette anche piante vascolari o tracheofite) sono dotate di tessuti specializzati che svolgono funzioni specifiche. Le radici ancorano la pianta al suolo e assorbono acqua e sali minerali. Il fusto sostiene la pianta e conduce le sostanze elaborate attraverso due sistemi vascolari: lo xilema, che trasporta l'acqua e i sali minerali dalle radici verso le foglie, e il floema, che distribuisce a tutta la pianta le sostanze organiche prodotte dalla fotosintesi. Le foglie sono gli organi principali della fotosintesi: contengono la clorofilla e presentano una struttura laminare che massimizza la superficie esposta alla luce. Gli stomi, piccoli pori presenti sulle foglie, regolano gli scambi gassosi con l'atmosfera e la traspirazione dell'acqua.\n\nLa riproduzione delle piante può avvenire in modo asessuato o sessuato. La riproduzione asessuata avviene attraverso parti della pianta come stoloni, rizomi, bulbi o talee, che generano una pianta geneticamente identica alla pianta madre. La riproduzione sessuata, invece, coinvolge la fusione di cellule riproduttive (gameti) e produce una nuova pianta con caratteristiche genetiche originali.\n\nNelle piante più semplici come le briofite (muschi) e le pteridofite (felci), la riproduzione sessuata avviene attraverso spore e richiede la presenza di acqua per la fecondazione. Nelle piante superiori (gimnosperme e angiosperme), invece, si è sviluppato il seme: una struttura protettiva che contiene l'embrione e le riserve nutritive necessarie alla germinazione. Le angiosperme sono le piante con fiore: il fiore è l'organo riproduttivo che, dopo la fecondazione, si trasforma in frutto contenente i semi. La diffusione dei semi avviene grazie al vento, all'acqua o agli animali — meccanismi molto efficaci che hanno reso le angiosperme il gruppo dominante tra le piante terrestri.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-24",
+      "title": "Gli animali invertebrati",
+      "difficulty": "facile",
+      "summary": "Gli invertebrati sono animali privi di colonna vertebrale. Rappresentano la grande maggioranza delle specie animali conosciute — oltre il 95% — e colonizzano ogni ambiente del pianeta: mari, acque dolci, suolo e aria.\n\nGli invertebrati si suddividono in numerosi phyla (gruppi principali), ciascuno con caratteristiche proprie. I poriferi, comunemente detti spugne, sono tra gli animali più semplici: sono privi di veri organi e tessuti, e si nutrono filtrando l'acqua attraverso il loro corpo. I cnidari comprendono meduse, coralli e anemoni di mare: hanno simmetria radiale e sono dotati di cellule urticanti (cnidociti) usate per catturare le prede. I platelminti (vermi piatti), i nematodi (vermi cilindrici) e gli anellidi (vermi segmentati come il lombrico) sono invertebrati a corpo molle con diversi gradi di complessità anatomica.\n\nI molluschi sono un gruppo molto diversificato che include lumache, chiocciole, cozze, polpi e calamari. Molti hanno un guscio protettivo di carbonato di calcio; i cefalopodi (polpi, seppie) invece hanno sviluppato un sistema nervoso particolarmente evoluto. Gli echinodermi come ricci di mare, stelle marine e oloturie si caratterizzano per la simmetria pentaradiale e un particolare sistema di locomozione basato sui piedi ambulacrali.\n\nGli artropodi sono il phylum più numeroso del regno animale e comprendono insetti, ragni, crostacei, centopiedi e millepiedi. Il loro corpo è ricoperto da un esoscheletro rigido di chitina, che devono sostituire periodicamente attraverso un processo chiamato muta. Gli insetti, con circa un milione di specie descritte, sono i più abbondanti: hanno tre paia di zampe, un corpo diviso in testa, torace e addome, e spesso possiedono ali.\n\nGli invertebrati svolgono ruoli ecologici fondamentali: impollinano le piante, decompongono la materia organica, costituiscono la base delle reti alimentari acquatiche e terrestri, e molti sono di grande importanza economica per la pesca, l'agricoltura e la medicina.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-25",
+      "title": "Gli animali vertebrati",
+      "difficulty": "facile",
+      "summary": "I vertebrati sono animali che possiedono una colonna vertebrale, una struttura ossea o cartilaginea che protegge il midollo spinale e fornisce sostegno al corpo. Pur essendo meno numerosi degli invertebrati in termini di specie, i vertebrati includono gli animali di dimensioni maggiori e quelli più complessi dal punto di vista anatomico e comportamentale.\n\nI vertebrati si dividono in cinque classi principali: pesci, anfibi, rettili, uccelli e mammiferi.\n\nI pesci sono i vertebrati più antichi e numerosi. Vivono in acqua, respirano attraverso le branchie e il corpo è ricoperto di scaglie. Si dividono in pesci cartilaginei (come squali e razze) e pesci ossei (come trote, branzini e tonni).\n\nGli anfibi, come rane, rospi e salamandre, sono vertebrati che vivono sia in acqua sia sulla terraferma. Respirano con le branchie da larve e con i polmoni e la pelle da adulti. La loro pelle è umida e priva di squame; depongono le uova in acqua, dove avviene la metamorfosi.\n\nI rettili (lucertole, serpenti, coccodrilli, tartarughe) sono adattati alla vita terrestre: la pelle squamosa impermeabile li protegge dalla disidratazione. Sono animali eterotermi (a sangue freddo), cioè regolano la temperatura corporea grazie all'ambiente esterno. Depongono uova con guscio resistente.\n\nGli uccelli sono caratterizzati dalla presenza di piume, becco, ali e zampe con squame. Sono omeotermi (a sangue caldo), cioè mantengono costante la temperatura corporea indipendentemente dall'ambiente. La maggior parte è in grado di volare grazie a uno scheletro leggero e ai muscoli pettorali molto sviluppati. Le uova sono deposte in nidi e covate dai genitori.\n\nI mammiferi sono gli animali più evoluti tra i vertebrati: sono omeotermi, partoriscono piccoli vivi (con poche eccezioni come l'ornitorinco), li allattano con il latte prodotto dalle ghiandole mammarie e hanno il corpo ricoperto di peli. Il sistema nervoso è molto sviluppato, soprattutto la corteccia cerebrale, che consente comportamenti complessi come l'apprendimento e la comunicazione.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-26",
+      "title": "Gli ecosistemi e le catene alimentari",
+      "difficulty": "media",
+      "summary": "Un ecosistema è l'insieme degli organismi viventi (comunità biologica o biocenosi) presenti in un determinato ambiente fisico (biotopo) e delle relazioni che intercorrono tra loro e con l'ambiente stesso. Gli ecosistemi possono essere di dimensioni molto variabili: dal piccolo stagno al grande oceano, dalla foresta tropicale alla prateria.\n\nAll'interno di un ecosistema, gli organismi si classificano in base al ruolo che svolgono nel trasferimento di energia e materia. I produttori sono organismi autotrofi, principalmente piante e alghe, capaci di sintetizzare sostanze organiche a partire da energia solare attraverso la fotosintesi. I consumatori sono organismi eterotrofi che si nutrono di altri organismi: i consumatori primari (erbivori) mangiano i produttori, i consumatori secondari mangiano gli erbivori e così via. I decompositori (batteri e funghi) scompongono la materia organica morta, restituendo all'ambiente i nutrienti minerali utilizzabili nuovamente dai produttori.\n\nLa catena alimentare descrive il trasferimento di energia da un organismo all'altro attraverso il rapporto predatore-preda. Un esempio semplice è: erba → coniglio → volpe → aquila. In realtà, nella maggior parte degli ecosistemi le relazioni alimentari sono molto più complesse e si intrecciano formando una rete alimentare (o rete trofica).\n\nIl trasferimento di energia lungo la catena alimentare non è mai efficiente al 100%: a ogni livello trofico (livello della catena) viene trasferita solo circa il 10% dell'energia del livello precedente; il resto viene dissipato come calore o utilizzato per le funzioni metaboliche. Questa regola del 10% spiega perché le catene alimentari raramente superano quattro o cinque livelli e perché i predatori al vertice della catena sono sempre meno numerosi delle prede.\n\nGli ecosistemi sono sistemi dinamici ed equilibrati: la scomparsa o l'eccessivo aumento di una specie può alterare l'intero equilibrio, con conseguenze a cascata su tutte le altre specie. Le attività umane — deforestazione, inquinamento, introduzione di specie invasive — mettono oggi a rischio molti ecosistemi del pianeta.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-27",
+      "title": "I biomi terrestri",
+      "difficulty": "media",
+      "summary": "Un bioma è un grande insieme di ecosistemi caratterizzati da condizioni climatiche simili e dalla presenza di comunità di organismi adattati a quelle condizioni. I biomi terrestri sono distribuiti sulla Terra in fasce latitudinali, influenzate principalmente dalla temperatura e dalle precipitazioni.\n\nLa foresta tropicale pluviale si trova nelle zone equatoriali, dove le temperature sono costantemente elevate e le piogge abbondanti tutto l'anno. È il bioma con la maggiore biodiversità: ospita oltre la metà delle specie terrestri conosciute, concentrate su una superficie che rappresenta solo il 6% delle terre emerse. La vegetazione è stratificata in livelli (chioma, sottobosco, suolo) e la competizione per la luce è intensa.\n\nLa savana è un bioma tropicale con stagioni secche e piovose alternate. È caratterizzata da praterie con alberi sparsi e ospita grandi erbivori (elefanti, zebre, giraffe) e i loro predatori (leoni, ghepardi). Il fuoco, sia naturale sia appiccato dagli animali, è un fattore ecologico importante.\n\nIl deserto è il bioma delle zone aride, dove le precipitazioni sono inferiori a 250 mm all'anno. Le temperature possono essere elevatissime di giorno e molto basse di notte. Gli organismi che lo abitano (cactus, cammelli, rettili) hanno sviluppato straordinari adattamenti per conservare l'acqua.\n\nLa foresta temperata decidua si trova nelle zone temperate dell'emisfero nord. Le foglie cadono in autunno e le piante vanno in quiescenza durante l'inverno. È un bioma molto alterato dall'uomo per l'agricoltura e l'urbanizzazione.\n\nLa taiga è una grande foresta di conifere che si estende nelle regioni subarctiche del Nord America, Europa e Asia. Gli inverni sono lunghi e rigidissimi; la fauna comprende alci, orsi, lupi e numerosi uccelli migratori.\n\nLa tundra è il bioma più freddo dopo i ghiacci polari. Il suolo è permanentemente ghiacciato in profondità (permafrost). La vegetazione è bassa (muschi, licheni, erbe) e la fauna è composta da pochi animali specializzati come la renna, la volpe artica e il bue muschiato.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-28",
+      "title": "I biomi acquatici",
+      "difficulty": "media",
+      "summary": "I biomi acquatici coprono circa il 71% della superficie terrestre e ospitano una straordinaria varietà di forme di vita. Si distinguono principalmente in ambienti di acqua dolce e ambienti marini.\n\nGli ambienti di acqua dolce comprendono laghi, stagni, fiumi, torrenti e zone umide. I laghi e gli stagni si distinguono per la scarsa corrente: l'acqua è sostanzialmente ferma e si divide in zone con caratteristiche diverse. La zona litorale, vicina alla riva e illuminata, ospita piante acquatiche, anfibi e numerosi invertebrati. La zona limnetica, la parte aperta del lago, è dominata dal fitoplancton che svolge la fotosintesi. I fiumi e i torrenti, invece, sono caratterizzati dalla corrente: gli organismi che vi abitano sono adattati a resistere al flusso dell'acqua oppure a sfruttarlo per la dispersione.\n\nLe zone umide (paludi, acquitrini, mangrovie) sono tra gli ecosistemi più produttivi del pianeta: filtrano l'acqua, regolano le inondazioni e ospitano una biodiversità elevatissima.\n\nGli ambienti marini si distinguono per la salinità elevata e si suddividono in diverse zone in base alla profondità e alla distanza dalla costa. La zona costiera (o neritica) è la parte più vicina alla terraferma, generalmente poco profonda e ben illuminata: è la più produttiva, grazie alla grande disponibilità di nutrienti portati dai fiumi. La zona pelagica è la parte aperta dell'oceano, dove vivono pesci, cetacei, cefalopodi e il plancton. Man mano che si scende in profondità, la luce diminuisce fino a scomparire: nella zona batiale e abissale vivono organismi specializzati che hanno sviluppato adattamenti straordinari all'oscurità, alle basse temperature e alle enormi pressioni.\n\nI mari tropicali ospitano le barriere coralline, tra gli ecosistemi più ricchi e diversificati del pianeta: le costruzioni di carbonato di calcio edificate dai coralli offrono rifugio e nutrimento a migliaia di specie. Le barriere coralline sono oggi minacciate dall'innalzamento della temperatura dei mari (sbiancamento dei coralli) e dall'acidificazione degli oceani causata dall'aumento di CO₂ in atmosfera.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-29",
+      "title": "I cicli biogeochimici",
+      "difficulty": "difficile",
+      "summary": "I cicli biogeochimici descrivono il percorso che gli elementi chimici fondamentali per la vita — come carbonio, azoto, ossigeno e fosforo — compiono attraverso i componenti viventi (biosfera) e non viventi (litosfera, idrosfera, atmosfera) degli ecosistemi. Questi cicli sono essenziali per il mantenimento della vita sul pianeta perché consentono il riciclo continuo degli elementi, che altrimenti si esaurirebbero.\n\nIl ciclo del carbonio è forse il più importante. Il carbonio atmosferico sotto forma di CO₂ viene fissato dalle piante attraverso la fotosintesi e incorporato nelle molecole organiche. Attraverso la respirazione cellulare, sia delle piante sia degli eterotrofi che le consumano, parte del carbonio viene restituita all'atmosfera come CO₂. La decomposizione della materia organica da parte di batteri e funghi rilascia altro carbonio. Una quota di carbonio viene immagazzinata per milioni di anni nei combustibili fossili (carbone, petrolio, gas naturale); la combustione di queste risorse da parte dell'uomo libera grandi quantità di CO₂ accumulata, alterando l'equilibrio naturale del ciclo e contribuendo all'effetto serra.\n\nIl ciclo dell'azoto è particolarmente complesso. L'azoto molecolare (N₂) costituisce il 78% dell'atmosfera, ma la maggior parte degli organismi non è in grado di utilizzarlo direttamente. Batteri specializzati (azotofissatori) convertono l'N₂ in ammoniaca (NH₃), che poi viene trasformata da altri batteri in nitriti e nitrati (nitrificazione), forme assimilabili dalle piante. Attraverso le catene alimentari l'azoto passa agli animali; con la morte degli organismi e la decomposizione, l'azoto organico viene restituito al suolo. Batteri denitrificanti completano il ciclo convertendo i nitrati di nuovo in N₂ atmosferico.\n\nIl ciclo del fosforo, a differenza degli altri, non ha una fase gassosa significativa: il fosforo si muove principalmente tra suolo, acqua e organismi viventi. Le rocce fosfatiche si erodono lentamente, rilasciando fosfati nel suolo e nelle acque, da dove vengono assorbiti dalle piante e poi trasferiti lungo la catena alimentare.\n\nL'alterazione dei cicli biogeochimici da parte delle attività umane (agricoltura intensiva, combustione fossile, deforestazione) ha effetti profondi sul clima e sulla biodiversità globale.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-30",
+      "title": "La biodiversità e la sua conservazione",
+      "difficulty": "media",
+      "summary": "La biodiversità indica la varietà delle forme di vita presenti sulla Terra. Si misura a tre livelli: diversità genetica (la variazione di geni all'interno di una stessa specie), diversità di specie (il numero di specie diverse in un ecosistema o su tutto il pianeta) e diversità degli ecosistemi (la varietà di habitat, comunità e processi ecologici).\n\nLa biodiversità è il risultato di oltre tre miliardi e mezzo di anni di evoluzione. Ad oggi sono state descritte circa 8-10 milioni di specie, ma si stima che il totale reale potrebbe essere molto più alto. Le zone con la maggiore concentrazione di biodiversità sono chiamate hotspot di biodiversità: tra questi, le foreste tropicali, i reef corallini e i bacini del Mediterraneo.\n\nLa biodiversità è fondamentale per il funzionamento degli ecosistemi e per il benessere umano. Fornisce servizi ecosistemici indispensabili: purificazione dell'acqua e dell'aria, impollinazione delle colture agricole, controllo naturale dei parassiti, regolazione del clima e del ciclo dei nutrienti. Senza biodiversità, gli ecosistemi diventano fragili e meno capaci di rispondere ai cambiamenti ambientali.\n\nOggi la biodiversità è minacciata da una crisi senza precedenti. I principali fattori di perdita sono: la distruzione e la frammentazione degli habitat (soprattutto per deforestazione e urbanizzazione), il cambiamento climatico, l'inquinamento, la caccia e la pesca eccessiva, e l'introduzione di specie invasive che competono con quelle autoctone. Secondo molti scienziati, siamo in piena sesta estinzione di massa: la velocità con cui le specie scompaiono è centinaia di volte superiore al tasso naturale di estinzione.\n\nLa conservazione della biodiversità avviene attraverso diverse strategie. La conservazione in situ prevede la protezione degli habitat naturali tramite la creazione di aree protette, riserve naturali e parchi nazionali. La conservazione ex situ comprende invece orti botanici, zoo e banche dei semi che custodiscono materiale genetico di specie a rischio. A livello internazionale, accordi come la Convenzione sulla Diversità Biologica (CBD) e gli obiettivi di Kunming-Montreal si propongono di invertire la perdita di biodiversità entro il 2030.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-31-EDITING",
+      "title": "Il corpo umano: organizzazione generale",
+      "difficulty": "facile",
+      "summary": "Il corpo umano è una struttura straordinariamente complessa e organizzata su più livelli gerarchici, ciascuno dei quali svolge funzioni specifiche e coordinate. Per comprendere come funziona il nostro organismo, è fondamentale conoscere questi livelli di organizzazione, dal più semplice al più complesso.\n\nIl livello più elementare è quello chimico, costituito da atomi e molecole come proteine, lipidi, carboidrati e acidi nucleici. Queste sostanze formano le cellule, che rappresentano le unità fondamentali della vita. Il corpo umano è composto da circa 37 trilioni di cellule, ciascuna con una struttura e una funzione specifiche.\n\nLe cellule simili si raggruppano per formare i tessuti. Esistono quattro tipi principali di tessuto nel corpo umano: il tessuto epiteliale, che riveste le superfici del corpo e degli organi; il tessuto connettivo, che sostiene e collega le strutture; il tessuto muscolare, responsabile del movimento; e il tessuto nervoso, che trasmette i segnali elettrici.\n\nI tessuti si organizzano a loro volta per formare gli organi, strutture con forme e funzioni ben definite. Il cuore, i polmoni, il cervello, il fegato e i reni sono esempi di organi. Ogni organo è costituito da più tipi di tessuto che lavorano insieme per svolgere compiti specifici.\n\nGli organi si coordinano poi nei sistemi o apparati, insiemi di organi che cooperano per svolgere funzioni fisiologiche più ampie. Per esempio, il sistema cardiovascolare comprende il cuore e i vasi sanguigni, mentre il sistema digestivo include bocca, stomaco, intestino e numerose ghiandole accessorie.\n\nI principali sistemi del corpo umano sono: il sistema scheletrico, quello muscolare, il sistema nervoso, il sistema endocrino, il sistema cardiovascolare, il sistema linfatico, il sistema respiratorio, il sistema digestivo, il sistema escretore e il sistema riproduttivo. Tutti questi sistemi non lavorano in modo isolato: sono costantemente in comunicazione e interdipendenti, garantendo il mantenimento dell'omeostasi, ovvero l'equilibrio interno dell'organismo.\n\nL'omeostasi è un concetto centrale in fisiologia: il corpo regola continuamente temperatura, pressione sanguigna, pH e concentrazione di sostanze nutritive per mantenere condizioni stabili favorevoli alla vita. Questa regolazione avviene attraverso meccanismi di feedback che coinvolgono il sistema nervoso e quello endocrino.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-32",
+      "title": "Il sistema scheletrico e muscolare",
+      "difficulty": "media",
+      "summary": "Il sistema scheletrico e quello muscolare lavorano in stretta collaborazione per garantire la forma del corpo, la protezione degli organi interni e la capacità di movimento. Insieme formano il cosiddetto apparato locomotore.\n\nLo scheletro adulto è composto da 206 ossa, suddivise in ossa lunghe (come il femore e le ossa delle braccia), ossa corte (come quelle del carpo e del tarso), ossa piatte (come le costole e le ossa del cranio) e ossa irregolari (come le vertebre). Le ossa non sono strutture inerti: sono tessuti vivi, continuamente rimodellati e attraversati da vasi sanguigni e nervi. All'interno delle ossa si trova il midollo osseo, responsabile della produzione delle cellule del sangue.\n\nLe ossa si uniscono tra loro attraverso le articolazioni, che possono essere fisse (come quelle del cranio), semimobili (come quelle tra le vertebre) o mobili (come il ginocchio e il gomito). Nelle articolazioni mobili, la cartilagine articolare riduce l'attrito, mentre i legamenti collegano le ossa tra loro per garantire stabilità.\n\nIl sistema muscolare è composto da circa 600 muscoli, che rappresentano circa il 40% del peso corporeo. I muscoli si distinguono in tre tipi: muscoli striati scheletrici, controllati volontariamente, che permettono il movimento del corpo; muscoli lisci, a controllo involontario, presenti nelle pareti degli organi interni (come stomaco e intestino); e il muscolo cardiaco, un tipo speciale di muscolo striato che forma il cuore e lavora in modo automatico e involontario.\n\nI muscoli scheletrici si contraggono grazie a un meccanismo detto scorrimento dei filamenti: le proteine actina e miosina scorrono l'una sull'altra, accorciando la fibra muscolare. Questo processo richiede energia sotto forma di ATP e dipende da segnali nervosi provenienti dal sistema nervoso somatico.\n\nI muscoli sono collegati alle ossa attraverso i tendini, strutture fibrose resistenti e poco elastiche. Quando un muscolo si contrae, tira il tendine che a sua volta muove l'osso. I muscoli lavorano quasi sempre in coppie antagoniste: mentre uno si contrae (agonista), l'altro si distende (antagonista), garantendo movimenti precisi e controllati.\n\nLa salute del sistema muscolo-scheletrico dipende da un'alimentazione equilibrata (ricca di calcio, vitamina D e proteine), dall'esercizio fisico regolare e da una buona postura.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-33",
+      "title": "Il sistema nervoso centrale e periferico",
+      "difficulty": "difficile",
+      "summary": "Il sistema nervoso è la rete di comunicazione più sofisticata del corpo umano. Riceve informazioni dall'ambiente esterno e interno, le elabora e coordina le risposte appropriate, garantendo la sopravvivenza e l'adattamento dell'organismo.\n\nAnatomicamente si divide in due grandi componenti. Il sistema nervoso centrale (SNC) comprende l'encefalo e il midollo spinale, ed è il centro di elaborazione delle informazioni. L'encefalo, contenuto nella scatola cranica, è composto dal cervello (diviso in due emisferi con aree specializzate per il movimento, la sensazione, il linguaggio e le funzioni cognitive superiori), dal cervelletto (che coordina i movimenti e l'equilibrio) e dal tronco encefalico (che regola funzioni vitali come la respirazione e la frequenza cardiaca). Il midollo spinale è il canale di comunicazione tra il cervello e il resto del corpo, ed è anche responsabile dei riflessi spinali.\n\nIl sistema nervoso periferico (SNP) comprende tutti i nervi che si dipartono dal SNC verso il resto del corpo. Si suddivide in sistema nervoso somatico, che controlla volontariamente i muscoli scheletrici e trasmette le sensazioni, e sistema nervoso autonomo, che regola involontariamente gli organi interni. Quest'ultimo si divide ulteriormente in sistema simpatico (attiva l'organismo in situazioni di stress o pericolo, la risposta «combatti o fuggi») e parasimpatico (favorisce il riposo e la digestione, la risposta «riposa e digerisci»).\n\nL'unità funzionale del sistema nervoso è il neurone, una cellula specializzata nella trasmissione di segnali elettrici. Un neurone tipico è composto dal corpo cellulare, dai dendriti (che ricevono segnali da altri neuroni) e dall'assone (che trasmette il segnale verso altre cellule). La comunicazione tra neuroni avviene nella sinapsi: quando un impulso nervoso raggiunge il terminale dell'assone, vengono rilasciati neurotrasmettitori che si legano ai recettori del neurone successivo, trasmettendo il segnale.\n\nLa velocità di trasmissione del segnale nervoso dipende dalla presenza di mielina, una guaina lipidica che avvolge molti assoni e permette una conduzione molto più rapida grazie alla cosiddetta conduzione saltatoria. Le malattie demielinizzanti, come la sclerosi multipla, compromettono questa conduzione.\n\nIl sistema nervoso è plastico: si modifica con l'esperienza, l'apprendimento e la memoria, formando e rafforzando continuamente nuove connessioni sinaptiche.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-34",
+      "title": "Il sistema endocrino e gli ormoni",
+      "difficulty": "difficile",
+      "summary": "Il sistema endocrino è uno dei principali sistemi di regolazione del corpo umano. Insieme al sistema nervoso, coordina le funzioni degli organi e mantiene l'omeostasi, ma agisce in modo più lento e duraturo attraverso messaggeri chimici chiamati ormoni.\n\nGli ormoni sono molecole prodotte da ghiandole endocrine (a secrezione interna) e rilasciate direttamente nel sangue, che le trasporta fino alle cellule bersaglio. Ogni ormone agisce solo sulle cellule dotate di recettori specifici, garantendo una comunicazione selettiva e precisa.\n\nLe principali ghiandole endocrine del corpo umano sono: l'ipofisi (o ghiandola pituitaria), situata alla base del cervello, che è considerata la «ghiandola maestra» perché regola molte altre ghiandole attraverso i suoi ormoni; l'ipotalamo, che collega il sistema nervoso a quello endocrino controllando l'ipofisi; la tiroide, nel collo, che produce gli ormoni tiroidei (T3 e T4) che regolano il metabolismo; le ghiandole surrenali, poste sopra i reni, che producono adrenalina (in risposta allo stress) e cortisolo (regola il metabolismo e la risposta infiammatoria); il pancreas, che secerne insulina e glucagone per regolare la glicemia; le gonadi (ovaie e testicoli), che producono gli ormoni sessuali (estrogeni, progesterone e testosterone).\n\nLa regolazione ormonale avviene attraverso meccanismi di feedback negativo: quando la concentrazione di un ormone nel sangue supera un certo livello, viene inibita ulteriore produzione. Questo meccanismo garantisce il mantenimento di livelli ormonali stabili. Per esempio, quando la glicemia aumenta dopo un pasto, il pancreas secerne insulina, che favorisce l'assorbimento del glucosio nelle cellule; quando la glicemia scende, viene rilasciato glucagone, che stimola la liberazione di glucosio dal fegato.\n\nGli squilibri ormonali possono causare malattie significative. Il diabete mellito è causato da una produzione insufficiente di insulina (tipo 1) o da una ridotta risposta delle cellule all'insulina (tipo 2). L'ipotiroidismo comporta un rallentamento del metabolismo, mentre l'ipertiroidismo causa un'accelerazione eccessiva. La sindrome di Cushing è dovuta a eccesso di cortisolo.\n\nAnche lo stress cronico influenza il sistema endocrino: livelli persistentemente elevati di cortisolo possono compromettere il sistema immunitario, la memoria e la salute cardiovascolare.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-35",
+      "title": "Il sistema cardiovascolare",
+      "difficulty": "media",
+      "summary": "Il sistema cardiovascolare è il sistema di trasporto del corpo umano. Il suo compito principale è distribuire ossigeno, nutrienti, ormoni e altre sostanze essenziali a tutte le cellule del corpo, raccogliendo al contempo i prodotti di scarto del metabolismo per eliminarli.\n\nIl cuore è l'organo centrale di questo sistema: è un muscolo cavo delle dimensioni di un pugno, situato nel mediastino (la cavità centrale del torace), leggermente spostato a sinistra. È diviso in quattro camere: atrio destro e sinistro (in alto) e ventricolo destro e sinistro (in basso). Le valvole cardiache (tricuspide, mitrale, polmonare e aortica) impediscono il reflusso del sangue, garantendo una circolazione unidirezionale.\n\nIl cuore funziona come una doppia pompa. Il lato destro riceve il sangue «povero» di ossigeno (sangue venoso) dalle vene cave e lo invia ai polmoni attraverso la circolazione polmonare (o piccola circolazione), dove viene ossigenato. Il lato sinistro riceve il sangue ossigenato dai polmoni e lo pompa in tutto il corpo attraverso la circolazione sistemica (o grande circolazione), partendo dall'aorta.\n\nI vasi sanguigni si dividono in tre categorie: le arterie, che trasportano il sangue dal cuore verso i tessuti e hanno pareti spesse ed elastiche per resistere alla pressione; le vene, che riportano il sangue al cuore e sono dotate di valvole per impedire il reflusso; i capillari, vasi microscopici con pareti sottilissime attraverso cui avvengono gli scambi di ossigeno, nutrienti e rifiuti tra il sangue e le cellule.\n\nIl ciclo cardiaco comprende la sistole (contrazione del muscolo cardiaco che espelle il sangue) e la diastole (rilassamento che permette al cuore di riempirsi di sangue). In condizioni di riposo, il cuore batte circa 60-80 volte al minuto, ma durante l'attività fisica può superare i 180 battiti al minuto.\n\nLa pressione arteriosa misura la forza esercitata dal sangue sulle pareti delle arterie. Il valore normale è circa 120/80 mmHg (sistolica/diastolica). L'ipertensione, una pressione cronicamente elevata, è un importante fattore di rischio per infarti e ictus. Uno stile di vita sano, con attività fisica regolare e una dieta equilibrata povera di sale e grassi saturi, è fondamentale per la salute cardiovascolare.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-36",
+      "title": "Il sangue e il sistema linfatico",
+      "difficulty": "media",
+      "summary": "Il sangue è un tessuto connettivo liquido che scorre nei vasi sanguigni e svolge funzioni fondamentali per la sopravvivenza dell'organismo. In un adulto, il volume totale di sangue è di circa 4,5-6 litri.\n\nIl sangue è composto da una parte liquida, il plasma (circa il 55% del volume), e da una parte cellulare (circa il 45%). Il plasma è una soluzione acquosa che contiene proteine (albumina, fibrinogeno, immunoglobuline), ormoni, nutrienti, ioni e prodotti di scarto. La parte cellulare comprende tre tipi di elementi figurati: i globuli rossi (eritrociti), i globuli bianchi (leucociti) e le piastrine (trombociti).\n\nI globuli rossi sono le cellule più numerose del sangue (circa 5 milioni per millimetro cubo). Contengono l'emoglobina, una proteina che trasporta l'ossigeno dai polmoni ai tessuti e anidride carbonica in direzione opposta. I globuli bianchi sono le cellule del sistema immunitario: combattono infezioni e corpi estranei. Le piastrine sono frammenti cellulari che intervengono nella coagulazione del sangue per chiudere le ferite.\n\nLa coagulazione è un processo complesso che si attiva in risposta a una lesione vascolare. Le piastrine si aggregano nella zona danneggiata formando un tappo temporaneo, mentre una cascata di reazioni enzimatiche porta alla formazione della fibrina, che crea una rete che consolida il coagulo.\n\nI gruppi sanguigni (A, B, AB, 0) dipendono dalla presenza di antigeni specifici sulla superficie dei globuli rossi. Il fattore Rh è un altro antigene importante: le persone Rh positive lo possiedono, quelle Rh negative no. La compatibilità dei gruppi sanguigni è fondamentale nelle trasfusioni.\n\nIl sistema linfatico è un sistema di vasi e organi parallelo a quello cardiovascolare. I vasi linfatici drenano i liquidi in eccesso dai tessuti (linfa) e li restituiscono al circolo venoso. La linfa trasporta anche grassi assorbiti dall'intestino e cellule del sistema immunitario (linfociti). I linfonodi sono piccole strutture distribuite lungo i vasi linfatici che filtrano la linfa e ospitano cellule immunitarie. La milza, il timo e le tonsille sono organi linfatici importanti per la risposta immunitaria.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-37",
+      "title": "Il sistema respiratorio",
+      "difficulty": "media",
+      "summary": "Il sistema respiratorio ha il compito di portare ossigeno dall'aria esterna alle cellule del corpo e di eliminare l'anidride carbonica prodotta dal metabolismo cellulare. Questo scambio di gas è essenziale per la vita: le cellule non possono sopravvivere più di pochi minuti senza ossigeno.\n\nL'aria entra nel corpo attraverso le vie aeree superiori: naso (dove viene filtrata, riscaldata e umidificata), faringe e laringe (che contiene le corde vocali). Poi scende nella trachea, un tubo cartilagineo che si divide nei due bronchi principali, uno per ciascun polmone. All'interno dei polmoni, i bronchi si ramificano progressivamente in bronchioli sempre più piccoli, fino ai dotti alveolari che terminano negli alveoli.\n\nGli alveoli sono piccole sacche d'aria a forma di grappolo, con pareti sottilissime (un solo strato di cellule) circondate da una fitta rete di capillari. È qui che avvengono gli scambi gassosi: l'ossigeno diffonde dagli alveoli al sangue, mentre l'anidride carbonica diffonde dal sangue agli alveoli per essere espirata. La superficie totale degli alveoli è enorme, pari a circa 70-100 metri quadrati, il che garantisce scambi gassosi efficienti.\n\nLa respirazione è un processo meccanico regolato principalmente dal diaframma, un muscolo piatto che separa il torace dall'addome, e dai muscoli intercostali. Durante l'inspirazione, il diaframma si contrae e abbassa, il torace si espande e la pressione nei polmoni diminuisce, permettendo all'aria di entrare. Durante l'espirazione, il diaframma si rilassa e risale, il volume toracico diminuisce e l'aria viene spinta fuori.\n\nIl controllo della respirazione avviene nel bulbo rachidiano e nel ponte, nel tronco encefalico. I chemocettori monitorano la concentrazione di CO2 e O2 nel sangue e regolano la frequenza e la profondità del respiro. In condizioni normali, un adulto respira 12-20 volte al minuto.\n\nMalattie come l'asma (broncocostrizione), la bronchite cronica, l'enfisema e la polmonite compromettono la funzione respiratoria. Il fumo di sigaretta è il principale fattore di rischio per le malattie respiratorie croniche, poiché danneggia le ciglia, l'epitelio bronchiale e il tessuto alveolare.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-38",
+      "title": "Il sistema digerente",
+      "difficulty": "media",
+      "summary": "Il sistema digerente trasforma il cibo che ingeriamo in sostanze semplici che possono essere assorbite e utilizzate dalle cellule del corpo. Questo processo, chiamato digestione, avviene lungo un tubo di circa 8-9 metri, il canale alimentare, con il contributo di ghiandole accessorie.\n\nIl percorso del cibo inizia nella bocca, dove i denti sminuzzano il cibo meccanicamente (masticazione) e la saliva inizia la digestione chimica degli amidi grazie all'amilasi salivare. Il cibo, trasformato in bolo, viene deglutito e raggiunge lo stomaco attraverso l'esofago.\n\nNello stomaco, il cibo viene mescolato con i succhi gastrici (acido cloridrico e pepsina) e trasformato in una poltiglia semifluida chiamata chimo. L'acido cloridrico uccide i batteri e attiva la pepsina, che inizia la digestione delle proteine. Lo stomaco ha pareti spesse e muscolose che si contraggono ritmicamente per mescolare il contenuto.\n\nDal stomaco, il chimo passa nell'intestino tenue (lungo circa 6-7 metri), dove avviene la maggior parte della digestione e dell'assorbimento. Nel duodeno (la prima porzione dell'intestino tenue) arrivano i succhi pancreatici, ricchi di enzimi per digerire proteine, grassi e carboidrati, e la bile prodotta dal fegato e immagazzinata nella cistifellea, che emulsiona i grassi. Nell'intestino tenue i nutrienti vengono assorbiti attraverso i villi e i microvilli intestinali, strutture che aumentano enormemente la superficie assorbente.\n\nL'intestino crasso (circa 1,5 metri) si occupa principalmente di riassorbire acqua e sali minerali dal materiale non digerito, compattando i residui in feci. Ospita una vasta comunità di batteri (il microbiota intestinale) che svolgono funzioni importanti per la salute.\n\nIl fegato è la ghiandola più grande del corpo. Oltre a produrre la bile, svolge centinaia di funzioni: metabolizza glucosio, grassi e proteine, detossifica l'organismo, produce proteine plasmatiche e immagazzina vitamine e glicogeno. Il pancreas ha sia funzione endocrina (produce insulina e glucagone) sia esocrina (produce enzimi digestivi).",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-39",
+      "title": "Il sistema escretore e renale",
+      "difficulty": "media",
+      "summary": "Il sistema escretore ha il compito di eliminare dall'organismo i prodotti di rifiuto del metabolismo cellulare, regolando allo stesso tempo la composizione chimica del sangue e dei fluidi corporei. I principali organi escretori sono i reni, ma anche i polmoni (che eliminano CO2), la pelle (che elimina acqua e sali attraverso il sudore) e il fegato (che trasforma le sostanze tossiche) partecipano all'escrezione.\n\nI reni sono due organi a forma di fagiolo situati nella parte posteriore dell'addome, ai lati della colonna vertebrale. Ogni rene è composto da circa un milione di unità funzionali chiamate nefroni. Ogni nefrone è composto da un glomerulo (un gomitolo di capillari) avvolto dalla capsula di Bowman, e da un lungo tubulo.\n\nLa produzione dell'urina avviene in tre fasi. La filtrazione glomerulare: il sangue ad alta pressione entra nel glomerulo e la maggior parte del liquido (acqua, glucosio, sali, urea, aminoacidi) viene filtrata nella capsula di Bowman, formando il filtrato glomerulare (circa 180 litri al giorno). Il riassorbimento tubulare: mentre il filtrato scorre lungo il tubulo, la maggior parte dell'acqua, tutto il glucosio e molti sali vengono riassorbiti nel sangue. La secrezione tubulare: alcune sostanze di scarto vengono attivamente secrete dal sangue nei tubuli. Il liquido residuo, l'urina definitiva (circa 1-2 litri al giorno), viene convogliato nella pelvi renale, poi negli ureteri, in vescica e infine eliminato attraverso l'uretra.\n\nI reni svolgono funzioni cruciali oltre alla semplice escrezione: regolano il volume e la composizione del sangue, controllano la pressione arteriosa (attraverso la secrezione di renina), regolano l'equilibrio acido-base del sangue e producono eritropoietina, un ormone che stimola la produzione di globuli rossi nel midollo osseo.\n\nL'insufficienza renale, acuta o cronica, è una condizione grave in cui i reni non riescono a svolgere le loro funzioni. Può essere causata da diabete, ipertensione, infezioni e altre patologie. La dialisi è una procedura artificiale che sostituisce la funzione renale nei casi più gravi.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-40",
+      "title": "Il sistema immunitario",
+      "difficulty": "difficile",
+      "summary": "Il sistema immunitario è la difesa del corpo contro agenti patogeni (batteri, virus, funghi, parassiti) e cellule anomale (come quelle tumorali). È un sistema straordinariamente complesso, distribuito in tutto l'organismo, capace di distinguere tra «sé» (le cellule del proprio corpo) e «non sé» (agenti estranei).\n\nLe difese immunitarie si organizzano su tre livelli. Le barriere fisiche e chimiche costituiscono la prima linea di difesa: la pelle intatta, il muco delle mucose, il pH acido dello stomaco, le lacrime e la saliva con le loro proprietà antimicrobiche impediscono l'ingresso degli agenti patogeni.\n\nL'immunità innata è la seconda linea di difesa, rapida ma aspecifica. Si attiva entro poche ore dall'infezione. I suoi protagonisti sono i fagociti (neutrofili e macrofagi), che inglobano e distruggono i patogeni attraverso la fagocitosi; le cellule Natural Killer, che eliminano le cellule infette e tumorali; e le proteine del complemento, che marcano i patogeni per la distruzione. La risposta infiammatoria è una manifestazione dell'immunità innata: arrossamento, calore, gonfiore e dolore segnalano che il sistema immunitario è all'opera.\n\nL'immunità adattiva è la terza linea di difesa, più lenta (giorni o settimane) ma altamente specifica e dotata di memoria. I protagonisti sono i linfociti, prodotti nel midollo osseo e maturati nel timo (linfociti T) o nel midollo (linfociti B). I linfociti B producono anticorpi, proteine che si legano specificamente agli antigeni (molecole estranee) per neutralizzarli o marcarli per la distruzione. I linfociti T helper coordinano la risposta immunitaria, mentre i linfociti T citotossici uccidono direttamente le cellule infette.\n\nDopo una prima infezione, il sistema immunitario conserva una memoria immunologica: cellule di memoria specifiche rimangono nel corpo per anni o decenni, pronti a rispondere molto più rapidamente e vigorosamente a una seconda esposizione allo stesso agente patogeno. Questo è il principio su cui si basano i vaccini, che stimolano la formazione di memoria immunitaria senza causare la malattia.\n\nI disturbi del sistema immunitario includono le allergie (risposta eccessiva a sostanze innocue), le malattie autoimmuni (attacco alle cellule del proprio corpo, come nel diabete di tipo 1 o nella sclerosi multipla) e le immunodeficienze (come l'AIDS).",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-41",
+      "title": "La struttura dell'atomo",
+      "difficulty": "media",
+      "summary": "L'atomo è la più piccola unità di materia che conserva le proprietà chimiche di un elemento. Per secoli si è creduto che fosse indivisibile, ma nel corso del Novecento la fisica moderna ha rivelato che è composto da particelle subatomiche ben distinte.\n\nAl centro dell'atomo si trova il nucleo, una regione estremamente piccola ma densa, che contiene i protoni e i neutroni. I protoni hanno carica elettrica positiva (+1) e la loro quantità definisce il numero atomico (Z) di un elemento: è proprio il numero di protoni a determinare di quale elemento si tratta. I neutroni, invece, sono privi di carica elettrica e contribuiscono principalmente alla massa del nucleo. La somma di protoni e neutroni costituisce il numero di massa (A).\n\nAttorno al nucleo si trovano gli elettroni, particelle con carica negativa (-1) e massa trascurabile rispetto a protoni e neutroni. Gli elettroni si dispongono in livelli energetici, chiamati anche gusci o orbitali, a distanze diverse dal nucleo. I livelli più vicini al nucleo hanno energia inferiore, mentre quelli più lontani hanno energia maggiore. Gli elettroni tendono a occupare prima i livelli energetici più bassi.\n\nUn atomo è elettricamente neutro quando il numero di protoni è uguale al numero di elettroni. Se acquista o perde elettroni, diventa uno ione: uno ione positivo (catione) si forma per perdita di elettroni, uno ione negativo (anione) per acquisizione.\n\nUn concetto importante è quello degli isotopi: atomi dello stesso elemento che differiscono per il numero di neutroni nel nucleo. Ad esempio, il carbonio-12 e il carbonio-14 hanno entrambi 6 protoni, ma il primo ha 6 neutroni e il secondo ne ha 8. Gli isotopi hanno le stesse proprietà chimiche ma masse atomiche diverse. Alcuni isotopi sono radioattivi e si trasformano spontaneamente in altri elementi emettendo radiazioni.\n\nIl modello atomico si è evoluto nel tempo: da quello di Dalton (1803), che immaginava l'atomo come una sfera indivisibile, al modello di Thomson (1897) che scoprì l'elettrone, al modello nucleare di Rutherford (1911), fino al modello di Bohr (1913) con i livelli energetici circolari. Il modello quantistico moderno descrive gli elettroni non come particelle su orbite precise, ma come distribuzioni di probabilità chiamate orbitali.\n\nCapire la struttura dell'atomo è fondamentale per comprendere le proprietà degli elementi, il modo in cui si legano tra loro e le reazioni chimiche che avvengono in natura e in laboratorio.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-42",
+      "title": "La tavola periodica degli elementi",
+      "difficulty": "media",
+      "summary": "La tavola periodica degli elementi è uno degli strumenti più importanti della chimica. Fu elaborata dal chimico russo Dmitri Mendeleev nel 1869, che ordinò gli elementi allora conosciuti per massa atomica crescente, notando che le proprietà chimiche si ripetevano periodicamente. Oggi gli elementi sono ordinati per numero atomico crescente, ovvero per il numero di protoni nel nucleo.\n\nLa tavola è composta da 118 elementi, disposti in righe orizzontali chiamate periodi e colonne verticali chiamate gruppi. Attualmente ci sono 7 periodi e 18 gruppi. Gli elementi dello stesso gruppo hanno lo stesso numero di elettroni nello strato esterno (elettroni di valenza) e per questo presentano proprietà chimiche simili.\n\nGli elementi sono classificati in tre grandi categorie: metalli, non metalli e semimetalli (o metalloidi). I metalli si trovano nella parte sinistra e centrale della tavola, sono generalmente solidi a temperatura ambiente (eccetto il mercurio), ottimi conduttori di calore ed elettricità, lucidi e malleabili. I non metalli si trovano nella parte destra e sono cattivi conduttori; molti sono gassosi a temperatura ambiente. I semimetalli, come il silicio e il germanio, hanno proprietà intermedie e sono fondamentali nell'elettronica.\n\nAlcuni gruppi hanno nomi specifici. Il gruppo 1 comprende i metalli alcalini (litio, sodio, potassio…), molto reattivi con l'acqua. Il gruppo 2 include i metalli alcalino-terrosi (magnesio, calcio…). Il gruppo 17 è quello degli alogeni (fluoro, cloro, bromo…), non metalli molto reattivi. Il gruppo 18 comprende i gas nobili (elio, neon, argon…), praticamente inerti chimicamente perché hanno il guscio elettronico esterno completo.\n\nScorrendo la tavola da sinistra a destra lungo un periodo, le proprietà cambiano progressivamente: aumenta il numero atomico, aumenta l'elettronegatività e diminuisce il raggio atomico. Scorrendo dall'alto verso il basso lungo un gruppo, il raggio atomico aumenta e la reattività dei metalli cresce.\n\nLa tavola periodica permette di prevedere le proprietà di un elemento senza doverle misurare direttamente, di capire come si comporterà in una reazione chimica e di comprendere perché certi elementi si combinano tra loro. È uno strumento di sintesi straordinario che riassume secoli di scoperte chimiche in un'unica rappresentazione visiva.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-43",
+      "title": "I legami chimici",
+      "difficulty": "difficile",
+      "summary": "I legami chimici sono le forze che tengono uniti gli atomi all'interno delle molecole e dei composti. Si formano perché gli atomi tendono a raggiungere una configurazione elettronica più stabile, generalmente con il guscio esterno completo (regola dell'ottetto). Esistono diversi tipi di legami, ciascuno con caratteristiche proprie.\n\nIl legame covalente si forma quando due atomi condividono una o più coppie di elettroni. È tipico tra atomi di non metalli. Se la coppia è condivisa in modo uguale, il legame è covalente puro (come nella molecola H₂ o O₂). Se invece uno dei due atomi attira gli elettroni con più forza (maggiore elettronegatività), il legame è covalente polare: gli elettroni sono più vicini all'atomo più elettronegativo, creando una distribuzione asimmetrica delle cariche. L'acqua (H₂O) è un esempio classico di molecola con legami covalenti polari.\n\nIl legame ionico si forma tra un metallo e un non metallo quando la differenza di elettronegatività è molto elevata. In questo caso un atomo cede completamente uno o più elettroni all'altro, formando ioni di carica opposta che si attraggono elettrostaticamente. Il cloruro di sodio (NaCl, il sale da cucina) è il tipico esempio: il sodio cede un elettrone al cloro, diventando Na⁺, mentre il cloro lo acquista diventando Cl⁻.\n\nIl legame metallico si trova nei metalli puri: gli atomi cedono i loro elettroni di valenza a un \"mare\" di elettroni delocalizzati che scorrono liberamente tra i nuclei. Questo spiega la conduttività elettrica dei metalli, la loro malleabilità e il caratteristico aspetto lucido.\n\nEsistono poi interazioni più deboli tra le molecole, chiamate forze intermolecolari. Le forze di Van der Waals sono deboli attrazioni presenti tra tutte le molecole. I legami idrogeno sono interazioni più forti che si formano quando un atomo di idrogeno è legato a un atomo molto elettronegativo (come ossigeno, azoto o fluoro) e interagisce con un altro atomo elettronegativo vicino. I legami a idrogeno spiegano molte proprietà anomale dell'acqua, come l'elevato punto di ebollizione e la tensione superficiale.\n\nLa natura del legame influenza direttamente le proprietà fisiche e chimiche di una sostanza: punto di fusione, solubilità, conduttività e reattività dipendono dal tipo di legame presente. Comprendere i legami chimici è quindi indispensabile per spiegare il comportamento della materia a livello microscopico.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-44",
+      "title": "Le reazioni chimiche e le equazioni",
+      "difficulty": "media",
+      "summary": "Una reazione chimica è un processo in cui le sostanze di partenza, chiamate reagenti, si trasformano in nuove sostanze chiamate prodotti. Durante una reazione si rompono i legami chimici tra gli atomi dei reagenti e se ne formano di nuovi per creare i prodotti. Le proprietà chimiche e fisiche dei prodotti sono completamente diverse da quelle dei reagenti.\n\nLe reazioni chimiche si rappresentano con equazioni chimiche, che usano simboli e formule per indicare i reagenti a sinistra e i prodotti a destra, separati da una freccia. Per esempio, la combustione del metano si scrive: CH₄ + 2O₂ → CO₂ + 2H₂O. I numeri davanti alle formule si chiamano coefficienti stechiometrici e indicano quante molecole di ciascuna sostanza partecipano alla reazione.\n\nUna legge fondamentale è la legge di conservazione della massa, enunciata da Antoine Lavoisier nel 1789: in una reazione chimica la massa totale dei reagenti è uguale alla massa totale dei prodotti. Questo significa che gli atomi non si creano né si distruggono, ma si riorganizzano. Per rispettare questa legge, le equazioni chimiche devono essere bilanciate: il numero di atomi di ciascun elemento deve essere uguale nei due membri dell'equazione.\n\nEsistono diversi tipi di reazioni chimiche. Le reazioni di sintesi combinano due o più sostanze per formarne una più complessa. Le reazioni di decomposizione spezzano un composto in sostanze più semplici. Le reazioni di sostituzione semplice avvengono quando un elemento sostituisce un altro in un composto. Le reazioni di doppio scambio vedono lo scambio di ioni tra due composti.\n\nLe reazioni possono essere esotermiche, se rilasciano energia sotto forma di calore (come la combustione), oppure endotermiche, se assorbono energia dall'ambiente (come la fotosintesi). La velocità di una reazione dipende da vari fattori: la temperatura, la concentrazione dei reagenti, la presenza di un catalizzatore e la superficie di contatto tra i reagenti.\n\nUn catalizzatore è una sostanza che accelera la reazione senza essere consumata. Gli enzimi, per esempio, sono catalizzatori biologici fondamentali per le reazioni del metabolismo. Comprendere le reazioni chimiche è essenziale in molti campi, dalla medicina all'industria, dall'alimentazione all'ambiente.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-45",
+      "title": "Le soluzioni e la concentrazione",
+      "difficulty": "media",
+      "summary": "Una soluzione è una miscela omogenea formata da due o più sostanze che si mescolano uniformemente a livello molecolare. La sostanza presente in quantità maggiore si chiama solvente, mentre quella disciolta si chiama soluto. L'esempio più comune è l'acqua salata: il sale (soluto) si dissolve nell'acqua (solvente), formando una soluzione in cui le particelle di sale sono distribuite in modo uniforme.\n\nIl processo di dissoluzione dipende dalla natura chimica delle sostanze. Come regola generale, \"il simile scioglie il simile\": i solventi polari (come l'acqua) sciolgono bene soluti polari o ionici (come zucchero e sale), mentre i solventi apolari (come il benzene) sciolgono meglio sostanze apolari (come i grassi).\n\nLa concentrazione di una soluzione indica la quantità di soluto presente in una determinata quantità di solvente o di soluzione. Esistono diversi modi per esprimerla. La percentuale in massa indica i grammi di soluto ogni 100 grammi di soluzione. La molarità (M) è il numero di moli di soluto per litro di soluzione ed è la misura più usata in chimica. La molalità indica le moli di soluto per chilogrammo di solvente.\n\nLe soluzioni si distinguono in diluite (poca quantità di soluto), concentrate (molta quantità di soluto), saturi (la quantità massima di soluto che può essere disciolta a una data temperatura) e sovrasature (in condizioni particolari, contengono più soluto della saturazione normale). La solubilità di un soluto in un solvente dipende dalla temperatura: in genere, per i solidi, aumenta con la temperatura; per i gas, diminuisce con la temperatura e aumenta con la pressione (legge di Henry).\n\nLe soluzioni hanno proprietà fisiche diverse dal solvente puro. Le proprietà colligative dipendono dal numero di particelle di soluto disciolte e non dalla loro natura. Tra queste troviamo l'innalzamento ebullioscopico (l'aggiunta di soluto aumenta il punto di ebollizione del solvente), l'abbassamento crioscopico (il punto di congelamento si abbassa) e la pressione osmotica.\n\nL'osmosi è il passaggio del solvente attraverso una membrana semipermeabile dalla zona a minore concentrazione verso quella a maggiore concentrazione. Questo fenomeno è fondamentale in biologia: le cellule regolano il proprio volume proprio attraverso l'osmosi. Le soluzioni sono alla base di quasi tutti i processi biologici, industriali e ambientali.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-46",
+      "title": "Acidi e basi: il pH",
+      "difficulty": "media",
+      "summary": "Gli acidi e le basi sono due classi fondamentali di composti chimici con proprietà opposte e complementari. Secondo la definizione di Arrhenius, un acido è una sostanza che in acqua libera ioni idrogeno (H⁺), mentre una base libera ioni idrossido (OH⁻). La teoria più moderna di Brønsted-Lowry definisce gli acidi come donatori di protoni (H⁺) e le basi come accettori di protoni.\n\nGli acidi forti si dissociano completamente in acqua (come l'acido cloridrico HCl e l'acido solforico H₂SO₄), mentre gli acidi deboli si dissociano solo parzialmente (come l'acido acetico, presente nell'aceto). Lo stesso vale per le basi: l'idrossido di sodio (NaOH) è una base forte, mentre l'ammoniaca (NH₃) è una base debole.\n\nIl pH è la misura dell'acidità o basicità di una soluzione. È definito come il logaritmo negativo della concentrazione degli ioni H⁺: pH = -log[H⁺]. La scala del pH va da 0 a 14. Un pH di 7 indica una soluzione neutra (come l'acqua pura a 25°C). Valori inferiori a 7 indicano una soluzione acida (più è basso, più è acida), valori superiori a 7 indicano una soluzione basica o alcalina. Per esempio, il succo di limone ha pH circa 2, il sangue umano circa 7,4, e la soda caustica circa 13.\n\nQuando un acido e una base reagiscono insieme si ha una reazione di neutralizzazione, che produce sale e acqua. Per esempio, HCl + NaOH → NaCl + H₂O. Il sale prodotto può essere neutro, acido o basico a seconda della forza dell'acido e della base che lo hanno generato.\n\nIn molte situazioni è importante mantenere il pH costante. Le soluzioni tampone sono miscele che resistono alle variazioni di pH anche quando si aggiungono piccole quantità di acido o base. Nel corpo umano il sangue è mantenuto a un pH tra 7,35 e 7,45 grazie a sistemi tampone; variazioni anche piccole possono causare gravi problemi di salute.\n\nIl pH ha importanza enorme in biologia (enzimi che funzionano solo a certi pH), in agricoltura (il pH del suolo influenza la disponibilità dei nutrienti per le piante), in industria alimentare e cosmetica, e nella tutela ambientale (le piogge acide abbassano il pH di laghi e fiumi, danneggiando gli ecosistemi).",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-47",
+      "title": "Le reazioni di ossido-riduzione",
+      "difficulty": "difficile",
+      "summary": "Le reazioni di ossido-riduzione (o reazioni redox) sono un tipo fondamentale di reazione chimica in cui avviene un trasferimento di elettroni tra le sostanze che reagiscono. Queste reazioni sono alla base di fenomeni quotidiani come la combustione, la ruggine del ferro, la fotosintesi, la respirazione cellulare e il funzionamento delle pile elettriche.\n\nIn una reazione redox si distinguono sempre due processi complementari: l'ossidazione e la riduzione. L'ossidazione è la perdita di elettroni da parte di una sostanza: l'atomo che perde elettroni aumenta il proprio numero di ossidazione e si dice che viene ossidato. La riduzione è l'acquisto di elettroni: l'atomo che li acquista diminuisce il proprio numero di ossidazione e si dice che viene ridotto. I due processi avvengono sempre insieme: non si può avere ossidazione senza riduzione e viceversa.\n\nIl numero di ossidazione (o stato di ossidazione) è un numero convenzionale assegnato a ciascun atomo per tenere traccia degli elettroni nelle reazioni redox. Per un elemento in forma pura è zero; per ioni monoatomici è uguale alla carica dello ione; nelle molecole si calcola seguendo regole precise legate all'elettronegatività.\n\nLa sostanza che si ossida (perde elettroni) si chiama agente riducente, perché fornisce elettroni e permette la riduzione dell'altra sostanza. La sostanza che si riduce (acquista elettroni) si chiama agente ossidante. Nella reazione tra zinco e solfato di rame, per esempio, lo zinco si ossida cedendo elettroni agli ioni rame, che si riducono depositandosi come metallo.\n\nIl bilanciamento delle equazioni redox è più complesso rispetto alle altre reazioni. Si usa il metodo della variazione del numero di ossidazione o il metodo delle semireazioni, che separa i processi di ossidazione e riduzione per bilanciarli individualmente prima di combinarli.\n\nLe pile elettrochimiche sfruttano le reazioni redox per produrre corrente elettrica. In una pila, l'ossidazione avviene all'anodo (polo negativo) e la riduzione al catode (polo positivo); gli elettroni scorrono attraverso il circuito esterno generando corrente. Il processo inverso, dove l'energia elettrica forza una reazione redox non spontanea, è l'elettrolisi, utilizzata per la purificazione dei metalli, la galvanica e la produzione di idrogeno.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-48",
+      "title": "La chimica organica: i composti del carbonio",
+      "difficulty": "difficile",
+      "summary": "La chimica organica è la branca della chimica che studia i composti del carbonio. Il termine \"organica\" deriva dal fatto che originariamente si credeva che questi composti potessero essere prodotti solo dagli organismi viventi. Nel 1828 Friedrich Wöhler dimostrò che era possibile sintetizzare l'urea (un composto organico) a partire da sostanze inorganiche, aprendo la strada alla chimica organica moderna.\n\nIl carbonio è un elemento eccezionale per la sua capacità di formare un numero sterminato di composti. Questo è dovuto a quattro proprietà fondamentali: ha quattro elettroni di valenza (può formare quattro legami covalenti), può legarsi con se stesso formando catene lunghissime e cicli, può formare legami singoli, doppi e tripli, e si lega facilmente a molti altri elementi come idrogeno, ossigeno, azoto, zolfo e alogeni.\n\nGrazie a queste proprietà esistono milioni di composti organici diversi. La struttura di una molecola organica è rappresentata con le formule di struttura, che mostrano come sono collegati tra loro gli atomi. La catena carboniosa può essere lineare, ramificata o ciclica; può essere satura (solo legami singoli C-C) o insatura (con almeno un doppio o triplo legame).\n\nI composti organici si classificano in base ai gruppi funzionali presenti nella molecola: un gruppo funzionale è un atomo o un insieme di atomi che conferisce alla molecola proprietà chimiche caratteristiche. I principali gruppi funzionali sono: il gruppo idrossile (-OH) degli alcoli, il gruppo carbonilico (C=O) di aldeidi e chetoni, il gruppo carbossilico (-COOH) degli acidi carbossilici, il gruppo amminico (-NH₂) delle ammine, il gruppo estere (-COO-) degli esteri.\n\nL'isomeria è un fenomeno peculiare della chimica organica: due o più molecole con la stessa formula molecolare ma struttura diversa si chiamano isomeri e hanno proprietà fisiche e chimiche differenti. Esistono isomeri di struttura (diversa connessione degli atomi) e stereoisomeri (stessa connessione ma diversa disposizione spaziale).\n\nLa chimica organica è fondamentale in biologia (proteine, grassi, carboidrati, acidi nucleici sono tutti composti organici), in farmacologia, nell'industria petrolchimica, nelle materie plastiche e in numerosissimi altri settori. Senza la chimica del carbonio la vita come la conosciamo non sarebbe possibile.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-49",
+      "title": "Gli idrocarburi",
+      "difficulty": "media",
+      "summary": "Gli idrocarburi sono la classe più semplice di composti organici: sono formati esclusivamente da atomi di carbonio e di idrogeno. Nonostante questa apparente semplicità, formano una famiglia vastissima di sostanze con proprietà molto diverse tra loro. Sono i principali componenti del petrolio e del gas naturale, e sono fondamentali come combustibili e come materie prime nell'industria chimica.\n\nGli idrocarburi si dividono in due grandi categorie: saturi e insaturi. Gli idrocarburi saturi, detti anche alcani, contengono solo legami singoli tra gli atomi di carbonio. Seguono la formula generale CₙH₂ₙ₊₂. Il metano (CH₄), l'etano (C₂H₆), il propano (C₃H₈) e il butano (C₄H₁₀) sono i più noti. Sono chimicamente poco reattivi e bruciano facilmente, producendo CO₂ e H₂O: per questo sono usati come combustibili (gas naturale, GPL).\n\nGli idrocarburi insaturi si dividono a loro volta in alcheni (con almeno un doppio legame C=C, formula CₙH₂ₙ) e alchini (con almeno un triplo legame C≡C, formula CₙH₂ₙ₋₂). Gli alcheni, come l'etilene (C₂H₄), sono molto reattivi e sono importanti nell'industria per la produzione di polimeri. Gli alchini, come l'acetilene (C₂H₂), bruciano con fiamma molto calda e sono usati per la saldatura.\n\nGli idrocarburi aromatici costituiscono un gruppo a parte. Il composto capostipite è il benzene (C₆H₆), una molecola ciclica con sei atomi di carbonio e un sistema di elettroni delocalizzati che conferisce stabilità particolare. Questa classe comprende toluene, naftalene, antracene e molti altri. Sono usati come solventi e nella produzione di farmaci, coloranti e plastiche, ma molti sono tossici e alcuni cancerogeni.\n\nNel petrolio grezzo si trovano miscele di centinaia di idrocarburi diversi. Attraverso il processo di distillazione frazionata, il petrolio viene separato in frazioni con diversi intervalli di ebollizione: gas (metano, etano), benzina (C₅-C₁₀), kerosene (C₁₁-C₁₆), gasolio (C₁₄-C₂₀), olio lubrificante e paraffine. Ogni frazione ha specifici utilizzi industriali e commerciali.\n\nLa combustione degli idrocarburi è la principale fonte di energia mondiale, ma produce CO₂ e contribuisce al riscaldamento globale. La ricerca di fonti energetiche alternative è oggi una delle sfide scientifiche più urgenti.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-50",
+      "title": "I polimeri e le materie plastiche",
+      "difficulty": "media",
+      "summary": "I polimeri sono macromolecole formate dalla ripetizione di unità più semplici chiamate monomeri, unite tra loro da legami covalenti. Il termine polimero deriva dal greco: «poli» significa molti e «meros» significa parti. I polimeri possono essere naturali o sintetici, e sono presenti in ogni aspetto della nostra vita quotidiana.\n\nI polimeri naturali sono quelli prodotti dagli organismi viventi. La cellulosa (il componente principale delle pareti cellulari vegetali), l'amido, le proteine e il DNA sono tutti polimeri naturali. La gomma naturale è un polimero dell'isoprene estratto dalla pianta Hevea brasiliensis.\n\nI polimeri sintetici, comunemente chiamati materie plastiche, vengono prodotti attraverso reazioni chimiche a partire principalmente da derivati del petrolio. La produzione industriale di plastiche è iniziata nel XX secolo e ha rivoluzionato la civiltà moderna. Esistono due grandi meccanismi di formazione dei polimeri sintetici: la polimerizzazione per addizione, in cui i monomeri con doppi legami si uniscono senza perdita di atomi (come nel polietilene), e la polimerizzazione per condensazione, in cui si formano legami tra monomeri con eliminazione di piccole molecole come acqua (come nel nylon e nel poliestere).\n\nLe materie plastiche si dividono in termoplastiche e termoindurenti. Le termoplastiche (come polietilene, PVC, polistirene, nylon) si ammorbidiscono con il calore e possono essere riformate: sono riciclabili. Le termoindurenti (come la bachelite e le resine epossidiche) indurano irreversibilmente con il calore e non possono essere rifuse.\n\nLe plastiche hanno proprietà straordinarie: sono leggere, resistenti, impermeabili, economiche e modellabili in qualsiasi forma. Tuttavia il loro smaltimento è un enorme problema ambientale: la maggior parte dei polimeri sintetici non è biodegradabile e persiste nell'ambiente per centinaia di anni. Il microplastiche (frammenti minuscoli derivanti dalla degradazione delle plastiche) inquinano oceani, suoli e catene alimentari.\n\nLa ricerca attuale si concentra sui biopolimeri e plastiche biodegradabili, come l'acido polilattico (PLA), ricavato dal mais o dalla barbabietola, che si degrada in condizioni appropriate. L'obiettivo è creare materiali con le stesse prestazioni delle plastiche tradizionali ma con impatto ambientale molto ridotto, verso un'economia circolare che minimizzi i rifiuti.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-51",
+      "title": "La struttura interna della Terra",
+      "difficulty": "media",
+      "summary": "La Terra non è un corpo omogeneo: al suo interno presenta strati concentrici con composizione e proprietà fisiche molto diverse. Questa struttura è stata scoperta studiando le onde sismiche generate dai terremoti, che si propagano in modo diverso a seconda del materiale attraversato.\n\nLo strato più esterno è la crosta terrestre, suddivisa in crosta continentale (spessa 30-70 km, composta principalmente da granito e rocce simili) e crosta oceanica (spessa 5-10 km, formata da basalto, più densa e pesante). Sotto la crosta si trova il mantello, lo strato più voluminoso della Terra, che si estende fino a circa 2.900 km di profondità. Il mantello è composto da rocce ricche di silicati di magnesio e ferro. La parte superiore del mantello, insieme alla crosta, forma la litosfera, uno strato rigido e solido. Al di sotto si trova l'astenosfera, una zona parzialmente fusa e plastica che permette il movimento delle placche tettoniche.\n\nAncore più in profondità si trova il nucleo, diviso in nucleo esterno e nucleo interno. Il nucleo esterno (2.900-5.100 km) è liquido ed è composto principalmente da ferro e nichel fusi. Questo movimento del materiale conduttore genera il campo magnetico terrestre. Il nucleo interno (oltre 5.100 km fino al centro a 6.371 km) è solido, nonostante le altissime temperature (oltre 5.000°C), a causa dell'enorme pressione.\n\nLe temperature aumentano con la profondità: questo gradiente geotermico è di circa 30°C ogni chilometro nella crosta. Il calore interno della Terra ha tre origini: il calore primordiale rimasto dalla formazione del pianeta, il calore generato dall'impatto con altri corpi celesti durante i primi milioni di anni, e il calore prodotto dal decadimento radioattivo di elementi come uranio, torio e potassio.\n\nLo studio della struttura interna è fondamentale per comprendere i fenomeni geologici come terremoti, eruzioni vulcaniche e il movimento dei continenti. Grazie alla sismologia, alla vulcanologia e alle misurazioni del campo magnetico, gli scienziati continuano a raffinare i modelli della struttura terrestre, anche se nessun essere umano ha mai raggiunto il mantello.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-52",
+      "title": "I minerali e le rocce",
+      "difficulty": "facile",
+      "summary": "I minerali sono sostanze naturali, solide, con una composizione chimica definita e una struttura cristallina ordinata. Sono i mattoni fondamentali di cui sono composte le rocce. In natura esistono oltre 5.000 minerali diversi, ma solo una ventina sono davvero comuni e abbondanti nella crosta terrestre.\n\nI minerali si riconoscono attraverso alcune proprietà fisiche caratteristiche: la durezza (misurata con la scala di Mohs, che va da 1 come il talco a 10 come il diamante), il colore, il lucore (metallico, vitreo, madreperlaceo), la sfaldatura (la tendenza a rompersi lungo piani regolari), la densità e la forma dei cristalli. I minerali più comuni nella crosta terrestre sono i silicati, che contengono silicio e ossigeno: tra questi troviamo feldspato, quarzo, mica e olivina. Altri minerali importanti sono il calcite (carbonato di calcio), la pirite, il magnetite e il gesso.\n\nLe rocce sono aggregati naturali di uno o più minerali. Si classificano in tre grandi gruppi in base alla loro origine. Le rocce magmatiche (o ignee) si formano dalla solidificazione del magma. Se il magma si raffredda lentamente in profondità si formano rocce intrusive come il granito, con cristalli grandi e visibili; se si raffredda rapidamente in superficie (lava) si formano rocce effusive come il basalto, con cristalli piccoli o assenti.\n\nLe rocce sedimentarie si formano in superficie attraverso l'accumulo e la compattazione di sedimenti (frammenti di rocce preesistenti, resti di organismi, precipitazione chimica). Esempi comuni sono l'arenaria, il calcare, l'argilla e il conglomerato. Queste rocce spesso contengono fossili e sono stratificate.\n\nLe rocce metamorfiche si formano quando rocce già esistenti vengono sottoposte a elevate temperature e pressioni, che ne modificano la struttura senza farle fondere completamente. Esempi sono il marmo (derivato dal calcare), lo scisto e il gneiss.\n\nLo studio dei minerali e delle rocce è fondamentale in geologia, in ingegneria civile e nell'industria mineraria. Molti minerali hanno applicazioni tecnologiche importanti: il quarzo nell'elettronica, i minerali ferrosi nella siderurgia, il calcite nell'edilizia.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-53",
+      "title": "Il ciclo delle rocce",
+      "difficulty": "media",
+      "summary": "Il ciclo delle rocce è un modello che descrive come i tre tipi principali di rocce — magmatiche, sedimentarie e metamorfiche — si trasformino l'una nell'altra nel corso di milioni di anni, attraverso una serie di processi geologici continui.\n\nTutto ha inizio con il magma, roccia fusa che si trova nel mantello e in alcune zone della crosta. Quando il magma sale verso la superficie e si raffredda, solidifica formando rocce magmatiche. Se si raffredda in profondità dà origine a rocce intrusive (come il granito); se fuoriesce come lava da un vulcano e si raffredda rapidamente, forma rocce effusive (come il basalto).\n\nUna volta in superficie, le rocce magmatiche vengono attaccate dagli agenti atmosferici (acqua, vento, ghiaccio, variazioni di temperatura) in un processo chiamato erosione e alterazione. Le rocce si frantumano in frammenti sempre più piccoli, chiamati sedimenti, che vengono trasportati da acqua e vento e depositati in luoghi diversi: fondali marini, laghi, fiumi. Con il tempo, i sedimenti si accumulano in strati, si comprimono e si cementano, formando rocce sedimentarie. Questo processo è detto diagenesi.\n\nSe le rocce sedimentarie (o magmatiche) vengono seppellite a grandi profondità, sono sottoposte a temperature e pressioni elevatissime. Questo non le fa fondere completamente, ma ne trasforma la struttura minerale e la tessitura, generando rocce metamorfiche. Il marmo deriva dal calcare, la quarzite dall'arenaria, lo scisto dalle argille.\n\nSe le rocce metamorfiche vengono portate a profondità ancora maggiori, dove le temperature sono abbastanza alte da fonderle, si trasformano nuovamente in magma, chiudendo il ciclo.\n\nI tempi del ciclo delle rocce sono enormi: milioni o addirittura miliardi di anni. Il ciclo è guidato da due grandi fonti di energia: il calore interno della Terra (che alimenta il vulcanismo, la tettonica e il metamorfismo) e l'energia solare (che alimenta il ciclo dell'acqua e l'erosione superficiale).\n\nComprendere il ciclo delle rocce è fondamentale per la geologia perché spiega la distribuzione delle risorse minerarie, la formazione delle montagne e dei bacini sedimentari, e la storia geologica del pianeta.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-54",
+      "title": "I vulcani",
+      "difficulty": "media",
+      "summary": "I vulcani sono strutture geologiche attraverso le quali il magma, i gas e i materiali piroclastici fuoriescono dall'interno della Terra verso la superficie. Rappresentano una delle manifestazioni più spettacolari e pericolose dell'attività geologica del nostro pianeta.\n\nUn vulcano tipico è composto da una camera magmatica, situata in profondità nella crosta o nel mantello, dove si accumula il magma. Da qui si dirama uno o più condotti vulcanici che portano alla superficie, terminando nel cratere, l'apertura sommitale da cui avviene l'eruzione. Attorno al cratere si accumula nel tempo il materiale eruttato, formando il cono vulcanico.\n\nLe eruzioni vulcaniche possono essere di tipo diverso in base alla viscosità del magma e al contenuto di gas. Le eruzioni effusive si caratterizzano per la fuoriuscita lenta di lava fluida, come accade alle Hawaii; quelle esplosive, invece, avvengono quando il magma è molto viscoso e ricco di gas, che non riescono a fuoriuscire gradualmente: la pressione si accumula fino a provocare un'esplosione violenta, con proiezione di cenere, lapilli e bombe vulcaniche. Le eruzioni di tipo pliniano (come quella del Vesuvio nel 79 d.C.) sono tra le più distruttive.\n\nI vulcani si trovano prevalentemente lungo i margini delle placche tettoniche: nelle zone di subduzione (come l'arco del Pacifico, noto come Anello di fuoco) e lungo le dorsali oceaniche. Esistono però anche i punti caldi (hot spots), come le Isole Hawaii, dove il magma sale da una zona fissa del mantello indipendentemente dalle placche.\n\nL'attività vulcanica produce conseguenze importanti sull'ambiente: le eruzioni liberano grandi quantità di CO₂ e altri gas, e le nubi di cenere possono abbassare le temperature globali per anni. Al tempo stesso, i vulcani arricchiscono il suolo di minerali rendendolo molto fertile, e rappresentano una risorsa energetica (energia geotermica).\n\nIn Italia i vulcani più noti sono il Vesuvio, l'Etna, Stromboli e le Isole Eolie. Il monitoraggio vulcanico è essenziale per la protezione civile e la previsione delle eruzioni.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-55",
+      "title": "I terremoti e le onde sismiche",
+      "difficulty": "media",
+      "summary": "I terremoti sono vibrazioni del suolo causate dal rilascio improvviso di energia accumulata nella crosta terrestre. Questo accade principalmente lungo le faglie, zone di frattura in cui due blocchi di roccia si muovono l'uno rispetto all'altro. Quando l'attrito impedisce il movimento, l'energia elastica si accumula; quando supera la resistenza delle rocce, si libera bruscamente generando le onde sismiche.\n\nIl punto in cui si origina la rottura è detto ipocentro (o fuoco) e può trovarsi a pochi chilometri di profondità (terremoti superficiali) fino a oltre 700 km (terremoti profondi). Il punto in superficie direttamente sopra l'ipocentro è l'epicentro, dove in genere si avvertono gli effetti più intensi.\n\nLe onde sismiche si propagano in tutte le direzioni a partire dall'ipocentro. Si distinguono in onde interne (che attraversano il corpo terrestre) e onde superficiali. Le onde interne comprendono le onde P (primarie o longitudinali), che si propagano per compressione e possono attraversare solidi, liquidi e gas, e le onde S (secondarie o trasversali), che si propagano perpendicolarmente alla direzione di propagazione e non attraversano i liquidi. Le onde superficiali (onde L e onde R) si propagano lungo la superficie terrestre e sono generalmente quelle che causano i danni maggiori.\n\nL'intensità di un terremoto si misura con due scale diverse. La scala Richter (o scala delle magnitudini) misura l'energia rilasciata all'ipocentro; è una scala logaritmica, quindi ogni unità corrisponde a un aumento di energia di circa 30 volte. La scala Mercalli misura invece gli effetti percepiti in superficie, su una scala da I (impercettibile) a XII (distruzione totale).\n\nLo studio delle onde sismiche non è utile solo per capire i terremoti: analizzando come le onde cambiano velocità e direzione attraversando la Terra, i sismologi hanno potuto ricostruire la struttura interna del pianeta (crosta, mantello, nucleo esterno liquido e nucleo interno solido).\n\nIn Italia, la penisola è ad alto rischio sismico a causa della sua posizione tra la placca africana e quella euroasiatica. Le zone più a rischio sono Appennini, Calabria, Sicilia e Friuli.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-56",
+      "title": "La tettonica delle placche",
+      "difficulty": "difficile",
+      "summary": "La teoria della tettonica delle placche è il modello unificante della geologia moderna: spiega la formazione dei continenti, degli oceani, delle catene montuose, dei vulcani e dei terremoti come conseguenza del movimento di grandi porzioni della litosfera terrestre.\n\nLa litosfera — lo strato rigido formato dalla crosta e dalla parte superiore del mantello — è suddivisa in circa 15 placche principali e numerose placche minori. Queste placche 'galleggiano' sull'astenosfera, uno strato parzialmente fuso e viscoso del mantello superiore. Il motore del movimento è la convezione del mantello: il materiale caldo sale, si sposta orizzontalmente, si raffredda e ridiscende, trascinando con sé le placche sovrastanti. Un ulteriore meccanismo è il slab pull: le porzioni di crosta oceanica che scendono nelle zone di subduzione trascinano il resto della placca.\n\nI margini tra le placche sono di tre tipi. I margini divergenti si trovano dove le placche si allontanano: il magma sale colmando il vuoto e formando nuova crosta oceanica. Le dorsali medio-oceaniche, come la Dorsale Medio-Atlantica, sono l'esempio tipico. I margini convergenti si trovano dove le placche si avvicinano: se una placca oceanica incontra una continentale, quella oceanica (più densa) scende sotto in un processo detto subduzione, formando fosse oceaniche e archi vulcanici. Se due placche continentali si scontrano, nessuna scende e si formano catene montuose come le Alpi o l'Himalaya. I margini trasformi si hanno dove le placche scorrono lateralmente l'una rispetto all'altra, come la faglia di Sant'Andrea in California.\n\nLa teoria è nata dall'idea di deriva dei continenti proposta da Alfred Wegener nel 1912, che aveva notato come i profili dei continenti sembrino combaciare (specialmente Africa e Sudamerica) e come fossili simili si trovino su continenti oggi distanti. Le prove moderne includono la simmetria delle anomalie magnetiche sui fondi oceanici, la distribuzione di vulcani e terremoti lungo i margini di placca, e la misura diretta degli spostamenti tramite GPS.\n\nLe placche si muovono di pochi centimetri all'anno. Nell'arco di milioni di anni questi movimenti hanno completamente ridisegnato la faccia della Terra.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-57",
+      "title": "L'atmosfera terrestre",
+      "difficulty": "media",
+      "summary": "L'atmosfera è lo strato gassoso che avvolge la Terra. È fondamentale per la vita: fornisce ossigeno per la respirazione, anidride carbonica per la fotosintesi, protegge dai raggi ultravioletti e dai meteoriti, e regola la temperatura del pianeta attraverso l'effetto serra naturale.\n\nL'atmosfera è composta per circa il 78% da azoto (N₂), il 21% da ossigeno (O₂), l'1% da argo (Ar) e piccole quantità di altri gas tra cui anidride carbonica (CO₂), vapore acqueo, metano e ozono. Questi gas in traccia, pur essendo presenti in minima quantità, hanno un ruolo fondamentale nell'equilibrio climatico.\n\nL'atmosfera è suddivisa in strati con caratteristiche diverse. La troposfera è lo strato più basso (0-12 km circa), dove avvengono quasi tutti i fenomeni meteorologici. La temperatura diminuisce con l'altitudine. Sopra si trova la stratosfera (12-50 km), dove la temperatura aumenta grazie all'assorbimento dei raggi UV da parte dell'ozono. Lo strato di ozono (ozonosfera) si trova tra 15 e 35 km di altezza e protegge la vita terrestre dalle radiazioni ultraviolette dannose. La mesosfera (50-80 km) è la zona più fredda dell'atmosfera, dove bruciano la maggior parte dei meteoriti. La termosfera (80-500 km) presenta temperature altissime a causa dell'assorbimento delle radiazioni solari ad alta energia; qui si trova l'ionosfera, importante per la propagazione delle onde radio. Oltre si trova l'esosfera, che si confonde gradualmente con lo spazio.\n\nL'effetto serra è un processo naturale: alcuni gas atmosferici (CO₂, vapore acqueo, metano) trattengono parte del calore irradiato dalla superficie terrestre verso lo spazio, mantenendo la temperatura media della Terra intorno ai 15°C invece dei -18°C che ci sarebbero senza atmosfera. Il problema attuale è l'intensificazione di questo effetto a causa delle emissioni umane di gas serra.\n\nL'atmosfera interagisce costantemente con gli oceani, la superficie terrestre e la biosfera, regolando il clima, il ciclo dell'acqua e la distribuzione del calore sul pianeta.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-58",
+      "title": "Il tempo meteorologico e il clima",
+      "difficulty": "media",
+      "summary": "Il tempo meteorologico indica le condizioni atmosferiche di un luogo in un determinato momento: temperatura, umidità, pressione, vento, precipitazioni e nuvolosità. Il clima, invece, descrive le condizioni atmosferiche medie di una zona geografica nel lungo periodo (almeno 30 anni). In sintesi: il tempo è ciò che c'è fuori oggi, il clima è ciò che ci aspettiamo mediamente.\n\nI principali elementi del tempo meteorologico sono: la temperatura dell'aria (misurata in gradi Celsius), la pressione atmosferica (misurata in ettopascal con il barometro), l'umidità relativa (percentuale di vapore acqueo nell'aria rispetto al massimo che potrebbe contenere), le precipitazioni (pioggia, neve, grandine) e il vento (movimento orizzontale dell'aria da zone ad alta pressione verso zone a bassa pressione).\n\nLe masse d'aria sono enormi volumi d'aria con caratteristiche uniformi di temperatura e umidità. Quando masse d'aria diverse si incontrano si formano i fronti: il fronte caldo porta precipitazioni diffuse e graduali, il fronte freddo porta temporali e precipitazioni intense di breve durata. Le perturbazioni atmosferiche sono zone di bassa pressione (cicloni extratropicali) attorno alle quali l'aria ruota in senso antiorario (nell'emisfero nord).\n\nI climi della Terra si classificano in base a temperatura e precipitazioni. Si distinguono il clima equatoriale (caldo e umido tutto l'anno), il clima tropicale (stagione secca e stagione delle piogge), il clima desertico (scarsissime precipitazioni), il clima mediterraneo (estati secche e calde, inverni miti e piovosi), il clima temperato oceanico e continentale, il clima subartico e il clima polare.\n\nI fattori che determinano il clima di una zona sono: la latitudine (inclinazione dei raggi solari), l'altitudine, la distanza dal mare, le correnti oceaniche, i venti dominanti e la presenza di catene montuose.\n\nOggi il cambiamento climatico causato dalle emissioni di gas serra sta alterando i pattern climatici globali, aumentando la frequenza degli eventi estremi come ondate di calore, siccità, alluvioni e uragani.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-59",
+      "title": "L'idrosfera: oceani e acque dolci",
+      "difficulty": "media",
+      "summary": "L'idrosfera è l'insieme di tutte le acque presenti sulla Terra, sia liquide che solide che gassose. Copre circa il 71% della superficie terrestre e svolge un ruolo essenziale per la vita, il clima e i processi geologici.\n\nCirca il 97% dell'acqua terrestre è salata e si trova negli oceani e nei mari. Gli oceani principali sono il Pacifico (il più grande, copre un terzo della superficie terrestre), l'Atlantico, l'Indiano, l'Artico e l'Antartico. L'acqua degli oceani ha una salinità media di circa 35 grammi di sali per litro, dovuta principalmente a cloruro di sodio. Gli oceani regolano il clima del pianeta assorbendo calore e CO₂, e sono alla base del ciclo dell'acqua.\n\nSolo il 3% dell'acqua terrestre è dolce. Di questa, circa il 69% è intrappolata nei ghiacciai e nelle calotte polari (Groenlandia e Antartide), il 30% è acqua sotterranea (falde acquifere) e meno dell'1% si trova in fiumi, laghi, stagni e vapore acqueo atmosferico — eppure questa piccola percentuale è quella più accessibile e vitale per gli ecosistemi terrestri.\n\nI fiumi sono corsi d'acqua che scorrono verso il mare, un lago o un altro fiume. Il loro insieme, con affluenti e rami secondari, forma un bacino idrografico. I laghi sono accumuli d'acqua in una depressione del suolo e possono avere origine glaciale, vulcanica, tettonica o artificiale. Le acque sotterranee si trovano nelle falde freatiche (superficiali) e nelle falde artesiane (profonde, in pressione).\n\nIl ciclo idrologico descrive il continuo movimento dell'acqua tra oceani, atmosfera e superficie terrestre: l'evaporazione porta l'acqua in atmosfera sotto forma di vapore, che condensa in nubi e poi precipita come pioggia o neve. L'acqua può poi scorrere in superficie (run-off), infiltrarsi nel suolo o evapotraspirarsi attraverso le piante.\n\nLe risorse idriche sono fondamentali per l'agricoltura, l'industria e il consumo umano. La scarsità d'acqua dolce è uno dei grandi problemi ambientali del XXI secolo, aggravato dall'inquinamento, dal consumo eccessivo e dai cambiamenti climatici.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-60",
+      "title": "L'inquinamento ambientale",
+      "difficulty": "media",
+      "summary": "L'inquinamento ambientale è l'introduzione nell'ambiente di sostanze o forme di energia (fisiche, chimiche o biologiche) che alterano l'equilibrio naturale e danneggiano gli esseri viventi, gli ecosistemi e la salute umana. È uno dei problemi più gravi della nostra epoca e colpisce aria, acqua e suolo.\n\nL'inquinamento atmosferico è causato principalmente dalla combustione di combustibili fossili (carbone, petrolio, gas naturale) nei trasporti, nell'industria e nel riscaldamento. I principali inquinanti sono il biossido di zolfo (SO₂), gli ossidi di azoto (NOₓ), il monossido di carbonio (CO), le polveri sottili (PM10 e PM2.5) e i composti organici volatili (COV). Questi sostanze causano smog, piogge acide e malattie respiratorie. A scala globale, le emissioni di CO₂ e metano potenziano l'effetto serra e il cambiamento climatico. Il buco nell'ozono, causato dai clorofluorocarburi (CFC), riduce la protezione dai raggi UV.\n\nL'inquinamento idrico riguarda fiumi, laghi, mari e falde acquifere. Le fonti principali sono gli scarichi industriali (metalli pesanti, solventi), gli scarichi agricoli (fertilizzanti e pesticidi che causano eutrofizzazione), le acque reflue urbane non depurate e le fuoriuscite di petrolio. La plastica è diventata uno dei maggiori inquinanti marini: milioni di tonnellate finiscono ogni anno negli oceani, danneggiando la fauna marina e formando enormi isole di rifiuti galleggianti.\n\nL'inquinamento del suolo è causato da discariche abusive, pesticidi, metalli pesanti, idrocarburi e rifiuti industriali. Riduce la fertilità del terreno, contamina le falde acquifere e può entrare nella catena alimentare.\n\nAltri tipi di inquinamento includono quello acustico (rumore eccessivo), quello luminoso (eccesso di luce artificiale notturna che disturba gli ecosistemi) e quello termico (scarico di acque calde negli ecosistemi acquatici).\n\nLe soluzioni all'inquinamento ambientale comprendono la transizione verso energie rinnovabili, la depurazione delle acque, il riciclo dei rifiuti, la riduzione dell'uso di plastiche monouso e la regolamentazione delle emissioni industriali attraverso normative nazionali e internazionali come gli Accordi di Parigi.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-61",
+      "title": "Il cambiamento climatico e l'effetto serra",
+      "difficulty": "media",
+      "summary": "Il cambiamento climatico è una delle sfide più urgenti del nostro tempo. Per capirlo, è necessario partire dall'effetto serra, un fenomeno naturale indispensabile per la vita sulla Terra. L'atmosfera contiene gas come vapore acqueo, anidride carbonica (CO₂), metano (CH₄) e protossido di azoto (N₂O), che trattengono parte del calore solare irradiato dalla superficie terrestre. Senza questo meccanismo, la temperatura media del pianeta sarebbe di circa -18°C invece degli attuali +15°C.\n\nIl problema nasce quando la concentrazione di questi gas aumenta in modo anomalo a causa delle attività umane. La combustione di combustibili fossili (carbone, petrolio e gas naturale), la deforestazione, l'agricoltura intensiva e i processi industriali immettono quantità enormi di CO₂ e altri gas serra nell'atmosfera. Dall'inizio della Rivoluzione Industriale, la concentrazione di CO₂ è aumentata di oltre il 40%, passando da circa 280 ppm a più di 420 ppm.\n\nL'aumento della temperatura globale — già di circa 1,1°C rispetto ai livelli preindustriali — provoca una serie di conseguenze a cascata. Lo scioglimento dei ghiacciai e delle calotte polari fa innalzare il livello dei mari, mettendo a rischio le aree costiere. Le ondate di calore diventano più frequenti e intense, mentre le precipitazioni si fanno più irregolari, causando sia siccità prolungate sia alluvioni devastanti. Anche la biodiversità ne risente: molte specie non riescono ad adattarsi ai rapidi cambiamenti delle condizioni ambientali.\n\nL'Accordo di Parigi del 2015 ha fissato l'obiettivo di limitare il riscaldamento globale a 1,5–2°C entro la fine del secolo. Per raggiungere questo traguardo è necessario ridurre drasticamente le emissioni di gas serra, passare a fonti di energia rinnovabile, aumentare l'efficienza energetica e proteggere le foreste. Ogni singola azione conta: dalla scelta dei mezzi di trasporto all'alimentazione, dal consumo energetico domestico alle politiche industriali.\n\nIl cambiamento climatico non è un problema del futuro: è in corso adesso, e le sue conseguenze si stanno già manifestando in ogni angolo del pianeta. Comprenderne le cause e le soluzioni è il primo passo per agire in modo responsabile.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-62",
+      "title": "Le energie rinnovabili",
+      "difficulty": "media",
+      "summary": "Le energie rinnovabili sono fonti di energia che si rigenerano naturalmente in tempi brevi e non si esauriscono con l'uso. A differenza dei combustibili fossili — carbone, petrolio e gas naturale — che impiegano milioni di anni a formarsi e rilasciano CO₂ bruciando, le rinnovabili producono poca o nessuna emissione durante il funzionamento.\n\nLa principale fonte rinnovabile è l'energia solare. I pannelli fotovoltaici convertono la luce del Sole direttamente in elettricità sfruttando l'effetto fotoelettrico, mentre i pannelli termici la usano per riscaldare acqua. L'energia eolica sfrutta il vento per far girare turbine collegate a generatori. Le installazioni possono essere onshore (a terra) o offshore (in mare aperto), dove i venti sono più costanti e intensi.\n\nL'energia idroelettrica è la fonte rinnovabile più sfruttata al mondo: l'acqua che scorre da un dislivello muove turbine che producono elettricità. Richiede però grandi dighe che possono alterare gli ecosistemi fluviali. L'energia geotermica utilizza il calore interno della Terra, particolarmente abbondante in zone vulcaniche come l'Islanda o alcune aree italiane come la Toscana. L'energia delle maree e delle onde oceaniche è ancora in fase di sviluppo ma promette grandi potenzialità per le nazioni costiere.\n\nLa biomassa — legno, scarti agricoli, rifiuti organici — può essere bruciata o trasformata in biogas per produrre calore ed elettricità. Sebbene liberi CO₂, questa viene riassorbita dalle piante in crescita, rendendola quasi a bilancio neutro se gestita in modo sostenibile.\n\nUno dei principali ostacoli alle rinnovabili è l'intermittenza: il sole non splende sempre, il vento non soffia continuamente. Per questo motivo i sistemi di accumulo energetico, come le batterie al litio e l'idrogeno verde, rivestono un ruolo sempre più importante. Le reti intelligenti (smart grid) ottimizzano la distribuzione dell'energia prodotta da fonti diverse.\n\nNegli ultimi vent'anni i costi delle rinnovabili sono crollati: il fotovoltaico è oggi una delle fonti più economiche in assoluto. La transizione energetica è già in corso e rappresenta non solo una necessità ambientale, ma anche una grande opportunità economica e occupazionale.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-63",
+      "title": "Il Sistema Solare",
+      "difficulty": "facile",
+      "summary": "Il Sistema Solare è l'insieme formato dal Sole e da tutti i corpi celesti che orbitano attorno ad esso: pianeti, lune, asteroidi, comete e altri oggetti minori. Si è formato circa 4,6 miliardi di anni fa dalla condensazione di una nube di gas e polveri interstellari.\n\nAl centro si trova il Sole, una stella di dimensioni medie che contiene il 99,86% della massa dell'intero Sistema Solare. La sua energia proviene dalle reazioni di fusione nucleare nel nucleo, dove l'idrogeno si trasforma in elio liberando enormi quantità di luce e calore.\n\nI pianeti si dividono in due grandi gruppi. I pianeti rocciosi o terrestri sono più piccoli, solidi e vicini al Sole: Mercurio, Venere, Terra e Marte. Mercurio è il più piccolo e il più vicino al Sole, con temperature estreme. Venere è il pianeta più caldo a causa del suo spesso atmosfera di CO₂. La Terra è l'unico corpo celeste di cui siamo certi ospiti la vita. Marte, il pianeta rosso, ha la superficie arida e deserta e presenta la montagna più alta del Sistema Solare, il Monte Olimpo.\n\nI pianeti gassosi o giganti sono molto più grandi e composti principalmente da gas: Giove, Saturno, Urano e Nettuno. Giove è il più grande pianeta e presenta la famosa Grande Macchia Rossa, un anticiclone gigante. Saturno è noto per il suo spettacolare sistema di anelli di ghiaccio e roccia. Urano e Nettuno sono i pianeti più lontani e freddi, classificati anche come giganti di ghiaccio.\n\nOltre ai pianeti, il Sistema Solare ospita la fascia degli asteroidi tra Marte e Giove, la fascia di Kuiper oltre Nettuno (dove si trovano corpi come Plutone, declassato a pianeta nano nel 2006) e la nube di Oort, un guscio sferico lontanissimo da cui provengono molte comete.\n\nLe comete sono corpi ghiacciati che, avvicinandosi al Sole, sviluppano una lunga chioma luminosa. Gli asteroidi sono frammenti rocciosi residui dalla formazione del Sistema Solare. Studiare questi oggetti ci aiuta a capire la storia del nostro vicinato cosmico e, in alcuni casi, anche l'origine della vita sulla Terra.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-64",
+      "title": "La Luna e le maree",
+      "difficulty": "media",
+      "summary": "La Luna è l'unico satellite naturale della Terra e il corpo celeste a noi più vicino, a una distanza media di circa 384.400 km. Si è formata circa 4,5 miliardi di anni fa, probabilmente in seguito all'impatto tra la Terra primordiale e un corpo grande come Marte, chiamato Theia. I detriti proiettati nello spazio da questa collisione si aggregarono dando origine alla Luna.\n\nLa Luna non emette luce propria: riflette la luce solare. Le diverse fasi lunari — luna nuova, primo quarto, luna piena, ultimo quarto — dipendono dalla posizione relativa tra Sole, Terra e Luna e dalla porzione illuminata che vediamo dalla Terra. Il ciclo lunare completo dura circa 29,5 giorni. La Luna ha un periodo di rotazione uguale al periodo di rivoluzione attorno alla Terra (circa 27,3 giorni), per questo mostriamo sempre la stessa faccia verso di noi: questo fenomeno si chiama rotazione sincrona.\n\nLa superficie lunare è ricoperta di crateri da impatto, vulcani estinti, pianure laviche (i \"mari\" lunari) e montagne. L'assenza di atmosfera significa che non ci sono erosione eolica né ciclo dell'acqua: le tracce lasciate dagli astronauti dell'Apollo resteranno intatte per milioni di anni.\n\nUno degli effetti più importanti della Luna sulla Terra sono le maree. La forza gravitazionale lunare attira le masse d'acqua degli oceani verso di sé, creando un rigonfiamento sul lato della Terra più vicino alla Luna e, per effetto inerziale, un secondo rigonfiamento sul lato opposto. La Terra ruota sotto questi due rigonfiamenti, causando l'alternanza di alta e bassa marea — generalmente due cicli di maree ogni 24 ore. Anche il Sole esercita una forza di marea, più debole ma significativa: quando Sole, Terra e Luna sono allineati (luna nuova e piena) si producono le maree sizigie, le più ampie; quando formano un angolo retto si producono le maree di quadratura, le più deboli.\n\nLe maree hanno un ruolo ecologico fondamentale per gli ecosistemi costieri e influenzano i cicli di vita di molti organismi marini. Nel corso del tempo, l'interazione mareale sta rallentando lentamente la rotazione terrestre e allontanando la Luna dalla Terra di circa 3,8 cm all'anno.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-65",
+      "title": "Le stelle: nascita, vita e morte",
+      "difficulty": "difficile",
+      "summary": "Le stelle sono sfere di plasma tenute insieme dalla forza gravitazionale, al cui interno avvengono reazioni di fusione nucleare che producono luce e calore. La loro vita si svolge in fasi ben precise, determinate principalmente dalla loro massa iniziale.\n\nTutto inizia in una nebulosa, una nube di gas (principalmente idrogeno ed elio) e polveri interstellari. La forza di gravità fa collassare la nube su se stessa: la materia si comprime e si riscalda, formando una protostella. Quando la temperatura al centro raggiunge circa 10 milioni di gradi Celsius, si innescano le reazioni di fusione nucleare e la stella entra nella sequenza principale — la fase più lunga e stabile della sua vita.\n\nNella sequenza principale, le stelle bruciano idrogeno nel nucleo trasformandolo in elio. Il Sole si trova in questa fase da circa 4,6 miliardi di anni e vi rimarrà per altri 5 miliardi. Le stelle più massicce bruciano il combustibile molto più rapidamente e vivono milioni di anni invece di miliardi.\n\nQuando l'idrogeno nel nucleo si esaurisce, la stella si gonfia diventando una gigante rossa (o supergigante rossa per le stelle più massicce). Per una stella come il Sole, la fase di gigante rossa durerà circa 1 miliardo di anni. Poi gli strati esterni vengono espulsi formando una nebulosa planetaria, mentre il nucleo residuo collassa in una nana bianca — un oggetto denso e caldo che si raffredderà lentamente nel tempo diventando una nana nera.\n\nPer stelle con massa superiore a circa 8 volte quella del Sole, la fine è molto più spettacolare. Dopo la fase di supergigante rossa, il nucleo collassa in modo esplosivo nel giro di frazioni di secondo, mentre gli strati esterni vengono scagliati nello spazio in un'enorme esplosione chiamata supernova. Ciò che rimane del nucleo può diventare una stella di neutroni — un oggetto incredibilmente denso con la massa del Sole compresso in una sfera di circa 20 km — oppure, per le stelle più massicce, un buco nero, un corpo con una gravità così intensa da non lasciar sfuggire nemmeno la luce.\n\nLe supernove sono fondamentali per l'universo perché disperdono nello spazio elementi pesanti come ferro, nichel e uranio, sintetizzati nelle stelle. Siamo letteralmente fatti di polvere di stelle.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-66",
+      "title": "Le galassie e la struttura dell'universo",
+      "difficulty": "difficile",
+      "summary": "Una galassia è un sistema legato gravitazionalmente che contiene stelle, gas, polveri, materia oscura e oggetti celesti di vario tipo. Le galassie sono gli elementi costitutivi fondamentali dell'universo visibile, e si stima che ne esistano almeno 2 trilioni nell'universo osservabile.\n\nLa Via Lattea è la nostra galassia: una galassia a spirale barrata con un diametro di circa 100.000 anni luce e contenente tra i 100 e i 400 miliardi di stelle. Il Sistema Solare si trova in un braccio spirale periferico, a circa 26.000 anni luce dal centro galattico. Al centro della Via Lattea si trova un buco nero supermassiccio chiamato Sagittario A*, con una massa di circa 4 milioni di volte quella del Sole.\n\nLe galassie si classificano in base alla loro forma: spirali (come la Via Lattea e Andromeda), ellittiche (da quasi sferiche a molto allungate) e irregolari (senza una forma definita, spesso il risultato di collisioni galattiche). Le galassie ellittiche giganti sono le più grandi dell'universo e si trovano spesso al centro degli ammassi galattici.\n\nLe galassie non sono distribuite uniformemente nell'universo: si raggruppano in ammmassi e superammassi. La Via Lattea appartiene al Gruppo Locale, un piccolo ammasso di circa 50 galassie dominato dalla Via Lattea stessa e dalla Galassia di Andromeda, la più grande del gruppo. Il Gruppo Locale fa parte del Superammasso della Vergine, un insieme enorme di migliaia di galassie.\n\nA scale ancora più grandi, le galassie si dispongono in filamenti e muri che circondano vasti vuoti quasi privi di materia. Questa struttura tridimensionale viene spesso paragonata a una spugna cosmica o a una ragnatela gigante e prende il nome di struttura a grande scala dell'universo. La formazione di questa struttura è guidata dalla materia oscura, una forma di materia che non emette né assorbe luce ma costituisce circa il 27% della massa-energia totale dell'universo.\n\nStudio delle galassie ci rivela la storia dell'universo: le galassie lontane che osserviamo con i telescopi ci mostrano come erano miliardi di anni fa, permettendoci di ricostruire l'evoluzione cosmica dalla formazione delle prime stelle fino ad oggi.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-67",
+      "title": "Il Big Bang e l'origine dell'universo",
+      "difficulty": "difficile",
+      "summary": "La teoria del Big Bang è il modello cosmologico più accreditato per spiegare l'origine e l'evoluzione dell'universo. Secondo questa teoria, l'universo ha avuto origine circa 13,8 miliardi di anni fa da uno stato di densità e temperatura estremamente elevate — non da un'esplosione in un punto dello spazio, ma dall'espansione dello spazio stesso.\n\nNegli istanti immediatamente successivi al Big Bang — nel cosiddetto periodo di Planck, entro 10⁻⁴³ secondi — le condizioni erano così estreme che le leggi della fisica come le conosciamo non sono applicabili. In seguito, l'universo si espanse e si raffreddò rapidamente: nel primo secondo si formarono i quark, che si aggregarono in protoni e neutroni. Entro i primi tre minuti, la fusione nucleare primordiale creò nuclei leggeri di idrogeno, elio e tracce di litio — una composizione chimica primordiale che ancora oggi caratterizza l'universo.\n\nPer i successivi 380.000 anni l'universo rimase una densa nebbia di plasma opaca. Quando la temperatura scese a circa 3.000 K, gli elettroni si legarono ai nuclei formando atomi neutri, e l'universo divenne trasparente. I fotoni liberati in quel momento viaggiano ancora oggi e costituiscono la Radiazione Cosmica di Fondo (CMB, Cosmic Microwave Background), una delle prove più forti a favore del Big Bang, scoperta accidentalmente nel 1965.\n\nAltre prove del Big Bang includono l'espansione dell'universo — scoperta da Edwin Hubble nel 1929 osservando che le galassie si allontanano da noi e tra loro — e l'abbondanza cosmica di idrogeno ed elio, che corrisponde esattamente alle previsioni della nucleosintesi primordiale.\n\nL'universo continuò ad espandersi e raffreddarsi: circa 200 milioni di anni dopo il Big Bang si formarono le prime stelle e galassie. Miliardi di anni dopo nacque il Sistema Solare. L'espansione dell'universo oggi non solo continua, ma accelera, spinta dall'energia oscura, una forma di energia ancora misteriosa che costituisce circa il 68% del contenuto energetico dell'universo.\n\nDomande fondamentali rimangono aperte: cosa esisteva prima del Big Bang? Cosa ha scatenato l'espansione iniziale? L'universo continuerà ad espandersi per sempre? La cosmologia moderna affronta queste domande ai confini della conoscenza scientifica.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-68",
+      "title": "L'esplorazione spaziale",
+      "difficulty": "facile",
+      "summary": "L'esplorazione spaziale è il tentativo dell'umanità di conoscere e raggiungere lo spazio oltre l'atmosfera terrestre. Iniziata formalmente nella seconda metà del Novecento, ha trasformato la nostra comprensione dell'universo e ha portato a innumerevoli progressi tecnologici.\n\nIl punto di partenza simbolico è il 4 ottobre 1957, quando l'Unione Sovietica lanciò lo Sputnik 1, il primo satellite artificiale della storia. Pochi mesi dopo, nel 1961, il cosmonaut Yuri Gagarin divenne il primo essere umano a viaggiare nello spazio, compiendo un'orbita completa attorno alla Terra a bordo della Vostok 1. Questi eventi diedero il via alla corsa allo spazio tra USA e URSS.\n\nIl momento più iconico dell'esplorazione spaziale è l'allunaggio del 20 luglio 1969: Neil Armstrong e Buzz Aldrin, della missione Apollo 11, posarono piede sulla Luna per la prima volta nella storia. Tra il 1969 e il 1972, dodici astronauti americani camminarono sulla superficie lunare.\n\nOltre alle missioni con equipaggio, le sonde spaziali hanno esplorato tutti i pianeti del Sistema Solare. Le sonde Voyager 1 e 2, lanciate nel 1977, hanno sorvolato Giove, Saturno, Urano e Nettuno e oggi si trovano nello spazio interstellare, a miliardi di chilometri dalla Terra. La sonda New Horizons ha raggiunto Plutone nel 2015, inviando le prime immagini dettagliate di questo mondo remoto. I rover Curiosity e Perseverance esplorano la superficie di Marte alla ricerca di tracce di vita passata.\n\nLa Stazione Spaziale Internazionale (ISS), costruita in orbita tra il 1998 e il 2011, è un laboratorio scientifico in cui astronauti di diverse nazioni vivono e lavorano ininterrottamente dal novembre 2000. La ISS è un simbolo di cooperazione internazionale e ha prodotto migliaia di esperimenti scientifici.\n\nOggi l'esplorazione spaziale è entrata in una nuova era con la partecipazione di aziende private come SpaceX, che ha sviluppato razzi riutilizzabili riducendo drasticamente i costi di accesso allo spazio. Progetti ambiziosi includono il ritorno degli esseri umani sulla Luna con il programma Artemis e l'eventuale invio di astronauti su Marte nei prossimi decenni.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-69",
+      "title": "La biotecnologia e l'ingegneria genetica",
+      "difficulty": "difficile",
+      "summary": "La biotecnologia è l'insieme delle tecnologie che utilizzano sistemi biologici, organismi viventi o loro derivati per sviluppare prodotti e processi utili all'umanità. Sebbene la fermentazione usata per produrre pane, vino e birra sia una forma antichissima di biotecnologia, la biotecnologia moderna si è sviluppata a partire dalla seconda metà del Novecento con la scoperta della struttura del DNA.\n\nL'ingegneria genetica è la branca della biotecnologia che si occupa di modificare direttamente il patrimonio genetico degli organismi. La tecnica fondamentale è il DNA ricombinante: si isola un gene di interesse da un organismo, lo si taglia con enzimi di restrizione (che funzionano come forbici molecolari) e lo si inserisce nel DNA di un altro organismo — spesso un batterio — che diventa così in grado di produrre la proteina codificata da quel gene. Questa tecnica ha permesso, ad esempio, di far produrre insulina umana a batteri, eliminando la necessità di estrarla dai pancreas di animali.\n\nGli organismi geneticamente modificati (OGM) sono stati ingegnerizzati per acquisire caratteristiche nuove: piante resistenti ai parassiti o alla siccità, animali da laboratorio con malattie umane per la ricerca biomedica, batteri capaci di degradare inquinanti. I OGM sono oggetto di intenso dibattito scientifico, etico e politico.\n\nLa rivoluzione più recente è rappresentata dalla tecnica CRISPR-Cas9, sviluppata intorno al 2012. Funziona come un sistema di editing del genoma di precisione: una molecola guida (RNA) porta l'enzima Cas9 esattamente nel punto del DNA da modificare, dove effettua il taglio. La cellula poi ripara il taglio, permettendo di eliminare, correggere o inserire sequenze genetiche con una precisione senza precedenti, costi ridotti e semplicità di utilizzo. CRISPR sta aprendo possibilità straordinarie in medicina — con terapie per malattie genetiche come l'anemia falciforme — in agricoltura e nella lotta alle malattie infettive.\n\nLa biotecnologia ha anche trasformato la diagnosi medica: i test PCR (come quelli usati durante la pandemia di COVID-19) amplificano frammenti di DNA o RNA per rilevare patogeni con estrema sensibilità. Le terapie geniche cercano di correggere malattie ereditarie agendo direttamente sul DNA delle cellule del paziente.\n\nQueste potenti tecnologie pongono questioni etiche profonde riguardo alla modifica del genoma umano, alla privacy genetica e alla giustizia nell'accesso alle cure.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    },
+    {
+      "id": "sci-70",
+      "title": "L'origine della vita sulla Terra",
+      "difficulty": "difficile",
+      "summary": "Come è nata la vita sulla Terra? Questa è una delle domande più profonde e affascinanti della scienza. La Terra si è formata circa 4,5 miliardi di anni fa, e le prime tracce di vita risalgono a circa 3,5–3,8 miliardi di anni fa — batteri primitivi fossilizzati in rocce australiane. Ma come si è passati dalla chimica inorganica alle prime cellule viventi?\n\nIl punto di partenza è la teoria dell'abiogenesi, secondo cui la vita si è originata da composti chimici non biologici. Nel 1953, Stanley Miller e Harold Urey dimostrarono sperimentalmente che aminoacidi — i mattoni delle proteine — possono formarsi spontaneamente quando si fa passare una scarica elettrica (simile ai fulmini) attraverso una miscela di gas ritenuti presenti nell'atmosfera primitiva: metano, ammoniaca, idrogeno e vapore acqueo. Questo esperimento mostrò che la chimica organica complessa può emergere spontaneamente.\n\nUna delle ipotesi più accreditate è quella delle sorgenti idrotermali sottomarine: crateri nel fondo dell'oceano dove acqua surriscaldata ricca di minerali fuoriesce dal sottosuolo. Questi ambienti forniscono energia chimica, calore e superfici minerali che potrebbero aver catalizzato le prime reazioni chimiche complesse, portando alla formazione di molecole organiche sempre più elaborate.\n\nUn passaggio cruciale è stata l'origine degli acidi nucleici: DNA e RNA, le molecole che codificano e trasmettono l'informazione genetica. L'RNA world hypothesis propone che l'RNA — capace sia di portare informazione genetica sia di catalizzare reazioni chimiche — sia apparso prima del DNA. Le prime molecole di RNA autoreplicanti potrebbero essere state le prime forme di vita.\n\nIl passo successivo è stato la formazione delle prime cellule: membrane lipidiche che separavano l'interno dall'esterno, creando un ambiente chimico controllato. Le cellule più primitive (procarioti, prive di nucleo) come i batteri e gli archei sono le forme di vita più antiche e ancora oggi abbondantissime.\n\nCirca 2 miliardi di anni fa apparvero le cellule eucariotiche, dotate di nucleo e organelli. La teoria endosimbiotica, proposta da Lynn Margulis, spiega l'origine dei mitocondri e dei cloroplasti come antichi batteri inglobati da cellule più grandi, avviando una simbiosi evolutiva di enorme successo.\n\nL'origine della vita è ancora un campo di ricerca attivo: ogni anno nuove scoperte aggiungono tasselli a questo affascinante puzzle che racconta come la materia inanimata abbia dato origine alla straordinaria varietà della biosfera.",
+      "quiz": {
+        "multipleChoice": [],
+        "trueFalse": []
+      }
+    }
+  ]
+}

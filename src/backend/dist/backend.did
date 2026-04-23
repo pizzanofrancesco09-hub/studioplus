@@ -1,0 +1,69 @@
+type UserProfile = 
+ record {
+   name: text;
+   nickname: text;
+   photoId: text;
+   surname: text;
+ };
+type Topic = 
+ record {
+   difficulty: Difficulty;
+   id: text;
+   title: text;
+ };
+type Subject = 
+ record {
+   name: text;
+   topics: vec Topic;
+ };
+type Difficulty = 
+ variant {
+   difficile;
+   facile;
+   media;
+ };
+service : {
+  filterTopicsByDifficulty: (subjectName: text, difficulty: Difficulty) ->
+   (vec Topic) query;
+  /// Returns all registered content URLs as (subjectName, url) pairs.
+  getAllContentUrls: () -> (vec record {
+                                  text;
+                                  text;
+                                }) query;
+  getAllSubjects: () -> (vec Subject) query;
+  getBestScore: (subjectName: text, topicId: text) ->
+   (opt record {
+          bestTime: nat;
+          percentage: nat;
+          score: nat;
+          total: nat;
+        }) query;
+  getSubject: (subjectName: text) -> (Subject) query;
+  /// Returns the object storage URL for the full content JSON of a subject.
+  /// The frontend calls this and then fetches the JSON directly from the URL.
+  getSubjectContentUrl: (subjectName: text) -> (opt text) query;
+  getSubjectNames: () -> (vec text) query;
+  getTopic: (subjectName: text, topicId: text) -> (Topic) query;
+  getTopics: (subjectName: text) -> (vec Topic) query;
+  getTopicsBySubject: (subjectName: text) -> (vec Topic) query;
+  getUserProfile: (userId: text) -> (UserProfile) query;
+  getUserProgress: (userId: text) -> (vec record {
+                                            text;
+                                            nat;
+                                          }) query;
+  getUserStats: (userId: text) ->
+   (record {
+      quizzesDone: nat;
+      topicsRead: nat;
+    }) query;
+  hasReadTopic: (userId: text, subjectName: text, topicId: text) ->
+   (bool) query;
+  markTopic: (userId: text, subjectName: text, topicId: text) -> ();
+  saveBestScore: (subjectName: text, topicId: text, score: nat, total: 
+   nat, elapsedSeconds: nat) -> ();
+  /// Register the object storage URL for a subject's content JSON file.
+  setSubjectContentUrl: (subjectName: text, url: text) -> ();
+  unmarkTopic: (userId: text, subjectName: text, topicId: text) -> ();
+  updateUserProfile: (userId: text, name: text, surname: text, nickname:
+   text, photoId: text) -> ();
+}

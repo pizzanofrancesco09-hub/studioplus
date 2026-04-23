@@ -1,0 +1,903 @@
+const fs = require('fs');
+const path = require('path');
+
+const filePath = path.join(__dirname, 'src/frontend/public/content/scienze.json');
+const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+
+const quizData = {
+  'sci-31': {
+    multipleChoice: [
+      {
+        question: "Quanti livelli di organizzazione esistono nel corpo umano, dal più semplice al più complesso?",
+        options: [
+          "Tre livelli: cellule, organi e sistemi",
+          "Cinque livelli: chimico, cellulare, tissutale, degli organi e dei sistemi",
+          "Due livelli: cellule e organi",
+          "Quattro livelli: atomi, cellule, tessuti e organi"
+        ],
+        correctAnswer: 1,
+        explanation: "Il corpo umano è organizzato su cinque livelli gerarchici: chimico (atomi e molecole), cellulare, tissutale (tessuti), degli organi e dei sistemi/apparati."
+      },
+      {
+        question: "Quante cellule compone approssimativamente il corpo umano?",
+        options: [
+          "Circa 1 miliardo",
+          "Circa 37 miliardi",
+          "Circa 37 trilioni",
+          "Circa 1 trilione"
+        ],
+        correctAnswer: 2,
+        explanation: "Il corpo umano è composto da circa 37 trilioni di cellule, ciascuna con una struttura e una funzione specifiche."
+      },
+      {
+        question: "Quanti tipi principali di tessuto esistono nel corpo umano?",
+        options: [
+          "Due: epiteliale e connettivo",
+          "Tre: epiteliale, muscolare e nervoso",
+          "Quattro: epiteliale, connettivo, muscolare e nervoso",
+          "Cinque: epiteliale, connettivo, muscolare, nervoso e adiposo"
+        ],
+        correctAnswer: 2,
+        explanation: "Nel corpo umano esistono quattro tipi principali di tessuto: epiteliale (riveste le superfici), connettivo (sostiene e collega), muscolare (movimento) e nervoso (trasmette segnali)."
+      },
+      {
+        question: "Quale principio fisiologico descrive la capacità del corpo umano di mantenere condizioni interne stabili?",
+        options: [
+          "Omeostasi",
+          "Metabolismo",
+          "Catabolismo",
+          "Anabolismo"
+        ],
+        correctAnswer: 0,
+        explanation: "L'omeostasi è la capacità dell'organismo di mantenere condizioni interne stabili (temperatura, pH, glicemia, ecc.) nonostante le variazioni dell'ambiente esterno."
+      },
+      {
+        question: "Come si chiama l'insieme di organi che cooperano per svolgere funzioni fisiologiche più ampie?",
+        options: [
+          "Tessuto",
+          "Organo",
+          "Apparato o sistema",
+          "Organismo"
+        ],
+        correctAnswer: 2,
+        explanation: "Gli organi si coordinano nei sistemi o apparati, insiemi di organi che cooperano per svolgere funzioni fisiologiche più ampie (es. sistema cardiovascolare, sistema digestivo)."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "Il livello chimico è il livello più complesso dell'organizzazione del corpo umano.",
+        isTrue: false,
+        explanation: "Il livello chimico (atomi e molecole) è il livello più elementare, non il più complesso. Il livello più complesso è quello dei sistemi/apparati, e al di sopra c'è l'organismo nel suo insieme."
+      },
+      {
+        question: "Il tessuto nervoso ha la funzione di trasmettere segnali elettrici nel corpo.",
+        isTrue: true,
+        explanation: "Il tessuto nervoso è specializzato nella trasmissione di segnali elettrici e costituisce il sistema nervoso centrale e periferico."
+      },
+      {
+        question: "I sistemi del corpo umano lavorano in modo completamente indipendente l'uno dall'altro.",
+        isTrue: false,
+        explanation: "I sistemi del corpo umano non lavorano in modo isolato: sono costantemente in comunicazione e interdipendenti, garantendo il funzionamento coordinato dell'intero organismo."
+      },
+      {
+        question: "Il tessuto connettivo ha la funzione di sostenere e collegare le strutture del corpo.",
+        isTrue: true,
+        explanation: "Il tessuto connettivo sostiene e collega le strutture del corpo. Include tessuto osseo, cartilagineo, adiposo e il sangue stesso."
+      },
+      {
+        question: "Un organo è composto da un solo tipo di tessuto specializzato.",
+        isTrue: false,
+        explanation: "Ogni organo è costituito da più tipi di tessuto che lavorano insieme per svolgere compiti specifici. Ad esempio, il cuore contiene tessuto muscolare, connettivo, epiteliale e nervoso."
+      }
+    ]
+  },
+  'sci-32': {
+    multipleChoice: [
+      {
+        question: "Da quante ossa è composto lo scheletro adulto?",
+        options: [
+          "150 ossa",
+          "180 ossa",
+          "206 ossa",
+          "256 ossa"
+        ],
+        correctAnswer: 2,
+        explanation: "Lo scheletro adulto è composto da 206 ossa, suddivise in ossa lunghe, corte, piatte e irregolari."
+      },
+      {
+        question: "Quali proteine sono coinvolte nella contrazione muscolare attraverso il meccanismo di scorrimento dei filamenti?",
+        options: [
+          "Collagene e elastina",
+          "Actina e miosina",
+          "Cheratina e fibroina",
+          "Emoglobina e mioglobina"
+        ],
+        correctAnswer: 1,
+        explanation: "I muscoli scheletrici si contraggono grazie al meccanismo di scorrimento dei filamenti: le proteine actina e miosina scorrono l'una sull'altra, accorciando la fibra muscolare."
+      },
+      {
+        question: "Come si chiamano le strutture fibrose che collegano i muscoli alle ossa?",
+        options: [
+          "Legamenti",
+          "Cartilagini",
+          "Tendini",
+          "Aponeurosi"
+        ],
+        correctAnswer: 2,
+        explanation: "I tendini sono strutture fibrose resistenti e poco elastiche che collegano i muscoli alle ossa. Quando un muscolo si contrae, tira il tendine che sposta l'osso."
+      },
+      {
+        question: "Quale tipo di muscolo forma il cuore?",
+        options: [
+          "Muscolo striato scheletrico volontario",
+          "Muscolo liscio involontario",
+          "Muscolo cardiaco striato involontario",
+          "Muscolo bianco a contrazione rapida"
+        ],
+        correctAnswer: 2,
+        explanation: "Il cuore è formato da un tipo speciale di muscolo striato, il muscolo cardiaco, che lavora in modo automatico e involontario, a differenza dei muscoli scheletrici che sono controllati volontariamente."
+      },
+      {
+        question: "Qual è la principale funzione del midollo osseo?",
+        options: [
+          "Produrre la vitamina D",
+          "Immagazzinare il calcio",
+          "Produrre le cellule del sangue",
+          "Produrre il liquido sinoviale"
+        ],
+        correctAnswer: 2,
+        explanation: "Il midollo osseo, presente all'interno delle ossa, è responsabile della produzione delle cellule del sangue: globuli rossi, globuli bianchi e piastrine (emopoiesi)."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "I legamenti collegano i muscoli alle ossa.",
+        isTrue: false,
+        explanation: "I legamenti collegano le ossa tra loro nelle articolazioni per garantire stabilità. Sono i tendini, invece, a collegare i muscoli alle ossa."
+      },
+      {
+        question: "I muscoli lisci si trovano nelle pareti degli organi interni come stomaco e intestino.",
+        isTrue: true,
+        explanation: "I muscoli lisci sono a controllo involontario e si trovano nelle pareti degli organi interni, come stomaco, intestino e vasi sanguigni."
+      },
+      {
+        question: "Le ossa sono strutture inerti che non richiedono nutrienti né apporto di sangue.",
+        isTrue: false,
+        explanation: "Le ossa sono tessuti vivi, continuamente rimodellati e attraversati da vasi sanguigni e nervi. Necessitano di nutrienti come il calcio e la vitamina D per mantenersi sane."
+      },
+      {
+        question: "La cartilagine articolare riduce l'attrito tra le ossa nelle articolazioni mobili.",
+        isTrue: true,
+        explanation: "Nelle articolazioni mobili, la cartilagine articolare riveste le superfici ossee a contatto, riducendo l'attrito durante i movimenti e ammortizzando i carichi."
+      },
+      {
+        question: "I muscoli scheletrici rappresentano circa il 40% del peso corporeo.",
+        isTrue: true,
+        explanation: "Il sistema muscolare scheletrico è composto da circa 600 muscoli che rappresentano circa il 40% del peso corporeo totale di un adulto."
+      }
+    ]
+  },
+  'sci-33': {
+    multipleChoice: [
+      {
+        question: "Quale parte del sistema nervoso comprende l'encefalo e il midollo spinale?",
+        options: [
+          "Sistema nervoso periferico (SNP)",
+          "Sistema nervoso autonomo",
+          "Sistema nervoso centrale (SNC)",
+          "Sistema nervoso somatico"
+        ],
+        correctAnswer: 2,
+        explanation: "Il sistema nervoso centrale (SNC) comprende l'encefalo e il midollo spinale, ed è il centro di elaborazione delle informazioni del corpo."
+      },
+      {
+        question: "Come si chiama l'unità funzionale del sistema nervoso?",
+        options: [
+          "Sinapsi",
+          "Neurone",
+          "Astrocita",
+          "Oligodendrocita"
+        ],
+        correctAnswer: 1,
+        explanation: "Il neurone è l'unità funzionale del sistema nervoso: è una cellula specializzata nella trasmissione di segnali elettrici, composta da corpo cellulare, dendriti e assone."
+      },
+      {
+        question: "Quale parte dell'encefalo coordina i movimenti e l'equilibrio?",
+        options: [
+          "Corteccia cerebrale",
+          "Tronco encefalico",
+          "Cervelletto",
+          "Ipotalamo"
+        ],
+        correctAnswer: 2,
+        explanation: "Il cervelletto coordina i movimenti volontari, l'equilibrio e la postura. È fondamentale per la precisione e la fluidità dei movimenti."
+      },
+      {
+        question: "Come si chiamano i messaggeri chimici rilasciati nella sinapsi per trasmettere il segnale nervoso?",
+        options: [
+          "Ormoni",
+          "Enzimi",
+          "Neurotrasmettitori",
+          "Anticorpi"
+        ],
+        correctAnswer: 2,
+        explanation: "I neurotrasmettitori sono messaggeri chimici rilasciati nella sinapsi: quando un impulso nervoso raggiunge il terminale dell'assone, i neurotrasmettitori si legano ai recettori del neurone successivo."
+      },
+      {
+        question: "Quale parte del sistema nervoso autonomo attiva l'organismo in situazioni di stress o pericolo?",
+        options: [
+          "Sistema nervoso parasimpatico",
+          "Sistema nervoso somatico",
+          "Sistema nervoso simpatico",
+          "Sistema nervoso enterico"
+        ],
+        correctAnswer: 2,
+        explanation: "Il sistema nervoso simpatico attiva l'organismo in situazioni di stress o pericolo (risposta 'combatti o fuggi'), aumentando la frequenza cardiaca e la pressione arteriosa."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "Il midollo spinale è responsabile solo della trasmissione di segnali tra cervello e corpo, senza alcuna capacità di elaborazione autonoma.",
+        isTrue: false,
+        explanation: "Il midollo spinale non è solo un canale di comunicazione: è anche responsabile dei riflessi spinali, risposte rapide e automatiche che non richiedono l'intervento del cervello."
+      },
+      {
+        question: "I dendriti di un neurone ricevono segnali da altri neuroni.",
+        isTrue: true,
+        explanation: "I dendriti sono le ramificazioni del neurone che ricevono i segnali da altri neuroni o da recettori sensoriali. L'assone, invece, trasmette il segnale verso le cellule successive."
+      },
+      {
+        question: "Il sistema nervoso parasimpatico favorisce il riposo e la digestione.",
+        isTrue: true,
+        explanation: "Il sistema nervoso parasimpatico favorisce le funzioni di riposo e digestione ('riposa e digerisci'), rallentando la frequenza cardiaca e stimolando la digestione."
+      },
+      {
+        question: "L'encefalo si trova nel midollo spinale.",
+        isTrue: false,
+        explanation: "L'encefalo è contenuto nella scatola cranica (cranio). Il midollo spinale è separato dall'encefalo e si trova nel canale vertebrale della colonna vertebrale."
+      },
+      {
+        question: "La velocità di conduzione degli impulsi nervosi può essere aumentata dalla presenza di una guaina mielinica attorno all'assone.",
+        isTrue: true,
+        explanation: "La guaina mielinica, prodotta dalle cellule di Schwann, isola l'assone e permette la conduzione saltatoria, aumentando enormemente la velocità di trasmissione dell'impulso nervoso."
+      }
+    ]
+  },
+  'sci-34': {
+    multipleChoice: [
+      {
+        question: "Come viene chiamata l'ipofisi per il suo ruolo nel sistema endocrino?",
+        options: [
+          "Ghiandola surrenale",
+          "Ghiandola maestra",
+          "Ghiandola tiroide",
+          "Ghiandola pineale"
+        ],
+        correctAnswer: 1,
+        explanation: "L'ipofisi (o ghiandola pituitaria) è chiamata 'ghiandola maestra' perché regola molte altre ghiandole endocrine attraverso i suoi ormoni."
+      },
+      {
+        question: "Quale ormone viene prodotto dal pancreas per abbassare la glicemia?",
+        options: [
+          "Glucagone",
+          "Cortisolo",
+          "Adrenalina",
+          "Insulina"
+        ],
+        correctAnswer: 3,
+        explanation: "L'insulina è prodotta dal pancreas (cellule beta delle isole di Langerhans) e favorisce l'assorbimento del glucosio nelle cellule, abbassando la glicemia dopo i pasti."
+      },
+      {
+        question: "Attraverso quale meccanismo il sistema endocrino mantiene i livelli ormonali stabili?",
+        options: [
+          "Feedback positivo",
+          "Feedback negativo",
+          "Amplificazione ormonale",
+          "Inibizione enzimatica"
+        ],
+        correctAnswer: 1,
+        explanation: "La regolazione ormonale avviene principalmente attraverso il feedback negativo: quando la concentrazione di un ormone supera un certo livello, viene inibita ulteriore produzione."
+      },
+      {
+        question: "Quale ghiandola endocrina produce gli ormoni tiroidei (T3 e T4) che regolano il metabolismo?",
+        options: [
+          "Ipofisi",
+          "Surrene",
+          "Tiroide",
+          "Timo"
+        ],
+        correctAnswer: 2,
+        explanation: "La tiroide, situata nel collo davanti alla trachea, produce gli ormoni tiroidei T3 (triiodotironina) e T4 (tiroxina) che regolano il metabolismo basale di tutto l'organismo."
+      },
+      {
+        question: "Quale ghiandola produce l'adrenalina in risposta allo stress?",
+        options: [
+          "Ipofisi",
+          "Tiroide",
+          "Pancreas",
+          "Ghiandole surrenali"
+        ],
+        correctAnswer: 3,
+        explanation: "Le ghiandole surrenali (poste sopra i reni) producono adrenalina in risposta allo stress e al pericolo, preparando l'organismo alla risposta 'combatti o fuggi'."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "Gli ormoni agiscono su tutte le cellule del corpo indiscriminatamente.",
+        isTrue: false,
+        explanation: "Gli ormoni agiscono solo sulle cellule dotate di recettori specifici (cellule bersaglio), garantendo una comunicazione selettiva e precisa all'interno dell'organismo."
+      },
+      {
+        question: "Il diabete mellito di tipo 1 è causato da una produzione insufficiente di insulina.",
+        isTrue: true,
+        explanation: "Il diabete mellito di tipo 1 è una malattia autoimmune in cui il sistema immunitario distrugge le cellule beta del pancreas, causando una produzione insufficiente o nulla di insulina."
+      },
+      {
+        question: "L'ipotalamo collega il sistema nervoso al sistema endocrino.",
+        isTrue: true,
+        explanation: "L'ipotalamo svolge un ruolo fondamentale come ponte tra il sistema nervoso e quello endocrino, controllando l'ipofisi attraverso ormoni di rilascio e di inibizione."
+      },
+      {
+        question: "Il glucagone abbassa la glicemia favorendo l'assorbimento del glucosio nelle cellule.",
+        isTrue: false,
+        explanation: "È l'insulina ad abbassare la glicemia. Il glucagone fa l'opposto: quando la glicemia scende, stimola il fegato a liberare glucosio nel sangue, alzando la glicemia."
+      },
+      {
+        question: "Gli ormoni sessuali (estrogeni e testosterone) sono prodotti dalle gonadi.",
+        isTrue: true,
+        explanation: "Le gonadi (ovaie nelle femmine e testicoli nei maschi) producono gli ormoni sessuali: estrogeni e progesterone nelle femmine, testosterone nei maschi."
+      }
+    ]
+  },
+  'sci-35': {
+    multipleChoice: [
+      {
+        question: "Quante camere ha il cuore umano?",
+        options: [
+          "Due camere: atrio e ventricolo",
+          "Tre camere: due atri e un ventricolo",
+          "Quattro camere: due atri e due ventricoli",
+          "Cinque camere incluso il setto"
+        ],
+        correctAnswer: 2,
+        explanation: "Il cuore è diviso in quattro camere: atrio destro e sinistro (in alto) e ventricolo destro e sinistro (in basso), separati dal setto cardiaco."
+      },
+      {
+        question: "Come si chiama il circuito che porta il sangue dai polmoni al cuore e viceversa?",
+        options: [
+          "Circolazione sistemica o grande circolazione",
+          "Circolazione polmonare o piccola circolazione",
+          "Circolazione coronarica",
+          "Circolazione portale"
+        ],
+        correctAnswer: 1,
+        explanation: "La circolazione polmonare (o piccola circolazione) porta il sangue povero di ossigeno dal cuore destro ai polmoni per ossigenarsi, e riporta il sangue ossigenato al cuore sinistro."
+      },
+      {
+        question: "Quali vasi sanguigni trasportano il sangue dal cuore verso i tessuti?",
+        options: [
+          "Vene",
+          "Capillari",
+          "Arterie",
+          "Venule"
+        ],
+        correctAnswer: 2,
+        explanation: "Le arterie trasportano il sangue dal cuore verso i tessuti. Hanno pareti spesse ed elastiche per resistere alla pressione del sangue pompato."
+      },
+      {
+        question: "Qual è il valore normale della pressione arteriosa in un adulto sano?",
+        options: [
+          "80/60 mmHg",
+          "100/70 mmHg",
+          "120/80 mmHg",
+          "150/100 mmHg"
+        ],
+        correctAnswer: 2,
+        explanation: "Il valore normale della pressione arteriosa è circa 120/80 mmHg (sistolica/diastolica). Valori costantemente superiori a 140/90 mmHg indicano ipertensione arteriosa."
+      },
+      {
+        question: "Dove avvengono gli scambi di ossigeno e nutrienti tra il sangue e le cellule?",
+        options: [
+          "Nelle arterie",
+          "Nelle vene",
+          "Nei capillari",
+          "Nell'aorta"
+        ],
+        correctAnswer: 2,
+        explanation: "I capillari sono vasi microscopici con pareti sottilissime (un solo strato cellulare) attraverso cui avvengono gli scambi di ossigeno, nutrienti e prodotti di rifiuto tra sangue e cellule."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "Le vene trasportano sempre sangue privo di ossigeno.",
+        isTrue: false,
+        explanation: "Le vene polmonari trasportano sangue ricco di ossigeno dai polmoni al cuore sinistro. In generale le vene riportano il sangue al cuore, ma non sempre questo sangue è privo di ossigeno."
+      },
+      {
+        question: "Il cuore si trova nel mediastino, leggermente spostato a sinistra.",
+        isTrue: true,
+        explanation: "Il cuore è situato nel mediastino (la cavità centrale del torace), tra i due polmoni, leggermente spostato a sinistra rispetto alla linea mediana del corpo."
+      },
+      {
+        question: "Durante la diastole il cuore si contrae ed espelle il sangue.",
+        isTrue: false,
+        explanation: "Durante la sistole il muscolo cardiaco si contrae ed espelle il sangue. Durante la diastole, invece, il cuore si rilassa e si riempie di sangue."
+      },
+      {
+        question: "Le valvole cardiache impediscono il reflusso del sangue garantendo una circolazione unidirezionale.",
+        isTrue: true,
+        explanation: "Le quattro valvole cardiache (tricuspide, mitrale, polmonare e aortica) si aprono e chiudono con ogni battito, impedendo che il sangue fluisca nella direzione sbagliata."
+      },
+      {
+        question: "In condizioni di riposo il cuore batte circa 60-80 volte al minuto.",
+        isTrue: true,
+        explanation: "La frequenza cardiaca a riposo in un adulto sano è di circa 60-80 battiti al minuto. Durante l'attività fisica intensa può superare i 180 battiti al minuto."
+      }
+    ]
+  },
+  'sci-36': {
+    multipleChoice: [
+      {
+        question: "Quale proteina nei globuli rossi trasporta l'ossigeno dai polmoni ai tessuti?",
+        options: [
+          "Albumina",
+          "Fibrinogeno",
+          "Emoglobina",
+          "Immunoglobulina"
+        ],
+        correctAnswer: 2,
+        explanation: "L'emoglobina è la proteina contenuta nei globuli rossi (eritrociti) che trasporta l'ossigeno dai polmoni ai tessuti e l'anidride carbonica in direzione opposta."
+      },
+      {
+        question: "Qual è la percentuale approssimativa di plasma nel sangue?",
+        options: [
+          "20%",
+          "35%",
+          "55%",
+          "70%"
+        ],
+        correctAnswer: 2,
+        explanation: "Il plasma costituisce circa il 55% del volume sanguigno totale. È una soluzione acquosa contenente proteine, ormoni, nutrienti, ioni e prodotti di scarto."
+      },
+      {
+        question: "Quale funzione svolgono le piastrine nel sangue?",
+        options: [
+          "Trasportare l'ossigeno",
+          "Combattere le infezioni",
+          "Partecipare alla coagulazione del sangue",
+          "Produrre anticorpi"
+        ],
+        correctAnswer: 2,
+        explanation: "Le piastrine (trombociti) sono frammenti cellulari che intervengono nella coagulazione del sangue: si aggregano nella zona danneggiata e contribuiscono alla formazione del coagulo."
+      },
+      {
+        question: "Cosa determina i gruppi sanguigni del sistema ABO?",
+        options: [
+          "Il tipo di emoglobina presente",
+          "La presenza di antigeni specifici sulla superficie dei globuli rossi",
+          "Il numero di globuli bianchi nel sangue",
+          "La quantità di fibrinogeno nel plasma"
+        ],
+        correctAnswer: 1,
+        explanation: "I gruppi sanguigni (A, B, AB, 0) dipendono dalla presenza di antigeni specifici (agglutinogeni) sulla superficie dei globuli rossi, determinati geneticamente."
+      },
+      {
+        question: "Quale funzione principale svolge il sistema linfatico?",
+        options: [
+          "Trasportare ossigeno alle cellule",
+          "Produrre globuli rossi",
+          "Drenare i liquidi in eccesso dai tessuti e partecipare alle difese immunitarie",
+          "Regolare la pressione arteriosa"
+        ],
+        correctAnswer: 2,
+        explanation: "Il sistema linfatico drena i liquidi in eccesso dai tessuti (linfa) e li restituisce al circolo venoso. Trasporta anche linfociti ed è fondamentale per le difese immunitarie."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "I globuli bianchi sono le cellule più numerose nel sangue.",
+        isTrue: false,
+        explanation: "I globuli rossi (eritrociti) sono le cellule più numerose nel sangue: circa 5 milioni per millimetro cubo. I globuli bianchi sono molto meno numerosi (circa 5.000-10.000 per mm³)."
+      },
+      {
+        question: "I linfonodi sono piccole strutture che filtrano la linfa e producono linfociti.",
+        isTrue: true,
+        explanation: "I linfonodi sono piccole strutture disseminate lungo i vasi linfatici che filtrano la linfa, eliminando agenti patogeni, e producono linfociti per la risposta immunitaria."
+      },
+      {
+        question: "La coagulazione del sangue coinvolge la formazione di una rete di fibrina.",
+        isTrue: true,
+        explanation: "La coagulazione è un processo a cascata che porta alla conversione del fibrinogeno in fibrina, una rete proteica che consolida il tappo piastrinico e forma il coagulo definitivo."
+      },
+      {
+        question: "Una persona con gruppo sanguigno AB può ricevere sangue solo dal gruppo AB.",
+        isTrue: false,
+        explanation: "Il gruppo AB è il ricevitore universale: può ricevere sangue da tutti i gruppi (A, B, AB e 0) perché non possiede anticorpi anti-A né anti-B nel plasma."
+      },
+      {
+        question: "Il fattore Rh è un antigene presente sulla superficie dei globuli rossi.",
+        isTrue: true,
+        explanation: "Il fattore Rh è un antigene presente sulla superficie dei globuli rossi. Le persone Rh positive lo possiedono, quelle Rh negative no. È fondamentale in gravidanza e nelle trasfusioni."
+      }
+    ]
+  },
+  'sci-37': {
+    multipleChoice: [
+      {
+        question: "Dove avvengono gli scambi gassosi tra l'aria e il sangue nel sistema respiratorio?",
+        options: [
+          "Nella trachea",
+          "Nei bronchi principali",
+          "Negli alveoli polmonari",
+          "Nella faringe"
+        ],
+        correctAnswer: 2,
+        explanation: "Gli alveoli polmonari sono piccole sacche d'aria con pareti sottilissime dove avvengono gli scambi gassosi: l'ossigeno diffonde negli alveoli al sangue e la CO2 fa il percorso inverso."
+      },
+      {
+        question: "Qual è il muscolo principale della respirazione?",
+        options: [
+          "I muscoli intercostali",
+          "Il muscolo diaframma",
+          "I muscoli addominali",
+          "Lo sternocleidomastoideo"
+        ],
+        correctAnswer: 1,
+        explanation: "Il diaframma è il muscolo principale della respirazione: quando si contrae e abbassa, il torace si espande e la pressione nei polmoni diminuisce, permettendo all'aria di entrare."
+      },
+      {
+        question: "Quale parte del tronco encefalico controlla il ritmo respiratorio?",
+        options: [
+          "Il cervelletto",
+          "La corteccia cerebrale",
+          "Il bulbo rachidiano e il ponte",
+          "L'ipotalamo"
+        ],
+        correctAnswer: 2,
+        explanation: "Il controllo automatico della respirazione avviene nel bulbo rachidiano e nel ponte, dove i centri respiratori regolano la frequenza e la profondità del respiro in base ai livelli di CO2 e O2."
+      },
+      {
+        question: "Come viene preparata l'aria nel naso prima di raggiungere i polmoni?",
+        options: [
+          "Viene raffreddata e essiccata",
+          "Viene filtrata, riscaldata e umidificata",
+          "Viene compressa per aumentarne la pressione",
+          "Viene arricchita di ossigeno"
+        ],
+        correctAnswer: 1,
+        explanation: "Nel naso, l'aria inalata viene filtrata (rimozione di polveri e microrganismi), riscaldata alla temperatura corporea e umidificata, per proteggere le delicate vie respiratorie."
+      },
+      {
+        question: "Quale malattia respiratoria è caratterizzata da broncocostrizione reversibile?",
+        options: [
+          "Polmonite",
+          "Enfisema",
+          "Asma bronchiale",
+          "Bronchite cronica"
+        ],
+        correctAnswer: 2,
+        explanation: "L'asma bronchiale è caratterizzata da broncocostrizione (restringimento dei bronchi) reversibile, infiammazione e ipersecrezione di muco, che causano difficoltà respiratorie."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "La superficie totale degli alveoli polmonari è pari a circa 70-100 metri quadrati.",
+        isTrue: true,
+        explanation: "La superficie totale degli alveoli è enorme, pari a circa 70-100 metri quadrati, grazie all'enorme numero di alveoli (circa 300-500 milioni), garantendo scambi gassosi molto efficienti."
+      },
+      {
+        question: "Durante l'espirazione il diaframma si contrae e abbassa.",
+        isTrue: false,
+        explanation: "Durante l'inspirazione il diaframma si contrae e abbassa. Durante l'espirazione, invece, il diaframma si rilassa e risale, riducendo il volume toracico e spingendo l'aria fuori dai polmoni."
+      },
+      {
+        question: "La trachea si divide in due bronchi principali, uno per ciascun polmone.",
+        isTrue: true,
+        explanation: "La trachea è un tubo cartilagineo che scende verso il torace e si divide in due bronchi principali: il bronco destro, più verticale, e il bronco sinistro, più orizzontale."
+      },
+      {
+        question: "In condizioni normali un adulto respira circa 40-50 volte al minuto.",
+        isTrue: false,
+        explanation: "In condizioni normali di riposo, un adulto respira circa 12-20 volte al minuto (eupnea). La frequenza di 40-50 atti respiratori al minuto indicherebbe una grave difficoltà respiratoria."
+      },
+      {
+        question: "L'anidride carbonica prodotta dalle cellule viene trasportata ai polmoni per essere espirata.",
+        isTrue: true,
+        explanation: "La CO2 prodotta dal metabolismo cellulare viene trasportata nel sangue (principalmente come bicarbonato) fino ai polmoni, dove diffonde negli alveoli ed viene eliminata con l'espirazione."
+      }
+    ]
+  },
+  'sci-38': {
+    multipleChoice: [
+      {
+        question: "In quale parte del sistema digestivo avviene la maggior parte dell'assorbimento dei nutrienti?",
+        options: [
+          "Nello stomaco",
+          "Nell'intestino tenue",
+          "Nell'intestino crasso",
+          "Nel duodeno"
+        ],
+        correctAnswer: 1,
+        explanation: "L'intestino tenue (lungo circa 6-7 metri) è il sito principale di digestione e assorbimento dei nutrienti, grazie ai villi e microvilli che aumentano enormemente la superficie assorbente."
+      },
+      {
+        question: "Come si chiama la poltiglia semifluida che si forma nello stomaco dopo la digestione gastrica?",
+        options: [
+          "Bolo",
+          "Chimo",
+          "Chilo",
+          "Succo gastrico"
+        ],
+        correctAnswer: 1,
+        explanation: "Il chimo è la poltiglia semifluida che si forma nello stomaco dopo che il cibo è stato mescolato con i succhi gastrici (acido cloridrico e pepsina)."
+      },
+      {
+        question: "Quale funzione svolge la bile nel processo digestivo?",
+        options: [
+          "Digerisce le proteine",
+          "Neutralizza l'acidità del chimo",
+          "Emulsiona i grassi facilitandone la digestione",
+          "Attiva gli enzimi pancreatici"
+        ],
+        correctAnswer: 2,
+        explanation: "La bile, prodotta dal fegato e immagazzinata nella cistifellea, emulsiona i grassi (li frammenta in goccioline più piccole), facilitando l'azione degli enzimi lipasi pancreatici."
+      },
+      {
+        question: "Quale enzima nella saliva inizia la digestione degli amidi?",
+        options: [
+          "Pepsina",
+          "Lipasi",
+          "Amilasi salivare",
+          "Tripsina"
+        ],
+        correctAnswer: 2,
+        explanation: "L'amilasi salivare (ptialina) è l'enzima presente nella saliva che inizia la digestione chimica degli amidi (carboidrati complessi) già nella bocca."
+      },
+      {
+        question: "Quale funzione principale svolge il fegato oltre alla produzione della bile?",
+        options: [
+          "Produrre insulina",
+          "Filtrare il sangue come i reni",
+          "Metabolizzare nutrienti, detossificare l'organismo e produrre proteine plasmatiche",
+          "Assorbire i nutrienti dall'intestino"
+        ],
+        correctAnswer: 2,
+        explanation: "Il fegato, la ghiandola più grande del corpo, svolge centinaia di funzioni: metabolizza glucosio, grassi e proteine, detossifica sostanze nocive, produce proteine plasmatiche e immagazzina glicogeno."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "L'intestino crasso si occupa principalmente di assorbire i nutrienti dal cibo.",
+        isTrue: false,
+        explanation: "L'intestino crasso si occupa principalmente di riassorbire acqua e sali minerali dal materiale non digerito, compattando i residui in feci. L'assorbimento dei nutrienti avviene principalmente nell'intestino tenue."
+      },
+      {
+        question: "Lo stomaco produce acido cloridrico per uccidere i batteri e attivare l'enzima pepsina.",
+        isTrue: true,
+        explanation: "L'acido cloridrico prodotto dallo stomaco crea un ambiente acido che uccide la maggior parte dei batteri ingeriti e attiva la pepsina (pepsinogeno → pepsina), l'enzima che digerisce le proteine."
+      },
+      {
+        question: "Il pancreas ha solo funzioni endocrine (produzione di insulina e glucagone).",
+        isTrue: false,
+        explanation: "Il pancreas ha sia funzioni endocrine (insulina e glucagone) che esocrine: produce succhi pancreatici ricchi di enzimi digestivi (amilasi, lipasi, proteasi) che arrivano nel duodeno."
+      },
+      {
+        question: "I villi intestinali aumentano la superficie di assorbimento dell'intestino tenue.",
+        isTrue: true,
+        explanation: "I villi e i microvilli dell'intestino tenue formano strutture che aumentano enormemente la superficie di contatto, ottimizzando l'assorbimento dei nutrienti nel sangue."
+      },
+      {
+        question: "Il microbiota intestinale è l'insieme dei microrganismi che vivono nell'intestino crasso e svolgono funzioni utili per la salute.",
+        isTrue: true,
+        explanation: "Il microbiota intestinale (flora batterica) è la comunità di miliardi di microrganismi che abitano l'intestino crasso. Sintetizzano alcune vitamine, aiutano la digestione e proteggono dalle infezioni."
+      }
+    ]
+  },
+  'sci-39': {
+    multipleChoice: [
+      {
+        question: "Come si chiama l'unità funzionale del rene?",
+        options: [
+          "Glomerulo",
+          "Nefrone",
+          "Tubulo prossimale",
+          "Capsula di Bowman"
+        ],
+        correctAnswer: 1,
+        explanation: "Il nefrone è l'unità funzionale del rene. Ogni rene contiene circa un milione di nefroni, ciascuno composto da un glomerulo, la capsula di Bowman e un sistema di tubuli."
+      },
+      {
+        question: "Quante sono le fasi principali della formazione dell'urina nei nefroni?",
+        options: [
+          "Due fasi: filtrazione e secrezione",
+          "Tre fasi: filtrazione glomerulare, riassorbimento tubulare e secrezione tubulare",
+          "Quattro fasi: filtrazione, riassorbimento, secrezione ed escrezione",
+          "Una sola fase: filtrazione"
+        ],
+        correctAnswer: 1,
+        explanation: "La formazione dell'urina avviene in tre fasi: filtrazione glomerulare (filtrazione del sangue), riassorbimento tubulare (recupero di acqua e sostanze utili) e secrezione tubulare (eliminazione attiva di scorie)."
+      },
+      {
+        question: "Quale ormone prodotto dai reni stimola la produzione di globuli rossi?",
+        options: [
+          "Aldosterone",
+          "Renina",
+          "Eritropoietina",
+          "ADH (ormone antidiuretico)"
+        ],
+        correctAnswer: 2,
+        explanation: "L'eritropoietina (EPO) è un ormone prodotto dai reni che stimola il midollo osseo a produrre più globuli rossi, aumentando la capacità di trasporto dell'ossigeno nel sangue."
+      },
+      {
+        question: "Quanto filtrato glomerulare viene prodotto ogni giorno dai reni di un adulto?",
+        options: [
+          "Circa 1-2 litri",
+          "Circa 10-20 litri",
+          "Circa 50-80 litri",
+          "Circa 180 litri"
+        ],
+        correctAnswer: 3,
+        explanation: "I reni filtrano circa 180 litri di filtrato glomerulare al giorno, ma il 99% viene riassorbito. Solo circa 1-2 litri diventano urina definitiva che viene eliminata."
+      },
+      {
+        question: "Quale organo è deputato a immagazzinare l'urina prima dell'eliminazione?",
+        options: [
+          "Il rene",
+          "L'uretere",
+          "La vescica",
+          "L'uretra"
+        ],
+        correctAnswer: 2,
+        explanation: "La vescica è un organo muscolare che immagazzina l'urina (fino a 400-600 mL) prodotta dai reni e convogliata attraverso gli ureteri, prima di essere eliminata attraverso l'uretra."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "I reni si trovano nella parte anteriore dell'addome, davanti alla colonna vertebrale.",
+        isTrue: false,
+        explanation: "I reni sono situati nella parte posteriore dell'addome (regione lombare), ai lati della colonna vertebrale, in una posizione retroperitoneale protetta dai muscoli della schiena."
+      },
+      {
+        question: "Il glucosio presente nel filtrato glomerulare viene completamente riassorbito nei tubuli in condizioni normali.",
+        isTrue: true,
+        explanation: "In condizioni normali, tutto il glucosio filtrato viene riassorbito nei tubuli prossimali dei nefroni. La presenza di glucosio nelle urine (glicosuria) è un segnale anomalo, spesso associato al diabete."
+      },
+      {
+        question: "I reni partecipano alla regolazione della pressione arteriosa attraverso la secrezione di renina.",
+        isTrue: true,
+        explanation: "I reni producono renina, un enzima che attiva il sistema renina-angiotensina-aldosterone, un meccanismo ormonale fondamentale per la regolazione della pressione arteriosa."
+      },
+      {
+        question: "L'insufficienza renale è sempre acuta e si risolve spontaneamente.",
+        isTrue: false,
+        explanation: "L'insufficienza renale può essere acuta (insorge rapidamente ma spesso reversibile) o cronica (progressiva e irreversibile). La cronica può richiedere dialisi o trapianto di rene."
+      },
+      {
+        question: "Oltre ai reni, anche i polmoni, la pelle e il fegato partecipano all'eliminazione dei prodotti di scarto.",
+        isTrue: true,
+        explanation: "L'escrezione non è solo renale: i polmoni eliminano CO2, la pelle elimina acqua e sali attraverso il sudore, e il fegato trasforma le sostanze tossiche in forme eliminabili con la bile e le urine."
+      }
+    ]
+  },
+  'sci-40': {
+    multipleChoice: [
+      {
+        question: "Quale cellula del sistema immunitario produce gli anticorpi?",
+        options: [
+          "Linfociti T citotossici",
+          "Macrofagi",
+          "Linfociti B",
+          "Neutrofili"
+        ],
+        correctAnswer: 2,
+        explanation: "I linfociti B, dopo essere stati attivati dal contatto con un antigene, si differenziano in plasmacellule che producono anticorpi specifici contro quell'antigene."
+      },
+      {
+        question: "Come si chiama il processo attraverso cui i fagociti inglobano e distruggono i patogeni?",
+        options: [
+          "Agglutinazione",
+          "Fagocitosi",
+          "Opsonizzazione",
+          "Chemiotassi"
+        ],
+        correctAnswer: 1,
+        explanation: "La fagocitosi è il processo attraverso cui i fagociti (neutrofili e macrofagi) inglobano e distruggono i patogeni, le cellule infette e i detriti cellulari."
+      },
+      {
+        question: "Qual è il principio su cui si basa il funzionamento dei vaccini?",
+        options: [
+          "Uccidono direttamente i patogeni nel corpo",
+          "Stimolano la produzione di anticorpi senza causare la malattia, creando memoria immunologica",
+          "Aumentano temporaneamente il numero di globuli bianchi",
+          "Bloccano i recettori cellulari per i patogeni"
+        ],
+        correctAnswer: 1,
+        explanation: "I vaccini contengono patogeni attenuati, inattivati o loro componenti: stimolano il sistema immunitario a produrre una risposta e a conservare la memoria immunologica, senza causare la malattia."
+      },
+      {
+        question: "Quale tipo di immunità è caratterizzata da specificità e memoria immunologica?",
+        options: [
+          "Immunità innata",
+          "Prima linea di difesa",
+          "Risposta infiammatoria",
+          "Immunità adattiva"
+        ],
+        correctAnswer: 3,
+        explanation: "L'immunità adattiva (o acquisita) è altamente specifica per ogni antigene e possiede memoria immunologica: una seconda esposizione allo stesso patogeno genera una risposta molto più rapida e intensa."
+      },
+      {
+        question: "Cosa sono le malattie autoimmuni?",
+        options: [
+          "Malattie causate da patogeni particolarmente aggressivi",
+          "Malattie in cui il sistema immunitario è completamente assente",
+          "Malattie in cui il sistema immunitario attacca per errore i tessuti del proprio organismo",
+          "Malattie trasmesse da insetti vettori"
+        ],
+        correctAnswer: 2,
+        explanation: "Le malattie autoimmuni (come artrite reumatoide, lupus, sclerosi multipla) si verificano quando il sistema immunitario perde la tolleranza al 'sé' e attacca erroneamente i propri tessuti."
+      }
+    ],
+    trueFalse: [
+      {
+        question: "L'immunità innata è lenta da attivare ma altamente specifica per ogni patogeno.",
+        isTrue: false,
+        explanation: "È il contrario: l'immunità innata è rapida (si attiva entro ore) ma aspecifica. L'immunità adattiva è lenta (giorni o settimane) ma altamente specifica per ogni antigene."
+      },
+      {
+        question: "La memoria immunologica consente una risposta più rapida ed efficace a una seconda infezione dello stesso agente patogeno.",
+        isTrue: true,
+        explanation: "Dopo una prima infezione o vaccinazione, il sistema immunitario conserva cellule di memoria specifiche. Ad una seconda esposizione, la risposta è molto più rapida, intensa e duratura."
+      },
+      {
+        question: "La risposta infiammatoria è sempre dannosa per l'organismo.",
+        isTrue: false,
+        explanation: "La risposta infiammatoria è una normale e utile reazione di difesa dell'immunità innata. I sintomi (rossore, calore, gonfiore, dolore) indicano che il sistema immunitario è all'opera per combattere l'infezione."
+      },
+      {
+        question: "I linfociti T citotossici eliminano direttamente le cellule infette da virus.",
+        isTrue: true,
+        explanation: "I linfociti T citotossici (CD8+) riconoscono le cellule infette da virus o trasformate in cellule tumorali e le uccidono direttamente, rilasciando sostanze come perforina e granzimi."
+      },
+      {
+        question: "Le allergie sono una risposta immunitaria eccessiva a sostanze normalmente innocue.",
+        isTrue: true,
+        explanation: "Le allergie (ipersensibilità) sono risposte immunitarie eccessive e inappropriate a sostanze generalmente innocue (allergeni), come polline, acari o alcuni alimenti."
+      }
+    ]
+  }
+};
+
+// Fix sci-31-EDITING ID and add quiz data
+let updatedCount = 0;
+for (const topic of data.topics) {
+  // Fix the sci-31-EDITING ID
+  if (topic.id === 'sci-31-EDITING') {
+    topic.id = 'sci-31';
+    console.log('Fixed ID: sci-31-EDITING -> sci-31');
+  }
+  
+  if (quizData[topic.id]) {
+    topic.quiz = quizData[topic.id];
+    console.log(`Added quiz to ${topic.id}: ${topic.title}`);
+    updatedCount++;
+  }
+}
+
+console.log(`\nTotal topics updated: ${updatedCount}`);
+
+// Write atomically using a temp file
+const tmpPath = filePath + '.tmp';
+fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2), 'utf8');
+fs.renameSync(tmpPath, filePath);
+console.log('File written successfully (atomic).');
+
+// Verify
+const verify = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+for (const topic of verify.topics) {
+  const n = parseInt(topic.id.split('-')[1]);
+  if (n >= 31 && n <= 40) {
+    const mc = topic.quiz?.multipleChoice?.length || 0;
+    const tf = topic.quiz?.trueFalse?.length || 0;
+    console.log(`VERIFY ${topic.id}: ${mc} MC + ${tf} TF`);
+  }
+}
